@@ -1,0 +1,49 @@
+# Runtime dependencies for the campaign-plan agent.
+#
+# Install with:  python3 -m pip install -r code/requirements.txt
+#
+# The deterministic plan needs Python 3.10+ and these three packages:
+pydantic>=2.6          # schema contracts for the five JSON columns
+Pillow>=10.0           # decodes the shipped stills so they can be measured
+numpy>=1.24            # pixel statistics for the stills
+#
+# The AI layer uses Google's official SDK:
+google-genai>=1.0      # Google Gemini text + vision calls (official SDK)
+#
+# Everything else is the standard library: sqlite3, csv, json, urllib,
+# struct, pathlib, dataclasses, concurrent.futures. The video measurement parses
+# the MP4 container directly, so no ffmpeg binary is required.
+#
+# ---------------------------------------------------------------------------
+# Credentials and configuration (all optional, all from the environment)
+# ---------------------------------------------------------------------------
+# GEMINI_API_KEY            enable Google Gemini (the primary provider)
+# GOOGLE_API_KEY            accepted as an alias for GEMINI_API_KEY
+# GEMINI_MODEL             model name, default gemini-3.5-flash-lite
+# GEMINI_FALLBACK_MODELS   comma separated fallback models for the same key
+#                          (default: gemini-3.8-flash)
+# GEMINI_PRICE_INPUT       optional USD per 1M input tokens, for cost reporting
+# GEMINI_PRICE_OUTPUT      optional USD per 1M output tokens
+#
+# OPENAI_API_KEY            optional fallback provider (preserved)
+# ANTHROPIC_API_KEY         optional fallback provider (preserved)
+# LLM_PROVIDER             gemini | openai | anthropic - pin the primary
+# LLM_MODEL                model name for OpenAI/Anthropic
+# OPENAI_BASE_URL          optional OpenAI-compatible endpoint
+#
+# LLM_TIMEOUT=60           per-request timeout in seconds
+# LLM_RETRIES=3            attempts per backend before falling back
+# LLM_RETRY_BASE=1.5       exponential backoff base, seconds
+# LLM_RPM=12               client-side pacing per minute (free tier allows 15/model)
+# LLM_MAX_FAILURES=25      consecutive failures before the circuit breaker stops
+# LLM_CACHE=1              on-disk reply cache (LLM_CACHE_PATH to relocate)
+# LLM_VISION=0             disable attaching creative stills
+# LLM_MAX_IMAGE_PX=768     longest edge for an attached still
+#
+# The key may live in ./.env or ./code/.env instead of the shell; the real
+# environment always wins. Diagnose a setup with:
+#   python3 code/main.py --check-llm [--probe]
+#
+# No credential is stored in this repository. Keep the key in your shell or a
+# local .env that is never committed:
+#   export GEMINI_API_KEY=...   # not committed, not printed in reports

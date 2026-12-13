@@ -1,0 +1,14 @@
+.env
+.venv/
+submission-stage/
+*.zip
+output.csv
+log.txt
+agent-trace/
+agent-trace.zip
+chat_transcript.zip
+code.zip
+code/evaluation/run_stats.json
+code/evaluation/traces/
+__pycache__/
+code/evaluation/cache/
