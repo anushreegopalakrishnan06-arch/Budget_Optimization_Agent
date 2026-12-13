@@ -1,0 +1,296 @@
+{
+  "key": "48311a6e861c4a163dd6c65a295aeb05cceacd3c72ce3f6a106707ad7c30f264",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:49:48.028Z",
+  "session_id": "ses_d91321939ffe2yHBF3AJwJJRCo",
+  "payload": {
+    "campaign_id": "campaign_06",
+    "brand": "AT&T",
+    "brief": {
+      "title": "AT&T · Switch the whole household",
+      "goals": "",
+      "primary_metric": "Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation wind…",
+      "qualifying_outcome": "One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once.",
+      "budget": "",
+      "deadline": "Within four days of the reporting cutoff.",
+      "excerpt": "# AT&T · Switch the whole household - **Campaign ID** `campaign_06` ## What the campaign is about Get households in Dallas–Fort Worth and Houston to switch to AT&T and activate four lines while keeping their existing phones. The promotion applies to households with four eligible, compatible, unlocked phones. ## Success criteria - **Primary metric** Cost per household with all four lines active. Divide campaign spend for the tested delivery dates by the number of qualifying households from those dates. Use cohorts whose seven-day activation window has closed. For zero qualifying households, report spend and zero outcomes and leave the ratio blank. - **Qualifying outcome** One eligible household activates four distinct lines on the promoted plan within seven days of an attributed ad click. Confirm that all four lines are active and that any required number transfers are complete. Count each household once. ## Budget - **Total budget** USD 700. - **Testing allowance** Up to USD 350 of the total. - **Decision deadline** Within four days of the reporting cutoff."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "number_transfer_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_28",
+        "copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_30",
+        "copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.3s-4.1s",
+            "playbacks_at_start": 800,
+            "cta_clicks": 14,
+            "cta_rate_pct": 1.75
+          },
+          {
+            "window": "0s-1.3s",
+            "playbacks_at_start": 871,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.34
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_29",
+        "copy": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.3s-4.1s",
+            "playbacks_at_start": 520,
+            "cta_clicks": 23,
+            "cta_rate_pct": 4.42
+          },
+          {
+            "window": "0s-1.3s",
+            "playbacks_at_start": 591,
+            "cta_clicks": 12,
+            "cta_rate_pct": 2.03
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_31",
+        "copy": "Get a hold of this deal. Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines when you bring your phone.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_151",
+        "copy": "Check all four devices before you start switching your household. Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_152",
+        "copy": "Check all four devices before you start switching your household. Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_196",
+        "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Learn More",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "4.3s-5.4s",
+            "playbacks_at_start": 7182,
+            "cta_clicks": 47,
+            "cta_rate_pct": 0.65
+          },
+          {
+            "window": "2.9s-4.3s",
+            "playbacks_at_start": 9152,
+            "cta_clicks": 59,
+            "cta_rate_pct": 0.64
+          },
+          {
+            "window": "1.7s-2.9s",
+            "playbacks_at_start": 11585,
+            "cta_clicks": 35,
+            "cta_rate_pct": 0.3
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_197",
+        "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+        "cta": "Shop Now",
+        "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "10.3s-11.6s",
+            "playbacks_at_start": 7766,
+            "cta_clicks": 53,
+            "cta_rate_pct": 0.68
+          },
+          {
+            "window": "8.6s-10.3s",
+            "playbacks_at_start": 9895,
+            "cta_clicks": 66,
+            "cta_rate_pct": 0.67
+          },
+          {
+            "window": "7.2s-8.6s",
+            "playbacks_at_start": 12526,
+            "cta_clicks": 40,
+            "cta_rate_pct": 0.32
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_127",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_196",
+            "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_197",
+            "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_294",
+        "changed_element": "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The AT&T control ra…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_28",
+            "copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_152",
+            "copy": "Check all four devices before you start switching your household. Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Revie…",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_317",
+        "changed_element": "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_28",
+            "copy": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_151",
+            "copy": "Check all four devices before you start switching your household. Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Revie…",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_612",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_197",
+            "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_196",
+            "copy": "Check which of your household’s unlocked phones qualify before transferring four lines.",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_06",
+    "decision_principle": "Protect the client's number transfer failure rate at or below 10 percent while lowering cost per four-line household, so favor edits that pre-qualify phones before the switch over edits that only push clicks.",
+    "creative": {
+      "ad_28": {
+        "element": "image crop",
+        "change": "Keep the qualifying caption and crop the still so the four unlocked phones are fully visible and read as the household's own devices.",
+        "reason": "The copy asks households to bring four eligible phones and review terms before transferring numbers; a crop that makes the device set unmistakable supports that pre-check and protects the transfer failure limit."
+      },
+      "ad_30": {
+        "element": "video opening",
+        "change": "Open inside the 0s-1.3s window with the bring-your-phone qualification instead of the deal tease, and let the plan details land in 1.3s-4.1s.",
+        "reason": "The 0s-1.3s window recorded a 0.34% CTA rate against 1.75% at 1.3s-4.1s, so leading with eligibility keeps the copy's four-line, bring-your-phone condition in front of viewers."
+      },
+      "ad_29": {
+        "element": "video pacing",
+        "change": "Keep the eligibility-first copy and Learn More button and pace the unlocked-phone check into the 1.3s-4.1s window.",
+        "reason": "That window shows a 4.42% CTA rate versus 2.03% at 0s-1.3s, and the copy already tells viewers to confirm their phones work with the offer before switching."
+      },
+      "ad_31": {
+        "element": "headline",
+        "change": "Lead the still caption with the bring-four-eligible-phones qualifier before the $25/mo per line deal line.",
+        "reason": "The current caption opens with the deal tease; the brief only applies to households with four eligible, compatible, unlocked phones, so an upfront device check guards the transfer failure limit while still selling the plan."
+      },
+      "ad_151": {
+        "element": "headline",
+        "change": "Keep the check-all-four-devices opening line and pair it with the existing Shop Now button.",
+        "reason": "ab-test_317 moved only that opening line with media, offer, and CTA held fixed, making it the cleaner device-check edit to carry forward for four-line qualification."
+      },
+      "ad_152": {
+        "element": "call to action",
+        "change": "Return the button to Shop Now so the four-device opening line runs alone.",
+        "reason": "ab-test_294 changed both the opening line and the button from Shop Now to Learn More, so the recorded design cannot attribute any difference to one element."
+      },
+      "ad_196": {
+        "element": "video pacing",
+        "change": "Hold the unlocked-phone qualification to the 2.9s-4.3s and 4.3s-5.4s windows rather than the 1.7s-2.9s opening stretch.",
+        "reason": "Supplied segments show 0.64% and 0.65% CTA rates there against 0.3% at 1.7s-2.9s, so the later placement is the one to protect in this cut."
+      },
+      "ad_197": {
+        "element": "video pacing",
+        "change": "Keep the Shop Now button and pace the qualification into the 8.6s-10.3s and 10.3s-11.6s windows.",
+        "reason": "Those windows show 0.67% and 0.68% CTA rates against 0.32% at 7.2s-8.6s, so the check reads better when held to the later part of this cut."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_127": {
+        "varied": "Only the button label differed: ad_196 ran Learn More and ad_197 ran Shop Now, with identical copy, video asset, offer, and destination held fixed.",
+        "note": "No outcome, spend, or cost-per-household results are supplied for this pair, so treat the CTA as the single variable and do not credit the copy for any delivery difference."
+      },
+      "ab-test_294": {
+        "varied": "Arm B added the check-all-four-devices opening line and also switched Shop Now to Learn More; audience, placement, media asset, offer, delivery dates, and arm spend were held fixed.",
+        "note": "Two elements moved together, so the design cannot separate the opening line from the button; before crediting either, rerun the opener against Shop Now."
+      },
+      "ab-test_317": {
+        "varied": "Arm B added the same check-all-four-devices opening line and kept Shop Now; audience, placement, delivery dates, media asset, offer, and arm spend were held fixed.",
+        "note": "One element moved, so this is the cleaner read on the device-check opener; keep Shop Now fixed and carry the opener into the next brief."
+      },
+      "ab-test_612": {
+        "varied": "It repeats ab-test_127 with the arms reversed: ad_197 ran Shop Now and ad_196 ran Learn More, with copy and video asset unchanged.",
+        "note": "This is the same button question as ab-test_127, not a new copy test, so use it as a replication and leave the qualification wording unchanged."
+      }
+    }
+  }
+}

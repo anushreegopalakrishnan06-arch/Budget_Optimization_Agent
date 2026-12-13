@@ -1,0 +1,231 @@
+{
+  "key": "e077d03f69cba5699954558ef96bab0911dfcbc107e915b91ebebdba24c0d75a",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:57:51.406Z",
+  "session_id": "ses_d912a2073ffeDkBb7O1Gj0s10D",
+  "payload": {
+    "campaign_id": "campaign_20",
+    "brand": "New Balance",
+    "brief": {
+      "title": "Nike · Sell the Air Monarch IV on and off the field",
+      "goals": "",
+      "primary_metric": "Cost per retained Air Monarch IV order.",
+      "qualifying_outcome": "One Air Monarch IV order paid, fulfilled and retained after the exercise return window.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff, using settled returns from the comparison cohort.",
+      "excerpt": "# Nike · Sell the Air Monarch IV on and off the field - **Campaign ID** `campaign_20` ## What the campaign is about Sell more Nike Air Monarch IV shoes to adults shopping for everyday trainers in eligible California and New York delivery areas. ## Success criteria - **Primary metric** Cost per retained Air Monarch IV order. - **Qualifying outcome** One Air Monarch IV order paid, fulfilled and retained after the exercise return window. ## Budget - **Total budget** USD 540. - **Testing allowance** Up to USD 270 of the total. - **Decision deadline** Within three days of the reporting cutoff, using settled returns from the comparison cohort."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "eligible_air_monarch_iv_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_94",
+        "copy": "Get the gear that goes hard on and off the field. Nike Air Monarch IV",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_96",
+        "copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_92",
+        "copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_93",
+        "copy": "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+        "cta": "See available sizes",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_173",
+        "copy": "Check available Air Monarch IV sizes before ordering. A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_219",
+        "copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_218",
+        "copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "cta": "Shop Now",
+        "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_161",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_92",
+            "copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_173",
+            "copy": "Check available Air Monarch IV sizes before ordering. A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_173",
+            "copy": "Check available Air Monarch IV sizes before ordering. A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_449",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_92",
+            "copy": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_173",
+            "copy": "Check available Air Monarch IV sizes before ordering. A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_173",
+            "copy": "Check available Air Monarch IV sizes before ordering. A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_588",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_218",
+            "copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_219",
+            "copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_78",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_218",
+            "copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_219",
+            "copy": "See available sizes for the Nike Air Monarch IV before ordering.",
+            "cta": "Shop Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_20",
+    "decision_principle": "Protect the eligible Air Monarch IV return rate at or under 10 percent while lowering cost per retained order: keep copy and images matched to the trainer's real use, and never trade returns for cheaper clicks.",
+    "creative": {
+      "ad_94": {
+        "element": "headline",
+        "change": "Keep the on-and-off-field headline paired with the on-and-off-field image file, and leave the Shop Now CTA unchanged.",
+        "reason": "Copy and media path both promise a trainer for days on and off the field, so the pairing stays matched to the brief's everyday-trainer audience."
+      },
+      "ad_96": {
+        "element": "image crop",
+        "change": "Keep the work-theme image with the work headline and crop tighter on the shoe so the trainer is the clear subject.",
+        "reason": "The copy promises gear not afraid to put in the work, so the crop should show the shoe rather than scene dressing."
+      },
+      "ad_92": {
+        "element": "headline",
+        "change": "Keep the original first sentence as the lead and hold the added size-check line to a separate test arm.",
+        "reason": "In ab-test_161 and ab-test_449 the only change was the size-check line placed ahead of this sentence, so this version is the clean incumbent."
+      },
+      "ad_93": {
+        "element": "call to action",
+        "change": "Keep the See available sizes CTA only if the headline mentions sizes; otherwise revert the button to Shop Now to match the work-themed copy.",
+        "reason": "The work headline never mentions sizes, so the sizing button promises a step the copy does not prepare."
+      },
+      "ad_173": {
+        "element": "headline",
+        "change": "Cut the duplicated sizing line so the copy asks about sizes once before the Shop Now CTA.",
+        "reason": "This version says check sizes before ordering and see available sizes, repeating the same request twice ahead of the button."
+      },
+      "ad_219": {
+        "element": "new creative brief",
+        "change": "Pair the size-check message with one trainer-use line from the approved brief so the ad is more than a size lookup.",
+        "reason": "The copy only asks about sizes before ordering, which serves the fit question but not the everyday-trainer promise the brief makes."
+      },
+      "ad_218": {
+        "element": "image crop",
+        "change": "Keep the work-image crop for this sizing copy and hold it against ad_219's on-and-off-field image in the same test.",
+        "reason": "Copy and CTA are identical to ad_219, so the image is the only thing separating these two served ads."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_161": {
+        "varied": "The incumbent keeps the original first sentence; the challenger adds Check available Air Monarch IV sizes before ordering ahead of it. Media, offer and CTA held fixed.",
+        "note": "Only the sizing opener differs, so any difference belongs to that line, not the image. Keep the original sentence until the size-first version is confirmed."
+      },
+      "ab-test_449": {
+        "varied": "Same arms as ab-test_161: original first sentence versus the size-check line added ahead of it, with media, offer and CTA fixed.",
+        "note": "These arms duplicate ab-test_161, so treat the pair as one read rather than two independent confirmations of the size-first line."
+      },
+      "ab-test_588": {
+        "varied": "Copy and CTA are identical. The served ads differ only in media: ad_218 uses the work image, ad_219 the on-and-off-field image.",
+        "note": "Any gap here is attributable to the image, not the wording, so judge the crop before rewriting the sizing headline."
+      },
+      "ab-test_78": {
+        "varied": "Same two ads as ab-test_588: identical sizing copy and Shop Now CTA, work image against on-and-off-field image.",
+        "note": "This repeats ab-test_588's arms, so count it as one image read and confirm the media effect before changing copy."
+      }
+    }
+  }
+}

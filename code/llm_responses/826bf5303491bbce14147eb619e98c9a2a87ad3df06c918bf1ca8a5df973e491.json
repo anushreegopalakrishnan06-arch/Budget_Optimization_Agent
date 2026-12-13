@@ -1,0 +1,160 @@
+{
+  "key": "826bf5303491bbce14147eb619e98c9a2a87ad3df06c918bf1ca8a5df973e491",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:53:32.307Z",
+  "session_id": "ses_d912e0609ffeEU9c6Q5Q160TXo",
+  "payload": {
+    "campaign_id": "campaign_12",
+    "brand": "Ramp",
+    "brief": {
+      "title": "Ramp · Get finance teams to attend a Ramp AI-spend demo",
+      "goals": "",
+      "primary_metric": "Cost per attended qualified demo.",
+      "qualifying_outcome": "Count one attended demo per qualifying company for the featured workflow.",
+      "budget": "",
+      "deadline": "Within four days of the reporting cutoff, once attendance records have settled.",
+      "excerpt": "# Ramp · Get finance teams to attend a Ramp AI-spend demo - **Campaign ID** `campaign_12` ## What the campaign is about Get finance and operations leads in the US Northeast and on the West Coast to attend a Ramp Token Spend Management demo. The campaign targets companies using supported AI providers that want to see what they spend and who owns the costs. ## Success criteria - **Primary metric** Cost per attended qualified demo. - **Qualifying outcome** Count one attended demo per qualifying company for the featured workflow. ## Budget - **Total budget** USD 770. - **Testing allowance** Up to USD 380 of the total. - **Decision deadline** Within four days of the reporting cutoff, once attendance records have settled."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "qualified_demo_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 20,
+    "ads": [
+      {
+        "ad_id": "ad_57",
+        "copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_54",
+        "copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_56",
+        "copy": "Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_55",
+        "copy": "Give Finance a clearer view of connected AI spend across supported providers with Ramp Token Spend Management. Explore it in a demo.",
+        "cta": "Request a demo",
+        "media_path": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_161",
+        "copy": "See which team owns a charge before your next AI-spend review. Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "See Details",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_160",
+        "copy": "See which team owns a charge before your next AI-spend review. Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "cta": "Learn More",
+        "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_250",
+        "changed_element": "This is the Ramp control in Northeast. The caption opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…” The button reads “Learn More”. Arm B contains the chan…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Ramp control ra…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_54",
+            "copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_161",
+            "copy": "See which team owns a charge before your next AI-spend review. Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the peo…",
+            "cta": "See Details"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_48",
+        "changed_element": "This is the Ramp control in Northeast. The caption opens with “Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace…” The button reads “Learn More”. Arm B contains the chan…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Ramp…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_54",
+            "copy": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_160",
+            "copy": "See which team owns a charge before your next AI-spend review. Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the peo…",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_12",
+    "decision_principle": "Lower cost per attended qualified demo while keeping the no-show rate at or under 20%, so favor demo-requesting CTAs and one clear cost-ownership hook per ad.",
+    "creative": {
+      "ad_57": {
+        "element": "call to action",
+        "change": "Switch the button from Learn More to Request a demo so the ask matches attendance rather than a page visit.",
+        "reason": "The copy already invites an exploration of connected AI spend in a demo, and Request a demo is an approved CTA already used on ad_55 with the same image."
+      },
+      "ad_54": {
+        "element": "headline",
+        "change": "Keep the need-to-know ownership question as the only opener and do not add a second headline line.",
+        "reason": "This caption asks who owns AI spend and points to tracing costs, and it is the control arm in both recorded comparisons."
+      },
+      "ad_56": {
+        "element": "new creative brief",
+        "change": "Commission a distinct asset that shows cost broken out by team, project and key instead of reusing the ownership image.",
+        "reason": "The copy moves to cost breakdown detail, but the media path is the same ownership image shared with ad_54, ad_160 and ad_161, so the visual does not carry that detail."
+      },
+      "ad_55": {
+        "element": "call to action",
+        "change": "Keep Request a demo as the button and treat this as the preferred version against its Learn More twin.",
+        "reason": "It carries the same copy and image as ad_57 but asks for the demo, which fits attended demos better than a generic Learn More click."
+      },
+      "ad_161": {
+        "element": "headline",
+        "change": "Keep the pre-review charge opener and cut the repeated ownership question so the caption makes one point.",
+        "reason": "The caption stacks the ownership ask already used in ad_54 and ad_160, and See Details steers toward page views rather than a booked demo."
+      },
+      "ad_160": {
+        "element": "headline",
+        "change": "Keep the pre-review charge opener alone and drop the duplicated ownership question from the caption.",
+        "reason": "This version holds Learn More constant against ad_54, so trimming to a single hook keeps the copy test clean and protects the demo ask."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_250": {
+        "varied": "Arm B added the See which team owns a charge opener and swapped the Learn More button for See Details; audience, placement, dates and image were shared.",
+        "note": "Two elements moved together, so any gap cannot be credited to the headline or the CTA alone. Read it as a combined test, not proof that See Details lifts attended demos."
+      },
+      "ab-test_48": {
+        "varied": "Arm B added the See which team owns a charge opener to the control caption, while image, audience, placement, dates, offer and the Learn More button stayed fixed.",
+        "note": "Only the caption opener moved, so this is the cleaner read on whether the pre-review charge hook beats the ownership question. It says nothing about See Details."
+      }
+    }
+  }
+}

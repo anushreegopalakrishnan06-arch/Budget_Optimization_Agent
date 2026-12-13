@@ -1,0 +1,186 @@
+{
+  "key": "c591a527eeaa434a3d1b6e88dba1e9a1804a019f0782abec32fae01c203554c8",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:50:24.176Z",
+  "session_id": "ses_d91310488ffeMuspKIzPWXsKXu",
+  "payload": {
+    "campaign_id": "campaign_07",
+    "brand": "DailyObjects",
+    "brief": {
+      "title": "DailyObjects · Sell the Stack Leatherette case",
+      "goals": "",
+      "primary_metric": "Cost per retained eligible case order.",
+      "qualifying_outcome": "Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle.",
+      "budget": "",
+      "deadline": "Within 48 hours of the reporting cutoff and before the next stock refresh.",
+      "excerpt": "# DailyObjects · Sell the Stack Leatherette case - **Campaign ID** `campaign_07` ## What the campaign is about Sell more Stack Leatherette iPhone cases to shoppers in serviceable Mumbai and Delhi NCR pin codes. The campaign covers cases compatible with the shopper’s device. ## Success criteria - **Primary metric** Cost per retained eligible case order. - **Qualifying outcome** Count each paid, fulfilled eligible Stack Leatherette order once after cancellations and returns settle. ## Budget - **Total budget** USD 460. - **Testing allowance** Up to USD 230 of the total. - **Decision deadline** Within 48 hours of the reporting cutoff and before the next stock refresh."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "eligible_case_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_36",
+        "copy": "",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_32",
+        "copy": "Use Camera Control often? See how it fits into the Stack Leatherette case, then check compatibility with your iPhone.",
+        "cta": "Shop now",
+        "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-2.1s",
+            "playbacks_at_start": 424,
+            "cta_clicks": 10,
+            "cta_rate_pct": 2.36
+          },
+          {
+            "window": "2.1s-5.4s",
+            "playbacks_at_start": 307,
+            "cta_clicks": 4,
+            "cta_rate_pct": 1.3
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_35",
+        "copy": "Meet Stack Leatherette Phone Case. Rich textures, deeper hues, and more ways to make it yours.",
+        "cta": "Shop now",
+        "media_path": "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.1s-5.4s",
+            "playbacks_at_start": 826,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.36
+          },
+          {
+            "window": "0s-2.1s",
+            "playbacks_at_start": 1083,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.18
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_34",
+        "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_33",
+        "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_153",
+        "copy": "Check your iPhone model before choosing a Stack Leatherette color. Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "cta": null,
+        "media_path": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_471",
+        "changed_element": "This is the DailyObjects control in Mumbai. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Dail…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_33",
+            "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+            "cta": null
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_153",
+            "copy": "Check your iPhone model before choosing a Stack Leatherette color. Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+            "cta": null
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_89",
+        "changed_element": "This is the DailyObjects control in Mumbai. The caption opens with “Find the Stack Leatherette case for your phone model and pick the colour that suits you.” The ad has no CTA label. Arm B contains the change. Added an…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Dail…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_33",
+            "copy": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+            "cta": null
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_153",
+            "copy": "Check your iPhone model before choosing a Stack Leatherette color. Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+            "cta": null
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_07",
+    "decision_principle": "Keep device-compatibility qualification in the copy so lower cost per retained order never comes from pushing cases that get returned above the 10% limit.",
+    "creative": {
+      "ad_36": {
+        "element": "new creative brief",
+        "change": "Build a brief for this eight-image set with a caption naming the Stack Leatherette case, a device-compatibility check, and the approved Shop now CTA.",
+        "reason": "This ad carries eight image files but no copy and no CTA label, so there is nothing for the buyer to read or click; the other Stack Leatherette ads pair the case name with device-fit wording."
+      },
+      "ad_32": {
+        "element": "video opening",
+        "change": "Keep the Camera Control framing in the 0s-2.1s opening and do not move that explanation later in the clip.",
+        "reason": "The 0s-2.1s window recorded a 2.36% CTA rate over 424 playbacks, while 2.1s-5.4s fell to 1.3% on 307 playbacks, matching the copy's Camera Control hook."
+      },
+      "ad_35": {
+        "element": "headline",
+        "change": "Replace the texture-and-hues opening with the device fit and Camera Control line already used on the matching video ad.",
+        "reason": "Same media file as ad_32 but generic copy; its 0s-2.1s window reached only 0.18% CTA rate on 1083 playbacks and 2.1s-5.4s 0.36% on 826, below the Camera Control version."
+      },
+      "ad_34": {
+        "element": "call to action",
+        "change": "Attach the approved Shop now CTA to this single fit-and-finish image so the phone-model and colour instruction has a next step.",
+        "reason": "The copy asks shoppers to find their model and pick a colour, but no CTA label is recorded, unlike the video ads that carry Shop now."
+      },
+      "ad_33": {
+        "element": "image crop",
+        "change": "Lead the eight-image set with one fit-and-finish frame cropped tight on the case so the colour choice in the caption reads first.",
+        "reason": "Eight frames compete with a caption about picking a colour; a tight lead crop keeps fit and colour visible together, which supports the return-rate limit."
+      },
+      "ad_153": {
+        "element": "headline",
+        "change": "Keep the opening line asking shoppers to check their iPhone model before choosing a color, ahead of the existing fit-and-colour sentence.",
+        "reason": "Both recorded comparisons change only this opening line against ad_33, so it is the single creative question under test; the device check also supports the return-rate limit."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_471": {
+        "varied": "Arm A keeps the original caption; Arm B adds a leading line telling shoppers to check their iPhone model before choosing a colour. Copy is the only visible difference.",
+        "note": "Both arms use the same images, audience and no CTA label, so read the result as a copy-opening question, not a CTA question."
+      },
+      "ab-test_89": {
+        "varied": "Same arm pair as ab-test_471: the original caption versus the same caption with the iPhone model check added in front.",
+        "note": "Identical copy arms and held-fixed terms to ab-test_471, so it is the same question recorded twice; do not count it as independent confirmation."
+      }
+    }
+  }
+}

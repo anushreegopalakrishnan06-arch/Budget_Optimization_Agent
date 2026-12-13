@@ -1,0 +1,173 @@
+{
+  "key": "1bec775ac4aa560f9f8a5513e35eb3ecce16ab208f91bd5fbdbefc3b51db7e44",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T10:02:01.481Z",
+  "session_id": "ses_d91264af8ffeqdMgxtySqHvZud",
+  "payload": {
+    "campaign_id": "campaign_26",
+    "brand": "Bose",
+    "brief": {
+      "title": "Bose · Sell the Bose Coastal Collection before it sells out",
+      "goals": "",
+      "primary_metric": "Net contribution from eligible orders after returns and ad spend.",
+      "qualifying_outcome": "A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and before the next stock allocation.",
+      "excerpt": "# Bose · Sell the Bose Coastal Collection before it sells out - **Campaign ID** `campaign_26` ## What the campaign is about Sell limited-edition Bose Coastal Collection headphones and earbuds in New York and Massachusetts, while accounting for available stock and returns. ## Success criteria - **Primary metric** Net contribution from eligible orders after returns and ad spend. - **Qualifying outcome** A paid, fulfilled order for one of the featured Coastal Collection SKUs, with returns accounted for. ## Budget - **Total budget** USD 690. - **Testing allowance** Up to USD 340 of the total. - **Decision deadline** Within three days of the reporting cutoff and before the next stock allocation."
+    },
+    "objective": "net_value",
+    "secondary_metric": "coastal_collection_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8,
+    "ads": [
+      {
+        "ad_id": "ad_123",
+        "copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_125",
+        "copy": "Shop Sport Open Earbuds in the limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_124",
+        "copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Check availability",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.7s-5.5s",
+            "playbacks_at_start": 719,
+            "cta_clicks": 4,
+            "cta_rate_pct": 0.56
+          },
+          {
+            "window": "0s-1.7s",
+            "playbacks_at_start": 878,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.34
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_126",
+        "copy": "QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.7s-5.5s",
+            "playbacks_at_start": 530,
+            "cta_clicks": 9,
+            "cta_rate_pct": 1.7
+          },
+          {
+            "window": "0s-1.7s",
+            "playbacks_at_start": 690,
+            "cta_clicks": 6,
+            "cta_rate_pct": 0.87
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_182",
+        "copy": "Check availability for the Coastal Collection open earbuds first. Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "cta": "Shop Now",
+        "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_399",
+        "changed_element": "This is the Bose control in New York. The caption opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal…” The button reads “Shop Now”. Arm B contains the change. Adde…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_123",
+            "copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_182",
+            "copy": "Check availability for the Coastal Collection open earbuds first. Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_474",
+        "changed_element": "This is the Bose control in New York. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Bose…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_123",
+            "copy": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_182",
+            "copy": "Check availability for the Coastal Collection open earbuds first. Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+            "cta": "Shop Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_26",
+    "decision_principle": "Cheaper clicks only count if Coastal Collection returns stay at or under 8%, so favour edits that keep the approved offer and availability wording intact.",
+    "creative": {
+      "ad_123": {
+        "element": "call to action",
+        "change": "Align the button with the availability-first wording by using the Check availability label already running on the QuietComfort ad.",
+        "reason": "The caption asks shoppers to check availability while the button says Shop Now, so the two halves of the same ad request different actions and the stock check is never named on the button."
+      },
+      "ad_125": {
+        "element": "headline",
+        "change": "Cut the repeated Limited-edition Coastal Collection line and lead with Sport Open Earbuds plus the collection name.",
+        "reason": "The copy states the collection twice, so the second mention gives no new reason to act while the product name is what a shopper scans for in the image caption."
+      },
+      "ad_124": {
+        "element": "video pacing",
+        "change": "Tighten the 0s-1.7s opening so the QuietComfort product and Coastal Collection framing arrive inside the stronger 1.7s-5.5s stretch.",
+        "reason": "Clicks per playback reach 0.56% in 1.7s-5.5s against 0.34% in 0s-1.7s with the same Check availability button, so the front of the video is carrying the weaker response."
+      },
+      "ad_126": {
+        "element": "video pacing",
+        "change": "Keep the pacing of the 1.7s-5.5s stretch and pull the QuietComfort product shot forward toward the 0s-1.7s opening.",
+        "reason": "The 1.7s-5.5s window turns 1.7% of playbacks into CTA clicks versus 0.87% in 0s-1.7s, so the stronger material belongs near the front while Shop Now stays unchanged."
+      },
+      "ad_182": {
+        "element": "headline",
+        "change": "Drop the added first line and let the original open-ear question open the caption instead of restating the availability ask twice.",
+        "reason": "The added line repeats the control sentence about the Coastal Collection open earbuds, so the caption poses the same question twice before naming the product."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_399": {
+        "varied": "Arm B added an opening line to the same Sport Open Earbuds caption, with media, offer, audience, and the Shop Now button held fixed.",
+        "note": "No arm results appear in this payload, so added lift is unproven; the extra line restates the control sentence, so keep the control until a measured gain shows."
+      },
+      "ab-test_474": {
+        "varied": "Same design as the other record: only the added opening line on the Sport Open Earbuds caption differs, with copy, media, offer, and button fixed.",
+        "note": "This record matches ab-test_399 rather than adding independent evidence, so do not count the added opening line twice when judging whether to adopt it."
+      }
+    }
+  }
+}

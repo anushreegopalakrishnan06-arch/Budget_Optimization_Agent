@@ -1,0 +1,173 @@
+{
+  "key": "79fbb75c29b074e13ed39c9dfe9598536e14ed1aa7a6f61f62f0342fef952839",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:54:08.472Z",
+  "session_id": "ses_d912d97baffetDrnGUIJ6ADQh3",
+  "payload": {
+    "campaign_id": "campaign_13",
+    "brand": "Fanout",
+    "brief": {
+      "title": "Fanout · Publish the first cross-post",
+      "goals": "",
+      "primary_metric": "Cost per first confirmed cross-post.",
+      "qualifying_outcome": "One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and after the scheduled posts have had time to settle.",
+      "excerpt": "# Fanout · Publish the first cross-post - **Campaign ID** `campaign_13` ## What the campaign is about Help small marketing teams in the US Eastern and Pacific time zones schedule and publish their first launch announcement on two test channels using Fanout. ## Success criteria - **Primary metric** Cost per first confirmed cross-post. - **Qualifying outcome** One scheduled launch post reaches confirmed publication on both assigned test channels. Count each eligible workspace once. ## Budget - **Total budget** USD 560. - **Testing allowance** Up to USD 280 of the total. - **Decision deadline** Within three days of the reporting cutoff and after the scheduled posts have had time to settle."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "two_channel_publication_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12,
+    "ads": [
+      {
+        "ad_id": "ad_59",
+        "copy": "Schedule a test post Open on the calendar Scheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_62",
+        "copy": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_58",
+        "copy": "Schedule a test post Open on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_61",
+        "copy": "Schedule a test post Open on the scheduled post preview Scheduling checklist",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_60",
+        "copy": "Schedule a test post Open on the scheduled post preview",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_163",
+        "copy": "Open the preview and check both publishing destinations. Schedule a test post Open on the calendar",
+        "cta": "Learn More",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_162",
+        "copy": "Open the preview and check both publishing destinations. Schedule a test post Open on the calendar",
+        "cta": "Schedule a test post",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_438",
+        "changed_element": "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Fanout control…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_58",
+            "copy": "Schedule a test post Open on the calendar",
+            "cta": "Schedule a test post"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_163",
+            "copy": "Open the preview and check both publishing destinations. Schedule a test post Open on the calendar",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_47",
+        "changed_element": "This is the Fanout control in US Eastern. The caption opens with “Schedule a test post”. The button reads “Schedule a test post”. Arm B contains the change. Added an opening line to the existing ad copy.",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Fano…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_58",
+            "copy": "Schedule a test post Open on the calendar",
+            "cta": "Schedule a test post"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_162",
+            "copy": "Open the preview and check both publishing destinations. Schedule a test post Open on the calendar",
+            "cta": "Schedule a test post"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_13",
+    "decision_principle": "Protect the 12 percent two-channel failure limit while lowering cost per first confirmed cross-post; do not buy cheaper first-post volume by letting more workspaces miss publication on both channels.",
+    "creative": {
+      "ad_59": {
+        "element": "headline",
+        "change": "Keep the scheduling checklist in the opening and place the calendar prompt after it.",
+        "reason": "The copy already pairs a checklist with the calendar, so leading with the checklist gives the reader a concrete first step before the schedule CTA."
+      },
+      "ad_62": {
+        "element": "headline",
+        "change": "Keep this two-channel confirmation line as the lead rather than shortening it.",
+        "reason": "It states the qualifying outcome directly: schedule once, then confirm publication on both assigned channels, which supports the failure limit."
+      },
+      "ad_58": {
+        "element": "headline",
+        "change": "Add the supplied check-both-channels line before the calendar prompt.",
+        "reason": "The current copy names only the calendar and never tells the reader to confirm both assigned channels, the behavior the campaign counts."
+      },
+      "ad_61": {
+        "element": "headline",
+        "change": "Lead with the scheduled post preview, then keep the scheduling checklist as the second beat.",
+        "reason": "The copy stacks a preview and a checklist after the generic schedule line; leading with the preview gives the reader a clearer visual next step."
+      },
+      "ad_60": {
+        "element": "headline",
+        "change": "Add the scheduling checklist after the scheduled post preview to turn the preview into a next step.",
+        "reason": "The copy stops at the preview and does not prompt the reader to work through the scheduling checks before using the CTA."
+      },
+      "ad_163": {
+        "element": "call to action",
+        "change": "Change the button from Learn More to Schedule a test post, the action named in the copy and other ads.",
+        "reason": "Learn More is less specific than the scheduling action, and this arm already adds an opening line, so the button should not introduce a second ambiguity."
+      },
+      "ad_162": {
+        "element": "headline",
+        "change": "Keep the opening line that checks both publishing destinations and the Schedule a test post button.",
+        "reason": "This ad states the qualifying two-channel check before the calendar prompt and keeps the scheduling CTA consistent with the campaign action."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_438": {
+        "varied": "Arm A opened with Schedule a test post and used that button; Arm B added the preview and both-destinations opening line and changed the button to Learn More.",
+        "note": "Because copy and CTA changed together, the test cannot show which edit drove any difference; judge the opening line separately before adopting Learn More."
+      },
+      "ab-test_47": {
+        "varied": "Arm A used the short Schedule a test post copy; Arm B added the opening line about opening the preview and checking both publishing destinations, with the CTA unchanged.",
+        "note": "This isolates the added opening line, so it is the cleaner read on whether leading with the two-destination check helps; no results are supplied."
+      }
+    }
+  }
+}

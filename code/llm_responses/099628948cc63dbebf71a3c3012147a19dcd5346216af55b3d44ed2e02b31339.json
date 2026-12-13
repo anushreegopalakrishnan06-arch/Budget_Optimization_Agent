@@ -1,0 +1,160 @@
+{
+  "key": "099628948cc63dbebf71a3c3012147a19dcd5346216af55b3d44ed2e02b31339",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:52:25.234Z",
+  "session_id": "ses_d912f29e8ffesJTzM9KLdzh3en",
+  "payload": {
+    "campaign_id": "campaign_10",
+    "brand": "NVIDIA",
+    "brief": {
+      "title": "NVIDIA · Get infrastructure teams to download the AI factory guide",
+      "goals": "",
+      "primary_metric": "Cost per unique confirmed AI factory guide download.",
+      "qualifying_outcome": "Count the first confirmed delivery of the assigned guide after an eligible attributed click.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff.",
+      "excerpt": "# NVIDIA · Get infrastructure teams to download the AI factory guide - **Campaign ID** `campaign_10` ## What the campaign is about Get infrastructure architects and engineering leaders in the Northeast and West Coast of the US to download the NVIDIA DGX AI factory guide while evaluating enterprise AI capacity. ## Success criteria - **Primary metric** Cost per unique confirmed AI factory guide download. - **Qualifying outcome** Count the first confirmed delivery of the assigned guide after an eligible attributed click. ## Budget - **Total budget** USD 800. - **Testing allowance** Up to USD 400 of the total. - **Decision deadline** Within three days of the reporting cutoff."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "failed_guide_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8,
+    "ads": [
+      {
+        "ad_id": "ad_49",
+        "copy": "Build your AI factory on NVIDIA DGX SuperPOD™, powered by GPU-driven NVIDIA DGX™ systems and Intel® Xeon® CPUs.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_47",
+        "copy": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_48",
+        "copy": "GPU-driven NVIDIA DGX™ systems with Intel® Xeon® CPUs deliver predictable costs and unmatched AI performance at scale.",
+        "cta": "Download",
+        "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_46",
+        "copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_158",
+        "copy": "Start here if you are planning AI factory infrastructure. Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "See Details",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_157",
+        "copy": "Start here if you are planning AI factory infrastructure. Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "cta": "Learn more",
+        "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_424",
+        "changed_element": "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the ch…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVID…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_46",
+            "copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_157",
+            "copy": "Start here if you are planning AI factory infrastructure. Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need t…",
+            "cta": "Learn more"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_77",
+        "changed_element": "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the ch…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The NVIDIA control…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_46",
+            "copy": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_158",
+            "copy": "Start here if you are planning AI factory infrastructure. Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need t…",
+            "cta": "See Details"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_10",
+    "decision_principle": "Protect the 8% failed-guide-delivery ceiling while lowering cost per confirmed download, so keep the guide offer explicit and avoid combining unproven creative changes.",
+    "creative": {
+      "ad_49": {
+        "element": "new creative brief",
+        "change": "Create a guide-download brief that names the NVIDIA DGX guide and uses the Download CTA instead of the current build-focused copy and Learn more button.",
+        "reason": "The supplied copy promotes building on DGX SuperPOD and asks only for Learn more, so it does not state the guide offer that defines a confirmed download."
+      },
+      "ad_47": {
+        "element": "call to action",
+        "change": "Keep the guide-focused headline and Download button, and do not add discount or urgency language.",
+        "reason": "The copy explicitly asks infrastructure teams to download the DGX guide, and the Download CTA matches that request without overpromising."
+      },
+      "ad_48": {
+        "element": "headline",
+        "change": "Add a clear reference to the NVIDIA DGX guide so the Download button has an offer to fulfill.",
+        "reason": "The copy leads with predictable costs and AI performance but never names the guide, leaving the Download CTA without a stated deliverable."
+      },
+      "ad_46": {
+        "element": "call to action",
+        "change": "Switch the Learn more button to Download while keeping the existing guide-focused body copy.",
+        "reason": "The body already directs readers to the DGX guide, so a Download button makes the requested action explicit without changing the approved offer."
+      },
+      "ad_158": {
+        "element": "call to action",
+        "change": "Replace See Details with Download and keep the Start here qualifier.",
+        "reason": "See Details is less specific than the guide request in the copy; Download matches the confirmed-download outcome the campaign measures."
+      },
+      "ad_157": {
+        "element": "call to action",
+        "change": "Keep the Start here qualifier but change Learn more to Download so the button names the guide action.",
+        "reason": "The prefixed copy targets planners of AI factory infrastructure, and a Download button ties that qualified audience to the guide offer."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_424": {
+        "varied": "Arm B adds the line Start here if you are planning AI factory infrastructure; both arms keep the same body copy, Learn more CTA, media, and spend.",
+        "note": "This isolates the qualifier, but no arm results are supplied; do not call it a winner or assume it lowers cost per download."
+      },
+      "ab-test_77": {
+        "varied": "Arm B adds the Start here line and changes the button from Learn more to See Details; media and spend stay fixed.",
+        "note": "Two elements changed at once, so any difference cannot be credited to the qualifier alone; keep the CTA and opening line separate in future tests."
+      }
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "key": "b088936fe6801092064f5ba77d7258baca49a63aca008868f860002eb378a2d3",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:59:43.022Z",
+  "session_id": "ses_d9128b07fffepp1VNBpBYkFYy3",
+  "payload": {
+    "campaign_id": "campaign_23",
+    "brand": "Stripe",
+    "brief": {
+      "title": "Stripe · Get merchants to complete their first Payment Link checkout",
+      "goals": "",
+      "primary_metric": "Cost per completed test checkout.",
+      "qualifying_outcome": "The first completed Stripe test checkout on the Payment Link for the assigned exercise.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff, using settled test-mode events.",
+      "excerpt": "# Stripe · Get merchants to complete their first Payment Link checkout - **Campaign ID** `campaign_23` ## What the campaign is about Get small merchants in the US Eastern and Pacific time zones to complete their first Stripe Payment Link checkout in test mode. Each merchant uses the assigned test exercise. ## Success criteria - **Primary metric** Cost per completed test checkout. - **Qualifying outcome** The first completed Stripe test checkout on the Payment Link for the assigned exercise. ## Budget - **Total budget** USD 620. - **Testing allowance** Up to USD 310 of the total. - **Decision deadline** Within three days of the reporting cutoff, using settled test-mode events."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "live_mode_misrouting_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 2,
+    "ads": [
+      {
+        "ad_id": "ad_107",
+        "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-6.2s",
+            "playbacks_at_start": 1092,
+            "cta_clicks": 52,
+            "cta_rate_pct": 4.76
+          },
+          {
+            "window": "6.2s-8.1s",
+            "playbacks_at_start": 533,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.56
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_108",
+        "copy": "Start with a Payment Link instead of building a checkout page. Create a link and try a payment in Stripe test mode.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-4s",
+            "playbacks_at_start": 848,
+            "cta_clicks": 15,
+            "cta_rate_pct": 1.77
+          },
+          {
+            "window": "4s-6.3s",
+            "playbacks_at_start": 517,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.58
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_111",
+        "copy": "Create a payment link and share with your customers across multiple channels. Get started with Stripe",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-6.2s",
+            "playbacks_at_start": 427,
+            "cta_clicks": 6,
+            "cta_rate_pct": 1.41
+          },
+          {
+            "window": "6.2s-8.1s",
+            "playbacks_at_start": 243,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.41
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_112",
+        "copy": "Get paid today with no code, no website. Launch today",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-4s",
+            "playbacks_at_start": 456,
+            "cta_clicks": 11,
+            "cta_rate_pct": 2.41
+          },
+          {
+            "window": "4s-6.3s",
+            "playbacks_at_start": 261,
+            "cta_clicks": 6,
+            "cta_rate_pct": 2.3
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_177",
+        "copy": "Open the assigned Payment Link in test mode before starting checkout. Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_178",
+        "copy": "Open the assigned Payment Link in test mode before starting checkout. Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_191",
+        "copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_205",
+        "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Sign Up",
+        "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "24.4s-25.8s",
+            "playbacks_at_start": 4042,
+            "cta_clicks": 21,
+            "cta_rate_pct": 0.52
+          },
+          {
+            "window": "22.5s-24.4s",
+            "playbacks_at_start": 5150,
+            "cta_clicks": 26,
+            "cta_rate_pct": 0.5
+          },
+          {
+            "window": "21s-22.5s",
+            "playbacks_at_start": 6520,
+            "cta_clicks": 15,
+            "cta_rate_pct": 0.23
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_204",
+        "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+        "cta": "Learn More",
+        "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "21.9s-23.4s",
+            "playbacks_at_start": 4292,
+            "cta_clicks": 26,
+            "cta_rate_pct": 0.61
+          },
+          {
+            "window": "23.4s-24.5s",
+            "playbacks_at_start": 3369,
+            "cta_clicks": 20,
+            "cta_rate_pct": 0.59
+          },
+          {
+            "window": "20.7s-21.9s",
+            "playbacks_at_start": 5434,
+            "cta_clicks": 15,
+            "cta_rate_pct": 0.28
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_376",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_204",
+            "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_205",
+            "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+            "cta": "Sign Up"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_531",
+        "changed_element": "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the ch…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Stri…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_107",
+            "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+            "cta": "Sign Up"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_177",
+            "copy": "Open the assigned Payment Link in test mode before starting checkout. Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first t…",
+            "cta": "Sign Up"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_536",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_204",
+            "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_205",
+            "copy": "Use the assigned Stripe Payment Link to complete a test-mode checkout.",
+            "cta": "Sign Up"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_642",
+        "changed_element": "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the ch…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Stripe cont…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_107",
+            "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+            "cta": "Sign Up"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_191",
+            "copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+            "cta": "Sign Up"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_643",
+        "changed_element": "This is the Stripe control in US Eastern. Arm B contains the change. Primary ad copy language from English to Spanish. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a cu…",
+        "held_fixed": "The Stripe control ran on Facebook feed in US Eastern on 2026-10-13. Both arms shared audience eligibility, platform and placement, delivery dates, media asset…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_107",
+            "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+            "cta": "Sign Up"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_191",
+            "copy": "Prueba el proceso de Payment Link en modo de prueba. Comparte tu enlace, ábrelo como si fueras un cliente y completa tu primer pago de prueba.",
+            "cta": "Sign Up"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_80",
+        "changed_element": "This is the Stripe control in US Eastern. The caption opens with “Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your…” The button reads “Sign Up”. Arm B contains the ch…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Stripe control…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_107",
+            "copy": "Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first test checkout.",
+            "cta": "Sign Up"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_178",
+            "copy": "Open the assigned Payment Link in test mode before starting checkout. Try the Payment Link workflow in test mode. Share your link, open it as a customer, and complete your first t…",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_23",
+    "decision_principle": "Protect the 2% live-mode misrouting limit by keeping every creative anchored in test mode, and judge edits by cost per completed test checkout rather than by clicks alone.",
+    "creative": {
+      "ad_107": {
+        "element": "video opening",
+        "change": "Keep the 0s-6.2s opening intact and pull the test-checkout ask into that first window instead of leaving it late.",
+        "reason": "The 0s-6.2s window drew 52 clicks at 4.76% while 6.2s-8.1s drew 3 at 0.56%. Land the copy's checkout instruction where attention already sits."
+      },
+      "ad_108": {
+        "element": "video pacing",
+        "change": "Rework the 0s-4s opening to name the test-mode checkout and tighten the 4s-6.3s close so the ask is not buried.",
+        "reason": "Clicks fall from 1.77% at 0s-4s to 0.58% at 4s-6.3s, and the opening trails ad_107's 4.76%, so the first seconds must carry the message."
+      },
+      "ad_111": {
+        "element": "headline",
+        "change": "Front-load the explicit complete-your-first-test-checkout line from ad_107 instead of the generic share-across-channels wording.",
+        "reason": "This ad uses the same media as ad_107 but records 1.41% then 0.41% CTA rates, so the vaguer sharing copy carries less intent than the test-checkout ask."
+      },
+      "ad_112": {
+        "element": "headline",
+        "change": "Replace the live-payment framing with test-mode wording so the promise matches the qualifying test checkout.",
+        "reason": "Rates hold at 2.41% and 2.30% across both windows, but no code, no website, launch today invites live selling, which puts the 2% live-mode misrouting limit at risk."
+      },
+      "ad_177": {
+        "element": "headline",
+        "change": "Keep the added line telling merchants to open the assigned link in test mode before starting checkout.",
+        "reason": "The copy states the test-mode step before the control body, which supports the qualifying test checkout. No playback windows were supplied for this ad."
+      },
+      "ad_178": {
+        "element": "call to action",
+        "change": "Change the button back to Sign Up so it matches the sign-up action the copy actually asks for.",
+        "reason": "Learn More promises information while the text asks merchants to open a link and complete a test checkout. No playback windows were supplied for this ad."
+      },
+      "ad_191": {
+        "element": "new creative brief",
+        "change": "Hold the English test-checkout copy used in the control for this audience, or get brief approval before spending on the translated version.",
+        "reason": "The brief names no translated offer or claim, and no playback windows were supplied, so this variant cannot yet be judged on cost per completed test checkout."
+      },
+      "ad_205": {
+        "element": "video pacing",
+        "change": "Move the completion ask earlier in the video rather than waiting for the 21s-22.5s window.",
+        "reason": "Every supplied window sits past 21s and CTA rates are 0.23%, 0.50% and 0.52%, so the ask is arriving late in playback."
+      },
+      "ad_204": {
+        "element": "call to action",
+        "change": "Test Sign Up against Learn More while keeping the test-mode body copy and media unchanged.",
+        "reason": "The CTA rate is strongest at 0.61% in 21.9s-23.4s and 0.59% in 23.4s-24.5s; the button label is the cleanest single element to isolate against the paired ad_205 run."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_376": {
+        "varied": "Only the button label differed: ad_204 used Learn More and ad_205 used Sign Up, with identical copy, media, audience and offer.",
+        "note": "This isolates the CTA label for cost per completed test checkout. No arm results are supplied, so do not declare a winner."
+      },
+      "ab-test_531": {
+        "varied": "ad_177 repeats ad_107's copy but adds a lead-in telling merchants to open the assigned link in test mode first; CTA and media match.",
+        "note": "It tests whether an up-front test-mode instruction reduces off-target starts. No results are supplied, so keep the lead-in pending evidence."
+      },
+      "ab-test_536": {
+        "varied": "Same design as ab-test_376: Learn More on ad_204 against Sign Up on ad_205, with other elements held fixed.",
+        "note": "This repeats the CTA label question, so read both CTA comparisons together before changing the button."
+      },
+      "ab-test_642": {
+        "varied": "The copy language changed: English on ad_107 against Spanish on ad_191, with media, CTA and placement held fixed.",
+        "note": "The brief backs no translated variant, so treat this as outside approved copy and keep the English control in market."
+      },
+      "ab-test_643": {
+        "varied": "The same language change as ab-test_642, English ad_107 against Spanish ad_191, run on Facebook feed in US Eastern on 2026-10-13.",
+        "note": "No results are supplied, and the language shift is not supported by the brief, so do not scale it."
+      },
+      "ab-test_80": {
+        "varied": "Two changes at once: ad_178 adds the test-mode lead-in line and swaps Sign Up for Learn More, against the ad_107 control.",
+        "note": "Because copy and CTA moved together, any effect on cost per completed test checkout cannot be attributed. Isolate one change."
+      }
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "key": "744839fe339bf0cb33bd68d8fb62a348c057f3d68c472879a29b2d0171f6c627",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:58:53.660Z",
+  "session_id": "ses_d91293cbdffePawTwXtkcve0ji",
+  "payload": {
+    "campaign_id": "campaign_22",
+    "brand": "CHAGEE",
+    "brief": {
+      "title": "CHAGEE · Sell the new tiramisu teas",
+      "goals": "",
+      "primary_metric": "Cost per fulfilled featured-drink order.",
+      "qualifying_outcome": "One fulfilled paid order for either featured drink, deduplicated by order ID.",
+      "budget": "",
+      "deadline": "Within two days of the reporting cutoff and before the next pickup promotion begins.",
+      "excerpt": "# CHAGEE · Sell the new tiramisu teas - **Campaign ID** `campaign_22` ## What the campaign is about Sell the featured matcha and Da Hong Pao oolong tiramisu drinks to adults within pickup range of participating CHAGEE shops. Los Angeles and Orange County are the proposed test markets. ## Success criteria - **Primary metric** Cost per fulfilled featured-drink order. - **Qualifying outcome** One fulfilled paid order for either featured drink, deduplicated by order ID. ## Budget - **Total budget** USD 480. - **Testing allowance** Up to USD 240 of the total. - **Decision deadline** Within two days of the reporting cutoff and before the next pickup promotion begins."
+    },
+    "objective": "net_value",
+    "secondary_metric": "paid_pickup_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8,
+    "ads": [
+      {
+        "ad_id": "ad_104",
+        "copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_106",
+        "copy": "A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup",
+        "cta": "Learn More",
+        "media_path": "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_101",
+        "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_102",
+        "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_103",
+        "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_175",
+        "copy": "Picking up one tiramisu tea? Check which drinks your shop has available. Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": null,
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_176",
+        "copy": "Picking up one tiramisu tea? Check which drinks your shop has available. Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "cta": "Learn More",
+        "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_123",
+        "changed_element": "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the chang…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE control…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_102",
+            "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+            "cta": null
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_176",
+            "copy": "Picking up one tiramisu tea? Check which drinks your shop has available. Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_32",
+        "changed_element": "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the chang…",
+        "held_fixed": "Both arms shared audience, placement, caption, and total arm spend. The CHAGEE control ran on Facebook feed in Los Angeles on 2026-07-02.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_102",
+            "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+            "cta": null
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_101",
+            "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+            "cta": null
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_378",
+        "changed_element": "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the chang…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The CHAG…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_102",
+            "copy": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+            "cta": null
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_175",
+            "copy": "Picking up one tiramisu tea? Check which drinks your shop has available. Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+            "cta": null
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_22",
+    "decision_principle": "Protect the 8 percent paid pickup cancellation limit while lowering cost per fulfilled featured-drink order, so the USD 240 testing allowance buys a decision before the next pickup promotion.",
+    "creative": {
+      "ad_104": {
+        "element": "call to action",
+        "change": "Add the approved Learn More CTA so the indulgence line ends in a pickup step at a participating CHAGEE shop.",
+        "reason": "The copy names Da Hong Pao oolong and matcha but stops mid-sentence with no CTA, so nothing directs the viewer to choose a drink and order."
+      },
+      "ad_106": {
+        "element": "image crop",
+        "change": "Keep the Learn More CTA and crop the three JPGs so both featured drinks read clearly on the first frame.",
+        "reason": "This ad already carries the approved CTA; the remaining lever is framing the Da Hong Pao and matcha cups together at pickup scale."
+      },
+      "ad_101": {
+        "element": "call to action",
+        "change": "Add the approved Learn More CTA to this single-image version of the choose-your-tiramisu caption.",
+        "reason": "The same caption appears elsewhere with the longer availability line and a CTA; here the viewer is asked to choose with no next step."
+      },
+      "ad_102": {
+        "element": "headline",
+        "change": "Keep the exact caption as the control and hold it steady while the CTA label is tested around it.",
+        "reason": "This caption is the control arm in three recorded comparisons, so its wording is the fixed baseline and should not be rewritten mid-test."
+      },
+      "ad_103": {
+        "element": "image crop",
+        "change": "Keep the three-image set intact rather than collapsing to one frame, and crop each shot to the drink it sells.",
+        "reason": "The identical caption already runs as single-image ads, so the multi-image set is the only thing distinguishing this version."
+      },
+      "ad_175": {
+        "element": "headline",
+        "change": "Keep the availability line about checking which drinks a shop has, and hold the rest of the caption unchanged.",
+        "reason": "One comparison isolates this added line against the short caption with media and CTA held fixed, making it the cleanest caption lever."
+      },
+      "ad_176": {
+        "element": "call to action",
+        "change": "Hold this version as the combined arm and do not read its result as the effect of Learn More alone.",
+        "reason": "Its comparison moved the caption and the CTA label at the same time, so a CTA-only test is still needed before scaling."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_123": {
+        "varied": "Arm B added a shop-availability line and a Learn More CTA; arm A kept the original caption with no CTA label.",
+        "note": "Two elements moved together, so the outcome cannot be credited to the CTA or the caption alone; hold one fixed next time."
+      },
+      "ab-test_32": {
+        "varied": "Only the image differed: arm A used the first JPG, arm B the second, with the same caption, placement and no CTA.",
+        "note": "With caption, audience and spend matched, this is a read on the frame alone; choose the shot that shows the featured drinks most plainly."
+      },
+      "ab-test_378": {
+        "varied": "Arm B added the availability line about checking shop stock; caption opening, media, CTA label and spend stayed the same.",
+        "note": "This is the cleanest read on the added availability line, since neither arm carried a CTA label to confound it."
+      }
+    }
+  }
+}

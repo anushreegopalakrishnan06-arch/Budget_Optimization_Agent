@@ -1,0 +1,160 @@
+{
+  "key": "dfd0ab9f466cafdbd8f77fed4d9bc1d123d834c05dfc1b60f25bc5b0102f283e",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:46:47.048Z",
+  "session_id": "ses_d9134295bffeW4Unr17O6wOorg",
+  "payload": {
+    "campaign_id": "campaign_02",
+    "brand": "Target",
+    "brief": {
+      "title": "Target · Sell more Apple gifts",
+      "goals": "",
+      "primary_metric": "Net fulfilled units of featured Apple products sold through Target, within the campaign budget.",
+      "qualifying_outcome": "One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.",
+      "budget": "",
+      "deadline": "Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.",
+      "excerpt": "# Target · Sell more Apple gifts - **Campaign ID** `campaign_02` ## What the campaign is about Sell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date. ## Success criteria - **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget. - **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles. ## Budget - **Total budget** USD 650. - **Testing allowance** Up to USD 320 of the total. - **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first."
+    },
+    "objective": "net_value",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 6,
+    "ads": [
+      {
+        "ad_id": "ad_08",
+        "copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_09",
+        "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_06",
+        "copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_11",
+        "copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_07",
+        "copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+        "cta": "Shop Now",
+        "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_145",
+        "copy": "Check holiday pickup availability for this Apple Watch before you order. Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "cta": "Shop Now",
+        "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_128",
+        "changed_element": "This is the Target control in Twin Cities. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”. Arm B contains the change. Adde…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Targ…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_09",
+            "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_145",
+            "copy": "Check holiday pickup availability for this Apple Watch before you order. Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/Circl…",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_550",
+        "changed_element": "This is the Target control in Twin Cities. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Targ…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_09",
+            "copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_145",
+            "copy": "Check holiday pickup availability for this Apple Watch before you order. Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/Circl…",
+            "cta": "Shop Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_02",
+    "decision_principle": "Protect the fulfillment promise first: add fulfillment-timing copy only if it lifts net fulfilled units without pushing late_gift_fulfillment_rate above the 6% limit, since the budget is capped.",
+    "creative": {
+      "ad_08": {
+        "element": "image crop",
+        "change": "Keep the assortment image but crop it so the featured Apple gifts read first, ahead of any lifestyle context.",
+        "reason": "The copy sells breadth plus the Target Circle Card 5% offer, so a product-first crop matches that browse-and-add-on intent."
+      },
+      "ad_09": {
+        "element": "headline",
+        "change": "Keep the product name and Circle Card offer as the opening line and let the fulfillment line stay a separate test.",
+        "reason": "This is the control arm in both recorded comparisons, so its copy is the baseline the pickup-availability opening is measured against."
+      },
+      "ad_06": {
+        "element": "headline",
+        "change": "Keep the ZIP code delivery question as the lead and make it the first thing the crop supports.",
+        "reason": "The opening line sets a delivery expectation before the click, which is the lever that guards late_gift_fulfillment_rate while still selling gifts."
+      },
+      "ad_11": {
+        "element": "image crop",
+        "change": "Keep the sound-wave treatment but crop tighter so AirPods Max 2 is unmistakably the featured SKU.",
+        "reason": "The copy is atmospheric up front, so a clearer product crop carries the shopping intent that the headline leaves implicit."
+      },
+      "ad_07": {
+        "element": "headline",
+        "change": "Lead with the holiday gifting use case instead of Shop the latest, keeping Apple AirPods Max - Blue as the product line.",
+        "reason": "Shop the latest is brand-level and says nothing about gifting, which is the campaign's stated reason to buy now."
+      },
+      "ad_145": {
+        "element": "headline",
+        "change": "Keep the pickup availability opening line and pair it with the approved Shop Now button unchanged.",
+        "reason": "This is the only treatment that names pickup availability up front, making it the tested lever on the client's secondary fulfillment limit."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_128": {
+        "varied": "Only the opening line differed: an added note to check holiday pickup availability before ordering. Media, offer, CTA label, placement and arm spend matched.",
+        "note": "This edit tests whether setting a fulfillment expectation before the click helps, and that is also the lever most likely to move late_gift_fulfillment_rate."
+      },
+      "ab-test_550": {
+        "varied": "The same recorded difference: the pickup availability opening line added to the Apple Watch copy, with everything else held fixed.",
+        "note": "Both designs describe one edit, so treat them as a single comparison rather than two independent wins, and read it against the 6% fulfillment limit."
+      }
+    }
+  }
+}

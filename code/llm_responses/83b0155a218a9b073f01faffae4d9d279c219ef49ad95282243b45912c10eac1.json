@@ -1,0 +1,245 @@
+{
+  "key": "83b0155a218a9b073f01faffae4d9d279c219ef49ad95282243b45912c10eac1",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:46:22.006Z",
+  "session_id": "ses_d9134a19fffeOUczAhi2EtUbyd",
+  "payload": {
+    "campaign_id": "campaign_01",
+    "brand": "IKEA",
+    "brief": {
+      "title": "IKEA · Get the free wall-anchoring kit",
+      "goals": "",
+      "primary_metric": "Cost per unique, eligible, confirmed kit request.",
+      "qualifying_outcome": "The exercise’s fulfillment log confirms an eligible kit request. Count each request once.",
+      "budget": "",
+      "deadline": "Within 72 hours of the reporting cutoff.",
+      "excerpt": "# IKEA · Get the free wall-anchoring kit - **Campaign ID** `campaign_01` ## What the campaign is about Encourage adults in New York City and Chicago who own an eligible IKEA chest of drawers or dresser to request a free wall-anchoring kit for missing or replacement hardware. ## Success criteria - **Primary metric** Cost per unique, eligible, confirmed kit request. - **Qualifying outcome** The exercise’s fulfillment log confirms an eligible kit request. Count each request once. ## Budget - **Total budget** USD 600. - **Testing allowance** Up to USD 300 of the total. - **Decision deadline** Within 72 hours of the reporting cutoff."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "kit_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12,
+    "ads": [
+      {
+        "ad_id": "ad_02",
+        "copy": "Get your free kit Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_04",
+        "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_01",
+        "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_05",
+        "copy": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_03",
+        "copy": "Looking after little ones also means keeping them safe. Anchoring helps. Safer homes start here",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_143",
+        "copy": "Check your dresser model before requesting the free anchoring kit. Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_144",
+        "copy": "Check your dresser model before requesting the free anchoring kit. Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "cta": "See Details",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_213",
+        "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_212",
+        "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "cta": "Learn More",
+        "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_305",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_213",
+            "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_212",
+            "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_393",
+        "changed_element": "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains t…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA control ra…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_01",
+            "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_144",
+            "copy": "Check your dresser model before requesting the free anchoring kit. Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring…",
+            "cta": "See Details"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_409",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_213",
+            "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_212",
+            "copy": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_539",
+        "changed_element": "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains t…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_01",
+            "copy": "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_143",
+            "copy": "Check your dresser model before requesting the free anchoring kit. Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring…",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_01",
+    "decision_principle": "Favor copy that pre-qualifies dresser model ownership to protect the 12% rejection limit, even at higher cost per request, and treat image presentation tests as secondary to that filter.",
+    "creative": {
+      "ad_02": {
+        "element": "headline",
+        "change": "Keep the free-kit family-context image and add a short dresser-model eligibility line ahead of the Learn More button.",
+        "reason": "The copy states the offer but never mentions eligible dresser models, so ineligible clicks can push the kit rejection rate past the 12% limit."
+      },
+      "ad_04": {
+        "element": "headline",
+        "change": "Keep the child-safety image but pair it with a line asking viewers to confirm their dresser model before requesting the kit.",
+        "reason": "The safety framing explains why anchoring matters yet leaves eligibility unstated, which risks rejections against the 12% limit."
+      },
+      "ad_01": {
+        "element": "call to action",
+        "change": "Keep this model-check copy and the Learn More button as the control; do not widen the offer or audience.",
+        "reason": "It names the eligible dresser and replacement anchor need before the CTA, the pattern most likely to hold rejections at or under 12% while lowering cost per confirmed request."
+      },
+      "ad_05": {
+        "element": "headline",
+        "change": "Trim the repeated safety line to a single mention and use the freed space for a dresser-model check instruction.",
+        "reason": "The copy repeats the same safety phrase three times without the eligibility step the brief requires."
+      },
+      "ad_03": {
+        "element": "headline",
+        "change": "Keep the family-safety asset but add the model-check line, and avoid reusing ad_04 copy verbatim on a second image.",
+        "reason": "The copy matches ad_04 word for word, so only the asset differs, and eligibility language is still missing."
+      },
+      "ad_143": {
+        "element": "headline",
+        "change": "Keep the model-check pre-header with the Learn More button and scale it; it is the cleanest qualifying combination.",
+        "reason": "Leading with the dresser-model check sets eligibility before the CTA, supporting the rejection-rate limit while pursuing cheaper confirmed requests."
+      },
+      "ad_144": {
+        "element": "call to action",
+        "change": "Switch the See Details button back to Learn More so the pre-header is the only element being tested.",
+        "reason": "See Details plus a new pre-header moves two elements at once, muddying any read on cost per unique confirmed request."
+      },
+      "ad_213": {
+        "element": "image crop",
+        "change": "Keep the short model-check line but choose an image that differs from ad_212 so the pair is not effectively identical.",
+        "reason": "Its copy is identical to ad_212 and only the media path differs, so the pair tests presentation rather than wording."
+      },
+      "ad_212": {
+        "element": "image crop",
+        "change": "Keep the general wall-anchoring image only if it supports the model-check line; otherwise reuse the family-context asset.",
+        "reason": "Same copy as ad_213 with a different media path, so wording is held constant and any movement reflects the asset."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_305": {
+        "varied": "Only the image asset differed; copy and the Learn More button were identical, with the family-context image against the general anchoring image.",
+        "note": "The comparison isolates presentation, so it cannot justify any wording change; hold the model-check copy fixed and judge imagery separately."
+      },
+      "ab-test_393": {
+        "varied": "Arm B added a model-check pre-header and replaced Learn More with See Details, so two elements moved at once.",
+        "note": "This is confounded, so it cannot show whether the pre-header or the button label moved cost per confirmed request; rerun with the button fixed."
+      },
+      "ab-test_409": {
+        "varied": "Same design as ab-test_305: identical copy and CTA, differing only in which image file each arm served.",
+        "note": "A duplicate of the earlier presentation test, so treat both as one read on imagery rather than on copy."
+      },
+      "ab-test_539": {
+        "varied": "Arm B added the model-check pre-header to the control copy while keeping the Learn More button and image fixed.",
+        "note": "This isolates the eligibility lead-in, the cleanest read on whether pre-qualifying copy holds rejections under 12% at lower cost per request."
+      }
+    }
+  }
+}

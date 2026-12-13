@@ -1,0 +1,309 @@
+{
+  "key": "a63ff7f8c8476dc0d2fa29fff72f3f360dd91df8370fccd189d869e04b9b609e",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T10:02:49.197Z",
+  "session_id": "ses_d9125d2dfffeXOoffTngE2ibLc",
+  "payload": {
+    "campaign_id": "campaign_27",
+    "brand": "Hershey’s",
+    "brief": {
+      "title": "Hershey’s · Sell the new HERSHEY’S Creme Bars",
+      "goals": "",
+      "primary_metric": "Cost per retained order containing a Creme Bar.",
+      "qualifying_outcome": "Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions.",
+      "budget": "",
+      "deadline": "Within four days of the reporting cutoff and before the next retailer promotion.",
+      "excerpt": "# Hershey’s · Sell the new HERSHEY’S Creme Bars - **Campaign ID** `campaign_27` ## What the campaign is about Sell the featured Salted Caramel and Affogato HERSHEY’S Creme Bars through participating retailers in eligible delivery ZIP codes in the US Northeast and Midwest. ## Success criteria - **Primary metric** Cost per retained order containing a Creme Bar. - **Qualifying outcome** Count paid, fulfilled orders with at least one featured Creme Bar after returns and substitutions. ## Budget - **Total budget** USD 620. - **Testing allowance** Up to USD 310 of the total. - **Decision deadline** Within four days of the reporting cutoff and before the next retailer promotion."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "featured_bar_substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_130",
+        "copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.5s-6s",
+            "playbacks_at_start": 495,
+            "cta_clicks": 10,
+            "cta_rate_pct": 2.02
+          },
+          {
+            "window": "0s-2.5s",
+            "playbacks_at_start": 696,
+            "cta_clicks": 4,
+            "cta_rate_pct": 0.57
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_128",
+        "copy": "Trying the HERSHEY’S Creme Bars? Start with Salted Caramel, or look for Affogato at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-2.8s",
+            "playbacks_at_start": 679,
+            "cta_clicks": 4,
+            "cta_rate_pct": 0.59
+          },
+          {
+            "window": "2.8s-4.2s",
+            "playbacks_at_start": 550,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.18
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_129",
+        "copy": "Salted Caramel or Affogato? Take your pick. New HERSHEY’S Creme Bars, available now.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.8s-4.2s",
+            "playbacks_at_start": 699,
+            "cta_clicks": 5,
+            "cta_rate_pct": 0.72
+          },
+          {
+            "window": "0s-2.8s",
+            "playbacks_at_start": 958,
+            "cta_clicks": 5,
+            "cta_rate_pct": 0.52
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_127",
+        "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.5s-6s",
+            "playbacks_at_start": 439,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.68
+          },
+          {
+            "window": "0s-2.5s",
+            "playbacks_at_start": 622,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.48
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_183",
+        "copy": "Look for the Affogato Creme Bar in your retailer’s current stock. Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_208",
+        "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.2s-3.1s",
+            "playbacks_at_start": 9343,
+            "cta_clicks": 63,
+            "cta_rate_pct": 0.67
+          },
+          {
+            "window": "1s-2.2s",
+            "playbacks_at_start": 11905,
+            "cta_clicks": 79,
+            "cta_rate_pct": 0.66
+          },
+          {
+            "window": "0s-1s",
+            "playbacks_at_start": 15070,
+            "cta_clicks": 47,
+            "cta_rate_pct": 0.31
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_209",
+        "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+        "cta": "Shop Now",
+        "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.2s-3.1s",
+            "playbacks_at_start": 9724,
+            "cta_clicks": 82,
+            "cta_rate_pct": 0.84
+          },
+          {
+            "window": "1s-2.2s",
+            "playbacks_at_start": 12391,
+            "cta_clicks": 102,
+            "cta_rate_pct": 0.82
+          },
+          {
+            "window": "0s-1s",
+            "playbacks_at_start": 15685,
+            "cta_clicks": 61,
+            "cta_rate_pct": 0.39
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_251",
+        "changed_element": "This is the Hershey’s control in Northeast. The caption opens with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a…” The button reads “Shop Now”. Arm B contains the change. A…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hers…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_127",
+            "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_183",
+            "copy": "Look for the Affogato Creme Bar in your retailer’s current stock. Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retaile…",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_397",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_208",
+            "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_209",
+            "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_437",
+        "changed_element": "This is the Hershey’s control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check ava…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Hers…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_127",
+            "copy": "Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retailer.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_183",
+            "copy": "Look for the Affogato Creme Bar in your retailer’s current stock. Pick up an Affogato HERSHEY’S Creme Bar on your next grocery order. Check availability at a participating retaile…",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_86",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_209",
+            "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_208",
+            "copy": "Check which featured HERSHEY’S Creme Bars are available at a participating retailer.",
+            "cta": "Shop Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_27",
+    "decision_principle": "Buyers must lower cost per retained Creme Bar order without letting featured-bar substitution exceed 10 percent, so favor creative that confirms retailer availability and flavor choice rather than pushing one flavor that may be swapped out.",
+    "creative": {
+      "ad_130": {
+        "element": "video opening",
+        "change": "Move the Salted Caramel and Affogato pick-one reveal into the opening moments, ahead of the current front-loaded stretch.",
+        "reason": "The supplied 2.5s-6s window drew 10 clicks from 495 playbacks (2.02 pct) while 0s-2.5s drew 4 from 696 (0.57 pct), so the flavor reveal earned more CTA intent later in the cut."
+      },
+      "ad_128": {
+        "element": "video pacing",
+        "change": "Trim the 2.8s-4.2s stretch and carry the Salted Caramel lead plus the participating-retailer cue into the first 2.8s.",
+        "reason": "In this 6s file the 0s-2.8s window gave 4 clicks from 679 playbacks (0.59 pct) against 1 from 550 (0.18 pct) at 2.8s-4.2s, making the tail the weaker stretch."
+      },
+      "ad_129": {
+        "element": "video pacing",
+        "change": "Keep this 6s cut and tighten the opening so the pick-one flavor line lands earlier, before the 2.8s mark.",
+        "reason": "The same 6s file shows 5 clicks from 699 playbacks (0.72 pct) in 2.8s-4.2s versus 5 from 958 (0.52 pct) in 0s-2.8s, so attention converts better later here."
+      },
+      "ad_127": {
+        "element": "video opening",
+        "change": "Front-load the Affogato availability check into the opening seconds instead of holding it to the later stretch.",
+        "reason": "The 2.5s-6s window produced 3 clicks from 439 playbacks (0.68 pct) versus 3 from 622 (0.48 pct) in 0s-2.5s, so the availability message earns attention after the open."
+      },
+      "ad_183": {
+        "element": "headline",
+        "change": "Replace the duplicated opening line with one short headline naming Affogato availability, keeping the original body copy and Shop Now button.",
+        "reason": "The caption repeats the grocery-order line twice, and its segment list is empty, so no supplied playback evidence justifies the extra wording."
+      },
+      "ad_208": {
+        "element": "video opening",
+        "change": "Open on the participating-retailer availability question and keep the featured-bar naming, replacing the current generic first second.",
+        "reason": "The 0s-1s window gave 47 clicks from 15070 playbacks (0.31 pct) while 1s-2.2s gave 79 from 11905 (0.66 pct), so the opening second is the clear weak point."
+      },
+      "ad_209": {
+        "element": "video opening",
+        "change": "Keep this 6s asset and rebuild its first second around the availability question already used in the copy.",
+        "reason": "Its 0s-1s window gave 61 clicks from 15685 playbacks (0.39 pct) against 102 from 12391 (0.82 pct) at 1s-2.2s, and its later windows outrate the 15s version."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_251": {
+        "varied": "Arm B added an opening line telling shoppers to look for the Affogato Creme Bar in the retailer's current stock, ahead of the same Affogato caption.",
+        "note": "Audience, placement, offer, CTA and the creme-bars-15s asset were held fixed, so only copy wording differs; no arm results are supplied, so no outcome is claimed."
+      },
+      "ab-test_397": {
+        "varied": "Both arms use identical copy and the Shop Now button; the media files differ, a 15s cut for ad_208 and a 6s cut for ad_209.",
+        "note": "Ad_209's windows show higher CTA rates than ad_208's in the payload, so cut length is worth testing, but no arm totals or cost outcome are given."
+      },
+      "ab-test_437": {
+        "varied": "Arm B prepended an availability line about the retailer's current stock before the unchanged Affogato body copy and button.",
+        "note": "This restates ab-test_251 on the same two ads and the same creme-bars-15s asset, so treat the pair as one copy question, not independent evidence."
+      },
+      "ab-test_86": {
+        "varied": "The same two cuts are compared with the arms reversed: ad_209 at 6s against ad_208 at 15s, with identical copy and CTA.",
+        "note": "This mirrors ab-test_397 and points again at cut length; the payload gives no arm totals, so it confirms the question rather than a winner."
+      }
+    }
+  }
+}

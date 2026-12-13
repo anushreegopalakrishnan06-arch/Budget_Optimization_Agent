@@ -1,0 +1,160 @@
+{
+  "key": "bb799de929823dbba86b66b11128471ab588dfb59baa3b6a2fe0efd5b368e14d",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:55:56.062Z",
+  "session_id": "ses_d912bbe99ffe4FU93I8pLzoVHr",
+  "payload": {
+    "campaign_id": "campaign_17",
+    "brand": "Renault",
+    "brief": {
+      "title": "Renault · Get small fleets to a Kangoo test drive",
+      "goals": "",
+      "primary_metric": "Cost per attended eligible test drive.",
+      "qualifying_outcome": "One attended test drive in the featured trim per eligible business.",
+      "budget": "",
+      "deadline": "Within four days of the reporting cutoff and before the next dealer appointment release.",
+      "excerpt": "# Renault · Get small fleets to a Kangoo test drive - **Campaign ID** `campaign_17` ## What the campaign is about Get owner-operators and small fleet buyers in Greater London and the West Midlands to attend a Renault Kangoo E-Tech electric test drive at a participating dealer. ## Success criteria - **Primary metric** Cost per attended eligible test drive. - **Qualifying outcome** One attended test drive in the featured trim per eligible business. ## Budget - **Total budget** USD 810. - **Testing allowance** Up to USD 420 of the total. - **Decision deadline** Within four days of the reporting cutoff and before the next dealer appointment release."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "dealer_no_show_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 18,
+    "ads": [
+      {
+        "ad_id": "ad_79",
+        "copy": "discover Renault Kangoo Kangoo",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_75",
+        "copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_76",
+        "copy": "Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_80",
+        "copy": "book a test drive at a retailer near you Renault Kangoo E-Tech electric",
+        "cta": "Book Now",
+        "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_168",
+        "copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive. Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "Learn More",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_169",
+        "copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive. Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "cta": "See Details",
+        "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_184",
+        "changed_element": "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B conta…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Renault control…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_75",
+            "copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_169",
+            "copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive. Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a t…",
+            "cta": "See Details"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_632",
+        "changed_element": "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B conta…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Rena…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_75",
+            "copy": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_168",
+            "copy": "Ask a participating dealer to book a Kangoo E-Tech electric test drive. Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a t…",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_17",
+    "decision_principle": "Protect the 18% dealer no-show ceiling while pushing cost per attended eligible test drive down, so favor booking-intent creative only where it does not inflate no-shows.",
+    "creative": {
+      "ad_79": {
+        "element": "headline",
+        "change": "Rewrite the headline as a full sentence naming the Kangoo E-Tech electric and the dealer test drive, and keep the existing image.",
+        "reason": "The copy is a lowercase fragment that repeats the model name and never mentions a test drive, so it cannot carry the attended-test-drive goal."
+      },
+      "ad_75": {
+        "element": "call to action",
+        "change": "Keep the route question and the look-before-you-book line, but switch the button from Learn More to Book Now.",
+        "reason": "The copy already ends on a test drive, yet the softer button sits beside booking-intent ads in the same set."
+      },
+      "ad_76": {
+        "element": "headline",
+        "change": "Keep this headline and the Book Now button unchanged; it is the clearest fleet-to-test-drive pairing in the set.",
+        "reason": "It names small fleets, the featured electric trim, a participating dealer, and the workday benefit in one line."
+      },
+      "ad_80": {
+        "element": "headline",
+        "change": "Replace the lowercase retailer fragment with a sentence naming small fleets and the Kangoo E-Tech electric, keeping the Book Now button.",
+        "reason": "The button asks for a booking the copy never sets up, and the retailer wording drops the dealer and workday framing used elsewhere."
+      },
+      "ad_168": {
+        "element": "new creative brief",
+        "change": "Use this dealer-booking opener as the template for the next ad and drop the repeated route question from the body.",
+        "reason": "The opener states the participating-dealer booking ask that the control copy leaves implicit, which suits the attended-test-drive metric."
+      },
+      "ad_169": {
+        "element": "call to action",
+        "change": "Keep the dealer-booking opener but replace See Details with Book Now so the button matches the ask.",
+        "reason": "The copy explicitly asks the dealer to book a test drive while the button only offers details."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_184": {
+        "varied": "The caption gained a participating-dealer booking sentence and the button changed from Learn More to See Details.",
+        "note": "Two elements moved at once, so any difference cannot be credited to the caption alone; separating them would clarify the creative call."
+      },
+      "ab-test_632": {
+        "varied": "The caption gained a participating-dealer booking sentence; the button stayed Learn More in both arms.",
+        "note": "This isolates the booking opener, making it the cleaner read on whether dealer-booking language belongs in the copy."
+      }
+    }
+  }
+}
