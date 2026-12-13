@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-13T11:01:49.362Z",
+  "output": "output.csv",
+  "cases": 500,
+  "campaigns": 30,
+  "model": "opencode/big-pickle",
+  "mode": "cache",
+  "model_notes": 30,
+  "duration_ms": 126
+}
