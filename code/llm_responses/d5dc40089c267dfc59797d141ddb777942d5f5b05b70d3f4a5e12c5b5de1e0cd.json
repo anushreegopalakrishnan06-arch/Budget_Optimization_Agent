@@ -1,0 +1,230 @@
+{
+  "key": "d5dc40089c267dfc59797d141ddb777942d5f5b05b70d3f4a5e12c5b5de1e0cd",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:55:33.469Z",
+  "session_id": "ses_d912c143fffeSKBeSaZNP344ci",
+  "payload": {
+    "campaign_id": "campaign_16",
+    "brand": "Amul",
+    "brief": {
+      "title": "Amul · Bring people to a new Amul parlour",
+      "goals": "",
+      "primary_metric": "Cost per verified in-store purchase.",
+      "qualifying_outcome": "One eligible paid purchase per campaign code confirmed by a synthetic store receipt.",
+      "budget": "",
+      "deadline": "Within two days of the reporting cutoff and before the next weekend promotion.",
+      "excerpt": "# Amul · Bring people to a new Amul parlour - **Campaign ID** `campaign_16` ## What the campaign is about Bring nearby shoppers into participating Amul parlours in Parbhani and Nashik, Maharashtra, and turn those visits into paid in-store purchases. ## Success criteria - **Primary metric** Cost per verified in-store purchase. - **Qualifying outcome** One eligible paid purchase per campaign code confirmed by a synthetic store receipt. ## Budget - **Total budget** USD 450. - **Testing allowance** Up to USD 220 of the total. - **Decision deadline** Within two days of the reporting cutoff and before the next weekend promotion."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "invalid_campaign_code_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_73",
+        "copy": "Milky Goodness. Creamy Treats. Have it all at Amul Parlour near you. Visit us to add a wide range of Amul Products to your cart.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_74",
+        "copy": "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_72",
+        "copy": "Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.",
+        "cta": "Learn more",
+        "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_71",
+        "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_167",
+        "copy": "Visit the Panchvati parlour in Nashik for this campaign. In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_188",
+        "copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+        "cta": "Learn more",
+        "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_457",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_71",
+            "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_167",
+            "copy": "Visit the Panchvati parlour in Nashik for this campaign. In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_167",
+            "copy": "Visit the Panchvati parlour in Nashik for this campaign. In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_52",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_71",
+            "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_167",
+            "copy": "Visit the Panchvati parlour in Nashik for this campaign. In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_167",
+            "copy": "Visit the Panchvati parlour in Nashik for this campaign. In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_638",
+        "changed_element": "This is the Amul control in Nashik. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”. Arm B contains the change. Primary ad…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Amul contro…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_71",
+            "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_188",
+            "copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_188",
+            "copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+            "cta": "Learn more"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_639",
+        "changed_element": "This is the Amul control in Nashik. Arm B contains the change. Primary ad copy language from English to Marathi. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the co…",
+        "held_fixed": "The Amul control ran on Facebook feed in Nashik on 2026-05-11. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offe…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_71",
+            "copy": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_188",
+            "copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_188",
+            "copy": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+            "cta": "Learn more"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_16",
+    "decision_principle": "Protect cost per verified in-store purchase without letting the invalid campaign code rate exceed 10 percent, so every edit must make the parlour visit and code redemption clearer rather than broader.",
+    "creative": {
+      "ad_73": {
+        "element": "headline",
+        "change": "Keep this image crop and rewrite the headline to lead with the Parbhani parlour visit instead of a brand-wide product range.",
+        "reason": "The copy lists Milky Goodness and Creamy Treats before naming a nearby parlour, so the Learn more click has no clear store action behind it."
+      },
+      "ad_74": {
+        "element": "headline",
+        "change": "Keep the Panchvati Nashik scooping parlour line first and shorten the feast-for-all-ice-cream-lovers opener behind it.",
+        "reason": "The image is the Nashik scooping parlour frame, so an opening line that names that counter gives the Learn more CTA a concrete destination."
+      },
+      "ad_72": {
+        "element": "headline",
+        "change": "Keep this location-first Parbhani opening line and reuse it as the headline pattern for the other Parbhani creative.",
+        "reason": "It names the participating parlour and the in-store scoops in one line, which is the shortest path from the Learn more click to a counter visit."
+      },
+      "ad_71": {
+        "element": "headline",
+        "change": "Keep this Panchvati Nashik flavour-at-the-counter line unchanged as the English Nashik control.",
+        "reason": "It carries the market, the parlour and the counter action, and the recorded comparisons use it as the baseline against the added-sentence and Marathi arms."
+      },
+      "ad_167": {
+        "element": "headline",
+        "change": "Keep only one location line and drop the repeated Panchvati sentence so the headline reads once.",
+        "reason": "The copy opens with a campaign visit line and then repeats the original caption, which doubles the text around the same single Learn more CTA."
+      },
+      "ad_188": {
+        "element": "headline",
+        "change": "Keep the Marathi opening line as its own language arm and pair it with the same counter flavour prompt as the English control.",
+        "reason": "This is the translated caption on the Nashik scooping parlour image, and the recorded comparisons test language alone while holding media, offer and CTA fixed."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_457": {
+        "varied": "Arm B adds a leading sentence to the same English caption, while offer, CTA, media, market, channel and delivery dates stay fixed.",
+        "note": "Only copy length and wording moved, so treat this as a wording test and do not read a winner into it here."
+      },
+      "ab-test_52": {
+        "varied": "Arm B adds a leading sentence to the same English caption, with offer, CTA, media, market, channel and delivery dates held fixed.",
+        "note": "It repeats the added-sentence design, so any readout speaks to headline length on the same offer rather than to a new creative idea."
+      },
+      "ab-test_638": {
+        "varied": "Control is the English caption and arm B is the Marathi translation, with audience, platform, placement, dates, media, offer, destination, CTA label and spend fixed.",
+        "note": "This isolates caption language for Nashik shoppers, so let the primary metric decide language rather than assumption."
+      },
+      "ab-test_639": {
+        "varied": "Control English caption against the Marathi translation on Facebook feed in Nashik on 2026-05-11, with media, offer, destination, CTA and spend fixed.",
+        "note": "Placement and date are pinned, so this is a clean language readout to check against the invalid campaign code limit before scaling either arm."
+      }
+    }
+  }
+}

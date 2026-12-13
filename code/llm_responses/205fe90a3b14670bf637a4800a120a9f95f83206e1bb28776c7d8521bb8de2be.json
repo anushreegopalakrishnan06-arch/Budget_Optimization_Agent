@@ -1,0 +1,381 @@
+{
+  "key": "205fe90a3b14670bf637a4800a120a9f95f83206e1bb28776c7d8521bb8de2be",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:47:42.286Z",
+  "session_id": "ses_d9133c799ffeocqJ4OPkhJfuJ5",
+  "payload": {
+    "campaign_id": "campaign_03",
+    "brand": "Starbucks",
+    "brief": {
+      "title": "Starbucks · From ad click to first app order",
+      "goals": "",
+      "primary_metric": "Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts…",
+      "qualifying_outcome": "A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attributi…",
+      "budget": "",
+      "deadline": "Within 48 hours of the reporting cutoff.",
+      "excerpt": "# Starbucks · From ad click to first app order - **Campaign ID** `campaign_03` ## What the campaign is about Get adults with iPhones in Seattle and Boston to install the Starbucks app for the first time and place an order at a participating store. The campaign focuses on the convenience of mobile ordering and the benefits of Starbucks Rewards. ## Success criteria - **Primary metric** Cost per first fulfilled in-app order from an attributed new install. Count each new customer once and exclude canceled, refunded and duplicate orders. Compare spend and orders from the same cohorts whose attribution and fulfillment windows have settled. - **Qualifying outcome** A person clicks the ad, installs the app for the first time within 24 hours, and places their first paid in-app order within 48 hours of that install. The order must be fulfilled at a participating store. These are the exercise’s attribution windows. ## Budget - **Total budget** USD 580. - **Testing allowance** Up to USD 280 of the total. - **Decision deadline** Within 48 hours of the reporting cutoff."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_12",
+        "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_16",
+        "copy": "Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3.1s-6.4s",
+            "playbacks_at_start": 601,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.17
+          },
+          {
+            "window": "0s-3.1s",
+            "playbacks_at_start": 893,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.11
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_13",
+        "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3s-4s",
+            "playbacks_at_start": 690,
+            "cta_clicks": 36,
+            "cta_rate_pct": 5.22
+          },
+          {
+            "window": "4s-7.8s",
+            "playbacks_at_start": 580,
+            "cta_clicks": 15,
+            "cta_rate_pct": 2.59
+          },
+          {
+            "window": "7.8s-10s",
+            "playbacks_at_start": 431,
+            "cta_clicks": 8,
+            "cta_rate_pct": 1.86
+          },
+          {
+            "window": "0s-3s",
+            "playbacks_at_start": 1180,
+            "cta_clicks": 14,
+            "cta_rate_pct": 1.19
+          },
+          {
+            "window": "2s-4s",
+            "playbacks_at_start": 363,
+            "cta_clicks": 4,
+            "cta_rate_pct": 1.1
+          },
+          {
+            "window": "0s-2s",
+            "playbacks_at_start": 519,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.39
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_14",
+        "copy": "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-3.1s",
+            "playbacks_at_start": 567,
+            "cta_clicks": 10,
+            "cta_rate_pct": 1.76
+          },
+          {
+            "window": "3.1s-6.4s",
+            "playbacks_at_start": 390,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.51
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_15",
+        "copy": "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-2s",
+            "playbacks_at_start": 738,
+            "cta_clicks": 6,
+            "cta_rate_pct": 0.81
+          },
+          {
+            "window": "2s-4s",
+            "playbacks_at_start": 519,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.58
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_146",
+        "copy": "Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_192",
+        "copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Learn More",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.2s-2.8s",
+            "playbacks_at_start": 7845,
+            "cta_clicks": 57,
+            "cta_rate_pct": 0.73
+          },
+          {
+            "window": "2.8s-3.9s",
+            "playbacks_at_start": 6157,
+            "cta_clicks": 45,
+            "cta_rate_pct": 0.73
+          },
+          {
+            "window": "0s-1.2s",
+            "playbacks_at_start": 9931,
+            "cta_clicks": 34,
+            "cta_rate_pct": 0.34
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_193",
+        "copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+        "cta": "Install Now",
+        "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "7.1s-10s",
+            "playbacks_at_start": 6513,
+            "cta_clicks": 62,
+            "cta_rate_pct": 0.95
+          },
+          {
+            "window": "3.2s-7.1s",
+            "playbacks_at_start": 8298,
+            "cta_clicks": 78,
+            "cta_rate_pct": 0.94
+          },
+          {
+            "window": "0s-3.2s",
+            "playbacks_at_start": 10505,
+            "cta_clicks": 46,
+            "cta_rate_pct": 0.44
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_01",
+        "changed_element": "This is the Starbucks control in Boston. The caption opens with “On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.” The button reads “Install Now”. Arm B contains the change…",
+        "held_fixed": "Both arms shared copy, CTA label, offer, audience, placement, delivery dates, and total arm spend. The Starbucks control ran on Facebook feed in Boston on 2026…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_13",
+            "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_12",
+            "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_219",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_13",
+            "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_146",
+            "copy": "Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_146",
+            "copy": "Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_249",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_192",
+            "copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_193",
+            "copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_394",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_193",
+            "copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_192",
+            "copy": "Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_412",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_13",
+            "copy": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_146",
+            "copy": "Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_146",
+            "copy": "Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+            "cta": "Install Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_03",
+    "decision_principle": "Protect the primary cost per first fulfilled in-app order while keeping the seven-day uninstall rate at or below 10 pct, so no creative edit may trade install quality for cheaper clicks.",
+    "creative": {
+      "ad_12": {
+        "element": "new creative brief",
+        "change": "Keep the tight-break line and the pickup-time promise, and produce a short video cut using the same copy and the Install Now button.",
+        "reason": "This static ad is the counterpart of the scheduled-pickup video arm in ab-test_01, where copy, CTA, offer, audience and spend were held fixed, so only the format differs."
+      },
+      "ad_16": {
+        "element": "video opening",
+        "change": "Keep the payment and Rewards promise but lead the 0s-3.1s opening with the app order and Rewards payoff instead of the payment options.",
+        "reason": "The same media runs as ad_14, whose 0s-3.1s window reports 1.76 pct from 567 playbacks versus 0.11 pct from 893 here; the 3.1s-6.4s window drew one click at 0.17 pct."
+      },
+      "ad_13": {
+        "element": "video pacing",
+        "change": "Keep the copy and CTA, and restructure the opening so the pickup-time payoff that lands at 3s-4s arrives closer to the first second.",
+        "reason": "The 3s-4s window carries the strongest CTA rate at 5.22 pct from 690 playbacks, while 0s-2s and 0s-3s sit at 0.39 pct and 1.19 pct."
+      },
+      "ad_14": {
+        "element": "video pacing",
+        "change": "Keep this copy and shorten the 3.1s-6.4s stretch, since the opening already carries the order-ahead, payment and Rewards message.",
+        "reason": "0s-3.1s returns 10 clicks at 1.76 pct from 567 playbacks, while 3.1s-6.4s falls to 0.51 pct from 390."
+      },
+      "ad_15": {
+        "element": "video opening",
+        "change": "Keep the coffee-break line but rebuild the 0s-2s opening around choosing a pickup time, the action the campaign actually rewards.",
+        "reason": "Both supplied windows stay under 1 pct, 0.81 pct from 738 playbacks and 0.58 pct from 519, far below the 5.22 pct the same media reaches at 3s-4s in ad_13."
+      },
+      "ad_146": {
+        "element": "headline",
+        "change": "Keep the new first sentence about choosing a pickup time before you leave and delete the repeated tight-break sentence behind it.",
+        "reason": "This is the treatment in ab-test_219 and ab-test_412, where the added opener is the only copy change against the same media, CTA, offer and audience."
+      },
+      "ad_192": {
+        "element": "call to action",
+        "change": "Replace Learn More with Install Now so the button matches the first-install outcome the campaign is buying.",
+        "reason": "Every supplied window stays near or below 0.73 pct, led by 7845 and 6157 playbacks, and ab-test_249 and ab-test_394 pair this ad against the Install Now version."
+      },
+      "ad_193": {
+        "element": "video opening",
+        "change": "Keep the Install Now button and move the late pickup-time payoff into the 0s-3.2s opening.",
+        "reason": "0s-3.2s converts at 0.44 pct from 10505 playbacks, while 3.2s-7.1s reaches 0.94 pct and 7.1s-10s 0.95 pct from smaller audiences."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_01": {
+        "varied": "The Boston control is the scheduled-pickup video; arm B repeats the same copy and Install Now CTA as a static ad with no media file.",
+        "note": "Only the media format differs, so keep copy, CTA and offer fixed and judge the video cut against the static before rewriting the caption."
+      },
+      "ab-test_219": {
+        "varied": "The treatment adds a sentence about choosing a pickup time before you leave ahead of the incumbent's tight-break line.",
+        "note": "The added opener is the sole change, and the arms list shows the treatment ad twice, so treat it as one variant, not a second arm."
+      },
+      "ab-test_249": {
+        "varied": "Arm A keeps the pickup-time copy with Learn More; arm B uses the same copy and media with Install Now.",
+        "note": "The button label is the real difference, so the install-button version is the one to hold against the Learn More control."
+      },
+      "ab-test_394": {
+        "varied": "The same pairing with the arms reversed: Install Now runs first and Learn More second on identical copy and media.",
+        "note": "It mirrors ab-test_249, so read the two together as one CTA test and do not count them as two separate results."
+      },
+      "ab-test_412": {
+        "varied": "The treatment again adds a pickup-time opener before the incumbent's tight-break sentence, holding media, CTA, market, channel and dates.",
+        "note": "It repeats the ab-test_219 design with mutually exclusive assignment, so treat it as confirmation of that single opening-line change."
+      }
+    }
+  }
+}

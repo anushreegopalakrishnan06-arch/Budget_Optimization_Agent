@@ -1,0 +1,232 @@
+{
+  "key": "5c5c9805023a471af10e42e6762f4c7cd76b50d401b6d4209dea88260f1bdfd7",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:51:06.026Z",
+  "session_id": "ses_d91307777ffesefVyoROTfAxvx",
+  "payload": {
+    "campaign_id": "campaign_08",
+    "brand": "Apple",
+    "brief": {
+      "title": "Apple · Get more shoppers to price a phone trade-in",
+      "goals": "",
+      "primary_metric": "Cost per completed eligible trade-in estimate.",
+      "qualifying_outcome": "Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition.",
+      "budget": "",
+      "deadline": "Within four days of the reporting cutoff and before the modeled trade-in values change.",
+      "excerpt": "# Apple · Get more shoppers to price a phone trade-in - **Campaign ID** `campaign_08` ## What the campaign is about Encourage owners of eligible iPhones and Android phones in California and New York to complete a trade-in estimate when considering an iPhone 18 Pro upgrade. ## Success criteria - **Primary metric** Cost per completed eligible trade-in estimate. - **Qualifying outcome** Count the first completed estimate in the campaign’s trade-in flow for a supported device and condition. ## Budget - **Total budget** USD 780. - **Testing allowance** Up to USD 390 of the total. - **Decision deadline** Within four days of the reporting cutoff and before the modeled trade-in values change."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "invalid_estimate_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8,
+    "ads": [
+      {
+        "ad_id": "ad_37",
+        "copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_40",
+        "copy": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_38",
+        "copy": "Thinking about an upgrade? Check the trade-in estimate for your current iPhone based on its model and condition.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_39",
+        "copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Shop Now",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_154",
+        "copy": "Check whether your Android model qualifies before starting an estimate. Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_155",
+        "copy": "Check whether your Android model qualifies before starting an estimate. Save on a new iPhone 18 Pro by trading in your Android phone.",
+        "cta": "Learn More",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_214",
+        "copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_215",
+        "copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+        "cta": "Check trade-in value",
+        "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_318",
+        "changed_element": "This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line t…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Appl…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_37",
+            "copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+            "cta": "Check trade-in value"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_154",
+            "copy": "Check whether your Android model qualifies before starting an estimate. Save on a new iPhone 18 Pro by trading in your Android phone.",
+            "cta": "Check trade-in value"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_347",
+        "changed_element": "This is the Apple control in California. The caption opens with “Save on a new iPhone 18 Pro by trading in your Android phone.” The button reads “Check trade-in value”. Arm B contains the change. Added an opening line t…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Apple control r…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_37",
+            "copy": "Save on a new iPhone 18 Pro by trading in your Android phone.",
+            "cta": "Check trade-in value"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_155",
+            "copy": "Check whether your Android model qualifies before starting an estimate. Save on a new iPhone 18 Pro by trading in your Android phone.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_454",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_215",
+            "copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+            "cta": "Check trade-in value"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_214",
+            "copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+            "cta": "Check trade-in value"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_93",
+        "changed_element": "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_214",
+            "copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+            "cta": "Check trade-in value"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_215",
+            "copy": "Check your current phone model and condition for an eligible trade-in estimate.",
+            "cta": "Check trade-in value"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_08",
+    "decision_principle": "Protect the 8% invalid estimate limit by pre-qualifying device eligibility, while lowering cost per completed estimate with copy and buttons that name the estimate step.",
+    "creative": {
+      "ad_37": {
+        "element": "headline",
+        "change": "Keep the Android trade-in headline and add one short opening line asking owners to confirm their model qualifies.",
+        "reason": "The caption and Check trade-in value button already fit the Android asset. Adding eligibility text first is the only change this control was tested against in ab-test_318."
+      },
+      "ad_40": {
+        "element": "call to action",
+        "change": "Replace Shop Now with Check trade-in value so the button names the estimate the campaign pays for.",
+        "reason": "Shop Now asks for a generic store visit, while the primary metric counts only completed eligible estimates. The button should promise the step being measured."
+      },
+      "ad_38": {
+        "element": "call to action",
+        "change": "Change the button from Shop Now to Check trade-in value to match the estimate wording already in this caption.",
+        "reason": "The copy already asks owners to check an estimate from model and condition, which mirrors the eligibility screen. The button should repeat that ask instead of a generic shop prompt."
+      },
+      "ad_39": {
+        "element": "call to action",
+        "change": "Swap Shop Now for Check trade-in value and leave the existing Android caption in place.",
+        "reason": "This caption repeats ad_37 but pairs it with a generic button. The qualifying outcome is a completed estimate, so name that action on the Android version too."
+      },
+      "ad_154": {
+        "element": "headline",
+        "change": "Keep the opening eligibility line and the Check trade-in value button as the Android template and reuse them unchanged.",
+        "reason": "In ab-test_318 this arm adds the qualifier and holds the button fixed, making it the cleaner Android read on whether pre-qualifying protects the invalid estimate limit."
+      },
+      "ad_155": {
+        "element": "call to action",
+        "change": "Restore the button to Check trade-in value and leave the opening eligibility line untouched.",
+        "reason": "ab-test_347 changed both the opening line and the button to Learn More, so the label cannot be judged alone. Align the button with the estimate step being counted."
+      },
+      "ad_214": {
+        "element": "image crop",
+        "change": "Pair this caption with the Android trade-in image and keep the Check trade-in value button as listed.",
+        "reason": "Copy and button match ad_215 in the listed arms; only the media path differs. Use the device type in the asset to reinforce the eligibility the copy asks owners to check."
+      },
+      "ad_215": {
+        "element": "image crop",
+        "change": "Match the image file to the phone type the viewer is trading in, keeping this caption and button unchanged.",
+        "reason": "The listed arms of ab-test_454 and ab-test_93 hold copy and button fixed and differ only in media path, so the asset is the open element for this generic caption."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_318": {
+        "varied": "Arm B added an opening line asking Android owners to check model eligibility before starting; the rest of the copy and the Check trade-in value button stayed the same.",
+        "note": "This isolates the pre-qualifying line. Judge it on cost per completed estimate while keeping invalid estimates within the 8% limit, not on creative preference."
+      },
+      "ab-test_347": {
+        "varied": "Two elements moved: the added eligibility opening line and the button, which changed from Check trade-in value to Learn More.",
+        "note": "Because two elements changed, any difference cannot be credited to the button or the line alone. Rerun with only the call to action changed."
+      },
+      "ab-test_454": {
+        "varied": "The listed arms carry identical copy and the same Check trade-in value button; only the image file differs, Android trade-in versus iPhone trade-in.",
+        "note": "The payload asks the buyer to verify the served treatment in the catalog and export. Judge on cost per completed estimate and the 8% invalid rate without assuming a result."
+      },
+      "ab-test_93": {
+        "varied": "The same two ads as ab-test_454 with the arms reversed: matching copy and button, with only the image file differing in the listed arms.",
+        "note": "Treat it as a mirrored pairing, read together with ab-test_454. Confirm the served treatment and do not infer results the payload does not contain."
+      }
+    }
+  }
+}

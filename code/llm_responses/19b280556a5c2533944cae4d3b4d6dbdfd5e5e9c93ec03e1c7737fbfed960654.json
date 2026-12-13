@@ -1,0 +1,147 @@
+{
+  "key": "19b280556a5c2533944cae4d3b4d6dbdfd5e5e9c93ec03e1c7737fbfed960654",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:58:17.789Z",
+  "session_id": "ses_d9129a3afffeJY1fbZld7hd0hF",
+  "payload": {
+    "campaign_id": "campaign_21",
+    "brand": "PUMA",
+    "brief": {
+      "title": "PUMA · Turn early-access interest into a first PUMA app order",
+      "goals": "",
+      "primary_metric": "Cost per fulfilled first app order.",
+      "qualifying_outcome": "One paid, fulfilled first order after an attributed new installation.",
+      "budget": "",
+      "deadline": "Within four days of the reporting cutoff and before the featured drop expires.",
+      "excerpt": "# PUMA · Turn early-access interest into a first PUMA app order - **Campaign ID** `campaign_21` ## What the campaign is about Turn interest in early access and app exclusives into first PUMA app orders. The campaign targets mobile shoppers in Colorado and Texas who have yet to place an order through the app. ## Success criteria - **Primary metric** Cost per fulfilled first app order. - **Qualifying outcome** One paid, fulfilled first order after an attributed new installation. ## Budget - **Total budget** USD 740. - **Testing allowance** Up to USD 370 of the total. - **Decision deadline** Within four days of the reporting cutoff and before the featured drop expires."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "seven_day_uninstall_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_99",
+        "copy": "Shop the PUMA App for exclusive drops, offers, and more. It's Better On The App",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_100",
+        "copy": "Early Access and much more are waiting for you on the PUMA App PUMA APP",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_98",
+        "copy": "Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_97",
+        "copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_174",
+        "copy": "Check the PUMA app for products you can order during the drop. Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "cta": "Install Now",
+        "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_528",
+        "changed_element": "This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placi…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_97",
+            "copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_174",
+            "copy": "Check the PUMA app for products you can order during the drop. Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+            "cta": "Install Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_85",
+        "changed_element": "This is the PUMA control in Colorado. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”. Arm B contains the c…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_97",
+            "copy": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_174",
+            "copy": "Check the PUMA app for products you can order during the drop. Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+            "cta": "Install Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_21",
+    "decision_principle": "Protect the seven-day uninstall rate at or below 10 percent while lowering cost per fulfilled first app order, so favor install quality over raw install volume.",
+    "creative": {
+      "ad_99": {
+        "element": "headline",
+        "change": "Keep the exclusives-first headline, then add a plain line that a first app order starts after the install.",
+        "reason": "The copy promises exclusive drops and offers plus the Better On The App tagline, but never mentions a first order, so Install Now asks for an install with no stated payoff."
+      },
+      "ad_100": {
+        "element": "headline",
+        "change": "Lead with the early-access hook and cut the repeated app naming so the headline reads as one offer.",
+        "reason": "The line says early access is waiting, then repeats the brand and app name; the Install Now button inherits an ask without a clear next step."
+      },
+      "ad_98": {
+        "element": "call to action",
+        "change": "Keep Install Now as the button and move the first-app-order sentence up so it sits beside it.",
+        "reason": "The copy already tells shoppers on their phones to open the app and place a first order, so that wording needs to be adjacent to the install button."
+      },
+      "ad_97": {
+        "element": "headline",
+        "change": "Keep the early-access question as the opening and keep the first-order line immediately after it.",
+        "reason": "This control pairs the early-access question with a browse-then-order instruction, and its image is the early-access asset rather than the exclusives one, so the copy carries the distinction."
+      },
+      "ad_174": {
+        "element": "headline",
+        "change": "Remove the added drop-order opening and return to the single early-access question.",
+        "reason": "The added sentence repeats the order instruction the second sentence already makes, giving two asks before the Install Now button."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_528": {
+        "varied": "Only the opening line differed: one arm led with the early-access question, the other added a drop-order sentence ahead of that same question, with media, offer, CTA label and spend held fixed.",
+        "note": "Both arms used the same image and Install Now button, so any gap in cost per first order belongs to the added opening text, not to the assets."
+      },
+      "ab-test_85": {
+        "varied": "Same arms as the other PUMA test: the control caption against the version with the extra drop-order line ahead of it, with media, offer, CTA label and spend fixed.",
+        "note": "The recorded difference sits in the caption opening, so attribute any gap to that added line rather than to the Install Now button both arms shared."
+      }
+    }
+  }
+}

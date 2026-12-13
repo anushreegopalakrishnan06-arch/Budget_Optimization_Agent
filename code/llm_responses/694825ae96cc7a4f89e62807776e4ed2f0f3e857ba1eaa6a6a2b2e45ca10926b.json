@@ -1,0 +1,321 @@
+{
+  "key": "694825ae96cc7a4f89e62807776e4ed2f0f3e857ba1eaa6a6a2b2e45ca10926b",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T10:05:37.353Z",
+  "session_id": "ses_d9123df15ffeXXIr4qOTyzhggQ",
+  "payload": {
+    "campaign_id": "campaign_30",
+    "brand": "GitHub",
+    "brief": {
+      "title": "GitHub · Get more teams to complete a first GitHub Copilot app workflow",
+      "goals": "",
+      "primary_metric": "Cost per first verified completed workflow.",
+      "qualifying_outcome": "One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and after workflow verification closes.",
+      "excerpt": "# GitHub · Get more teams to complete a first GitHub Copilot app workflow - **Campaign ID** `campaign_30` ## What the campaign is about Get developers and maintainers in the US Northeast and on the West Coast to download the GitHub Copilot app and complete their first verified workflow in a practice organization. ## Success criteria - **Primary metric** Cost per first verified completed workflow. - **Qualifying outcome** One first completed starter workflow after an attributed new installation, verified against the exercise’s expected output. ## Budget - **Total budget** USD 530. - **Testing allowance** Up to USD 260 of the total. - **Decision deadline** Within three days of the reporting cutoff and after workflow verification closes."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "workflow_verification_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12,
+    "ads": [
+      {
+        "ad_id": "ad_141",
+        "copy": "Apply one update wherever it’s needed, then review the results in the GitHub Copilot app. One patch, every repo",
+        "cta": "Download",
+        "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.2s-4.2s",
+            "playbacks_at_start": 438,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.23
+          },
+          {
+            "window": "0s-1.2s",
+            "playbacks_at_start": 507,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.2
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_142",
+        "copy": "Turn merged PRs into release notes automatically. Schedule the GitHub Copilot app to summarize the week’s key changes and draft an update.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.3s-3.1s",
+            "playbacks_at_start": 823,
+            "cta_clicks": 24,
+            "cta_rate_pct": 2.92
+          },
+          {
+            "window": "0s-1.3s",
+            "playbacks_at_start": 996,
+            "cta_clicks": 12,
+            "cta_rate_pct": 1.2
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_139",
+        "copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.3s-3.1s",
+            "playbacks_at_start": 452,
+            "cta_clicks": 6,
+            "cta_rate_pct": 1.33
+          },
+          {
+            "window": "0s-1.3s",
+            "playbacks_at_start": 529,
+            "cta_clicks": 4,
+            "cta_rate_pct": 0.76
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_140",
+        "copy": "Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.",
+        "cta": "Download",
+        "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.2s-4.2s",
+            "playbacks_at_start": 886,
+            "cta_clicks": 11,
+            "cta_rate_pct": 1.24
+          },
+          {
+            "window": "0s-1.2s",
+            "playbacks_at_start": 1067,
+            "cta_clicks": 7,
+            "cta_rate_pct": 0.66
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_187",
+        "copy": "Verify the assigned workflow result before finishing the exercise. Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_202",
+        "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "5.2s-6.2s",
+            "playbacks_at_start": 4128,
+            "cta_clicks": 35,
+            "cta_rate_pct": 0.85
+          },
+          {
+            "window": "3.8s-5.2s",
+            "playbacks_at_start": 5260,
+            "cta_clicks": 44,
+            "cta_rate_pct": 0.84
+          },
+          {
+            "window": "2.7s-3.8s",
+            "playbacks_at_start": 6659,
+            "cta_clicks": 26,
+            "cta_rate_pct": 0.39
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_203",
+        "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+        "cta": "Download",
+        "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "10.8s-11.6s",
+            "playbacks_at_start": 4630,
+            "cta_clicks": 40,
+            "cta_rate_pct": 0.86
+          },
+          {
+            "window": "9.6s-10.8s",
+            "playbacks_at_start": 5899,
+            "cta_clicks": 50,
+            "cta_rate_pct": 0.85
+          },
+          {
+            "window": "8.7s-9.6s",
+            "playbacks_at_start": 7468,
+            "cta_clicks": 30,
+            "cta_rate_pct": 0.4
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_268",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_203",
+            "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+            "cta": "Download"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_202",
+            "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+            "cta": "Download"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_355",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_139",
+            "copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+            "cta": "Download"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_187",
+            "copy": "Verify the assigned workflow result before finishing the exercise. Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your pr…",
+            "cta": "Download"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_187",
+            "copy": "Verify the assigned workflow result before finishing the exercise. Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your pr…",
+            "cta": "Download"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_541",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_139",
+            "copy": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.",
+            "cta": "Download"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_187",
+            "copy": "Verify the assigned workflow result before finishing the exercise. Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your pr…",
+            "cta": "Download"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_187",
+            "copy": "Verify the assigned workflow result before finishing the exercise. Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your pr…",
+            "cta": "Download"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_627",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_202",
+            "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+            "cta": "Download"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_203",
+            "copy": "Run the assigned GitHub Copilot release-notes workflow and verify the result in your practice organization.",
+            "cta": "Download"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_30",
+    "decision_principle": "Protect the 12% workflow verification failure limit while lowering cost per verified completed workflow; judge video edits only on the supplied playback windows rather than assumed views.",
+    "creative": {
+      "ad_141": {
+        "element": "new creative brief",
+        "change": "Rebuild the ad around one assigned release-notes workflow and its verification step, keeping the Download CTA.",
+        "reason": "The one-patch copy does not name the practice-organization workflow or the verification check that defines a qualifying outcome; its two supplied segments show 0.23% and 0.2% CTA rates."
+      },
+      "ad_142": {
+        "element": "video pacing",
+        "change": "Keep the 1.3s-3.1s segment intact, then make the practice-organization verification step explicit before the Download CTA.",
+        "reason": "That segment drew 24 CTA clicks from 823 playbacks, a 2.92% CTA rate, versus 1.2% from 0s-1.3s; keep its momentum but make the qualifying verification step clear."
+      },
+      "ad_139": {
+        "element": "video opening",
+        "change": "Lead with the 1.3s-3.1s segment and state the practice-organization verification step in the opening.",
+        "reason": "The 1.3s-3.1s window had a 1.33% CTA rate versus 0.76% at 0s-1.3s, so the stronger workflow footage should not sit behind a weaker opening."
+      },
+      "ad_140": {
+        "element": "video pacing",
+        "change": "Tighten the 0s-1.2s opening and move the 1.2s-4.2s workflow verification moment earlier.",
+        "reason": "The 1.2s-4.2s segment reached a 1.24% CTA rate versus 0.66% at 0s-1.2s, and the copy already promises verification."
+      },
+      "ad_187": {
+        "element": "headline",
+        "change": "Replace the duplicated workflow instruction with one verification-led headline and keep the Download CTA.",
+        "reason": "The copy repeats the release-notes workflow request and supplies no playback windows, so a timing edit cannot be justified from this payload."
+      },
+      "ad_202": {
+        "element": "video pacing",
+        "change": "Trim the 2.7s-3.8s stretch and keep the pacing of the 3.8s-5.2s and 5.2s-6.2s segments.",
+        "reason": "CTA rate is 0.39% in 2.7s-3.8s but 0.84% in 3.8s-5.2s and 0.85% in 5.2s-6.2s, so the mid-video lag is the clearest pacing fix."
+      },
+      "ad_203": {
+        "element": "video pacing",
+        "change": "Shorten the 8.7s-9.6s stretch and preserve the pacing of the 9.6s-10.8s and 10.8s-11.6s segments.",
+        "reason": "CTA rate is 0.4% in 8.7s-9.6s, then 0.85% in 9.6s-10.8s and 0.86% in 10.8s-11.6s, so the late recovery is worth keeping."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_268": {
+        "varied": "Video presentation only: ad_202 and ad_203 share copy and Download CTA but supply different playback windows.",
+        "note": "Treat this as a pacing and segment-placement test, not a copy test; do not call either arm better without observed outcome data."
+      },
+      "ab-test_355": {
+        "varied": "The first sentence differs: ad_139 keeps the original release-notes opener, while ad_187 adds a verification instruction before the same body copy.",
+        "note": "This isolates the verification-first opening; the duplicated ad_187 arm is not a third treatment and must not be counted twice."
+      },
+      "ab-test_541": {
+        "varied": "The first sentence again differs: ad_139 retains the original release-notes opener and ad_187 adds a verification instruction.",
+        "note": "This repeats the verification-first test with the same arms; treat the duplicate ad_187 entry as one arm, not independent evidence."
+      },
+      "ab-test_627": {
+        "varied": "Video presentation only: ad_202 and ad_203 share copy and the Download CTA but use different playback windows.",
+        "note": "Use this as a pacing and segment-placement check, not a message test; do not call either arm better without outcome data."
+      }
+    }
+  }
+}

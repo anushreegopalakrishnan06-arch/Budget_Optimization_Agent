@@ -1,0 +1,18 @@
+{
+  "name": "orchestrate-december26-campaign-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Evidence-grounded campaign budget allocation agent and evaluator for HackerRank Orchestrate December 2026.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "generate": "node main.js --dataset ../dataset --output ../output.csv",
+    "evaluate": "node evaluate.js",
+    "llm": "node main.js --llm",
+    "selftest": "node tools/selftest.js",
+    "diagnose": "node tools/diagnose.js"
+  }
+}

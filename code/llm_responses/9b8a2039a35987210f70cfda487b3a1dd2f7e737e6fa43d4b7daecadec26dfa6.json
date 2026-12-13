@@ -1,0 +1,317 @@
+{
+  "key": "9b8a2039a35987210f70cfda487b3a1dd2f7e737e6fa43d4b7daecadec26dfa6",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:57:19.482Z",
+  "session_id": "ses_d912ad6cbffe4td42ItapYoy0Q",
+  "payload": {
+    "campaign_id": "campaign_19",
+    "brand": "Flipkart",
+    "brief": {
+      "title": "Flipkart · Turn a Flipkart app visit into a first order",
+      "goals": "",
+      "primary_metric": "Cost per completed first app order.",
+      "qualifying_outcome": "The first paid, delivered eligible app order after an attributed ad click.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and before the app offer changes.",
+      "excerpt": "# Flipkart · Turn a Flipkart app visit into a first order - **Campaign ID** `campaign_19` ## What the campaign is about Get eligible new Flipkart shoppers in Hyderabad and Pune to complete their first app order. The campaign’s first-order offer applies in serviceable pin codes. ## Success criteria - **Primary metric** Cost per completed first app order. - **Qualifying outcome** The first paid, delivered eligible app order after an attributed ad click. ## Budget - **Total budget** USD 670. - **Testing allowance** Up to USD 330 of the total. - **Decision deadline** Within three days of the reporting cutoff and before the app offer changes."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "first_order_delivery_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_86",
+        "copy": "Start with something for your home. Check delivery to your PIN code and review the first-order offer in the Flipkart app.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_85",
+        "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_90",
+        "copy": "Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_87",
+        "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "See first-order offer",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_89",
+        "copy": "Lifestyle Must-Haves from ₹199 New user offer: Get 10% off upto Rs 100 on your first order!",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_171",
+        "copy": "Check delivery for your PIN code before browsing the first-order offer. New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_172",
+        "copy": "Check delivery for your PIN code before browsing the first-order offer. New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_189",
+        "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_190",
+        "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Learn More",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_216",
+        "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_217",
+        "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+        "cta": "Shop Now",
+        "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_112",
+        "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Flipkart contro…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_85",
+            "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_172",
+            "copy": "Check delivery for your PIN code before browsing the first-order offer. New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN c…",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_388",
+        "changed_element": "The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_217",
+            "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_216",
+            "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_411",
+        "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Flip…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_85",
+            "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_171",
+            "copy": "Check delivery for your PIN code before browsing the first-order offer. New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN c…",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_455",
+        "changed_element": "The planned comparison changed the presentation. The two captions are written in different languages. Use the served ad catalog and export to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_216",
+            "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_217",
+            "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_640",
+        "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend. The Flipkart co…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_85",
+            "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_189",
+            "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_641",
+        "changed_element": "This is the Flipkart control in Hyderabad. The caption opens with “New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your…” The button reads “Shop Now”. Arm B contains the…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, and total arm spend. The Flipkart control ran o…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_85",
+            "copy": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_190",
+            "copy": "ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_19",
+    "decision_principle": "Protect the first-order delivery failure rate at or below 10 percent while lowering cost per completed first app order; keep PIN code delivery clarity ahead of offer urgency.",
+    "creative": {
+      "ad_86": {
+        "element": "new creative brief",
+        "change": "Brief a home-category image, or re-crop the pet-accessory asset, so the visual matches the start with something for your home line.",
+        "reason": "The copy promises a start for the home while the file is named for pet accessories, so the visual can drift from the delivery-check promise the brief needs."
+      },
+      "ad_85": {
+        "element": "headline",
+        "change": "Keep this headline and Shop Now button unchanged as the benchmark apparel control.",
+        "reason": "One line names the app, the first-order offer and PIN code delivery, which is exactly what the other apparel ads repeat or drop."
+      },
+      "ad_90": {
+        "element": "headline",
+        "change": "Replace the price and percent-off opening with the first-order offer wording used in the approved control copy.",
+        "reason": "Leading with price and percent off pulls attention away from PIN code serviceability, which is what the delivery failure limit depends on."
+      },
+      "ad_87": {
+        "element": "call to action",
+        "change": "Keep the See first-order offer button and compare it against Shop Now on identical apparel copy.",
+        "reason": "The button names the offer the brief approves, so it may screen in shoppers closer to a first app order than a generic Shop Now."
+      },
+      "ad_89": {
+        "element": "headline",
+        "change": "Keep the lifestyle framing but swap the price and percent-off lead for the first-order offer line.",
+        "reason": "Price-led copy competes with the delivery check that the failure rate limit relies on, and the offer wording stays inside the brief."
+      },
+      "ad_171": {
+        "element": "headline",
+        "change": "Keep the delivery-first opening line and trim the repeated first-order offer sentence after it.",
+        "reason": "The lead already puts PIN code serviceability first; the duplicate sentence adds length without new information for the buyer."
+      },
+      "ad_172": {
+        "element": "call to action",
+        "change": "Switch the Learn More button to Shop Now so it matches the approved app-visit CTA.",
+        "reason": "The copy already asks shoppers to check delivery and browse the offer inside the app, so Learn More inserts a step before that."
+      },
+      "ad_189": {
+        "element": "headline",
+        "change": "Keep the Telugu headline with Shop Now and pair it against the matched English control copy.",
+        "reason": "The Telugu line mirrors the control wording, so language is the only visible difference against the English arm at the same offer."
+      },
+      "ad_190": {
+        "element": "call to action",
+        "change": "Replace Learn More with Shop Now so the Telugu arm carries the same button as its English counterpart.",
+        "reason": "The language comparisons hold the offer fixed, so a different button label confounds any read on which language performs."
+      },
+      "ad_216": {
+        "element": "headline",
+        "change": "Keep this English headline and Shop Now button as the English anchor for the language comparison.",
+        "reason": "It reproduces the control wording exactly, so any gap against the Telugu arm can be attributed to language rather than copy structure."
+      },
+      "ad_217": {
+        "element": "headline",
+        "change": "Keep the Telugu copy and Shop Now unchanged and read it only against the identical English arm.",
+        "reason": "Offer, button and apparel asset match the English version, leaving caption language as the single difference to act on."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_112": {
+        "varied": "Arm A ran the control caption with a Shop Now button; arm B added a PIN code delivery line and changed the button to Learn More.",
+        "note": "Copy opening and button both moved, so a gap cannot be credited to the delivery line alone; keep one variable per arm."
+      },
+      "ab-test_388": {
+        "varied": "Arm A carried the Telugu caption and arm B the English caption, both with Shop Now on the same apparel asset.",
+        "note": "Only language differs here, so treat this pair as the clean language read rather than proof about offer or button."
+      },
+      "ab-test_411": {
+        "varied": "Arm A ran the control caption with Shop Now; arm B added a PIN code delivery line ahead of the same caption and button.",
+        "note": "Button and offer held fixed, so this pair isolates the delivery-first opening for the first app order read."
+      },
+      "ab-test_455": {
+        "varied": "Arm A ran the English caption and arm B the Telugu caption, both with Shop Now and the same apparel asset.",
+        "note": "This mirrors the other language pair, so check both orders agree before moving spend toward either language."
+      },
+      "ab-test_640": {
+        "varied": "Arm A ran the English control caption with Shop Now; arm B ran the Telugu translation with the same button and asset.",
+        "note": "Offer and button are fixed, so language is the only lever; read it as a caption language test, not a concept test."
+      },
+      "ab-test_641": {
+        "varied": "Arm A ran the English control with Shop Now; arm B ran the Telugu caption with a Learn More button.",
+        "note": "Language and button both changed, so a gap here cannot be credited to language alone; prefer the cleaner language pairs."
+      }
+    }
+  }
+}

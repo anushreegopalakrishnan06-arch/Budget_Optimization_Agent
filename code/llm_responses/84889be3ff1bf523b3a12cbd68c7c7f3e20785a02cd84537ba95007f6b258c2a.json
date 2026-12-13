@@ -1,0 +1,321 @@
+{
+  "key": "84889be3ff1bf523b3a12cbd68c7c7f3e20785a02cd84537ba95007f6b258c2a",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:51:49.561Z",
+  "session_id": "ses_d912fd3ecffeokLKibnDuuI7Z1",
+  "payload": {
+    "campaign_id": "campaign_09",
+    "brand": "Samsung",
+    "brief": {
+      "title": "Samsung · Make the Galaxy switch feel easier",
+      "goals": "",
+      "primary_metric": "Cost per retained Fold8 switcher order.",
+      "qualifying_outcome": "Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and before the promotion changes.",
+      "excerpt": "# Samsung · Make the Galaxy switch feel easier - **Campaign ID** `campaign_09` ## What the campaign is about Increase Galaxy Z Fold8 orders from people switching from another phone brand in eligible California and Texas ZIP codes. The campaign focuses on keeping everyday conversations and file sharing easy through the switch. ## Success criteria - **Primary metric** Cost per retained Fold8 switcher order. - **Qualifying outcome** Count one paid, fulfilled order for the featured Fold8 per eligible household after cancellations and returns settle. ## Budget - **Total budget** USD 620. - **Testing allowance** Up to USD 310 of the total. - **Decision deadline** Within three days of the reporting cutoff and before the promotion changes."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "eligible_fold8_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_41",
+        "copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-3.5s",
+            "playbacks_at_start": 606,
+            "cta_clicks": 0,
+            "cta_rate_pct": 0
+          },
+          {
+            "window": "3.5s-5s",
+            "playbacks_at_start": 382,
+            "cta_clicks": 0,
+            "cta_rate_pct": 0
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_42",
+        "copy": "Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.8s-7.8s",
+            "playbacks_at_start": 362,
+            "cta_clicks": 6,
+            "cta_rate_pct": 1.66
+          },
+          {
+            "window": "0s-1.8s",
+            "playbacks_at_start": 516,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.58
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_45",
+        "copy": "Easy sharing takes weight off your chest. Quick Share is AirDrop capable on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.8s-7.8s",
+            "playbacks_at_start": 559,
+            "cta_clicks": 40,
+            "cta_rate_pct": 7.16
+          },
+          {
+            "window": "0s-1.8s",
+            "playbacks_at_start": 721,
+            "cta_clicks": 8,
+            "cta_rate_pct": 1.11
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_43",
+        "copy": "Switch teams, not group chats. Keep your crew and the conversations going on Galaxy Z Fold8. The all-new Galaxy Z Fold8 It’s time to switch",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-3.5s",
+            "playbacks_at_start": 664,
+            "cta_clicks": 4,
+            "cta_rate_pct": 0.6
+          },
+          {
+            "window": "3.5s-5s",
+            "playbacks_at_start": 412,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.49
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_156",
+        "copy": "See what happens to your group chats when you switch to the Fold8. Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_195",
+        "copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3.7s-5.2s",
+            "playbacks_at_start": 7364,
+            "cta_clicks": 62,
+            "cta_rate_pct": 0.84
+          },
+          {
+            "window": "1.7s-3.7s",
+            "playbacks_at_start": 9384,
+            "cta_clicks": 78,
+            "cta_rate_pct": 0.83
+          },
+          {
+            "window": "0s-1.7s",
+            "playbacks_at_start": 11879,
+            "cta_clicks": 47,
+            "cta_rate_pct": 0.4
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_194",
+        "copy": "Explore what you can do on the Galaxy Z Fold8.",
+        "cta": "Learn More",
+        "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "10.8s-12s",
+            "playbacks_at_start": 9249,
+            "cta_clicks": 73,
+            "cta_rate_pct": 0.79
+          },
+          {
+            "window": "9.1s-10.8s",
+            "playbacks_at_start": 11785,
+            "cta_clicks": 91,
+            "cta_rate_pct": 0.77
+          },
+          {
+            "window": "7.8s-9.1s",
+            "playbacks_at_start": 14918,
+            "cta_clicks": 54,
+            "cta_rate_pct": 0.36
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_107",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_41",
+            "copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_156",
+            "copy": "See what happens to your group chats when you switch to the Fold8. Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_156",
+            "copy": "See what happens to your group chats when you switch to the Fold8. Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_216",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_194",
+            "copy": "Explore what you can do on the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_195",
+            "copy": "Explore what you can do on the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_456",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_194",
+            "copy": "Explore what you can do on the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_195",
+            "copy": "Explore what you can do on the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_596",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_41",
+            "copy": "Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_156",
+            "copy": "See what happens to your group chats when you switch to the Fold8. Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_156",
+            "copy": "See what happens to your group chats when you switch to the Fold8. Curious what happens to your group chats when you switch? See how conversations carry over to the Galaxy Z Fold8.",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_09",
+    "decision_principle": "Cheaper Fold8 orders only count while the eligible return rate holds at or below 10 percent, so judge every creative edit on retained orders, not clicks alone.",
+    "creative": {
+      "ad_41": {
+        "element": "video opening",
+        "change": "Keep the group-chat question as the hook and add the Learn More payoff on screen during the 0s-3.5s window.",
+        "reason": "The supplied 0s-3.5s window had 606 playbacks and the 3.5s-5s window 382, yet both logged zero CTA clicks, so the opening is not earning the click."
+      },
+      "ad_42": {
+        "element": "video pacing",
+        "change": "Open on the Quick Share demo by moving the 1.8s-7.8s section to the front, where the CTA rate is stronger.",
+        "reason": "Between 1.8s-7.8s the ad logged 6 CTA clicks on 362 playbacks, versus 3 on 516 in 0s-1.8s, so the sharing demo pulls the click better than the lead-in."
+      },
+      "ad_45": {
+        "element": "headline",
+        "change": "Keep the switch-explicit wording, including Quick Share and It's time to switch, paired with the 1.8s-7.8s Quick Share passage.",
+        "reason": "That window logged 40 clicks and a 7.16 percent CTA rate on 559 playbacks, against 1.11 percent in 0s-1.8s, and the copy names the switch the brief asks for."
+      },
+      "ad_43": {
+        "element": "headline",
+        "change": "Lead with Switch teams, not group chats and trim the repeated all-new tagline that follows it.",
+        "reason": "The group-chat promise fits the campaign, but the reported windows show 4 clicks on 664 and 2 on 412 playbacks, so a tighter first line is worth testing."
+      },
+      "ad_156": {
+        "element": "new creative brief",
+        "change": "Rewrite the headline as one group-chat hook instead of restating the same question twice before naming the Fold8.",
+        "reason": "The copy repeats its own opening question, and no video segments were supplied for this ad, so the headline is the only element the payload can support editing."
+      },
+      "ad_195": {
+        "element": "headline",
+        "change": "Replace the generic Explore what you can do line with the concrete group-chat or Quick Share benefit the campaign already uses.",
+        "reason": "CTA rate is 0.4 percent in 0s-1.7s and rises to 0.83 and 0.84 percent later, so the generic opening is the weak link."
+      },
+      "ad_194": {
+        "element": "video pacing",
+        "change": "Move the 9.1s-12s passage earlier so the strongest stretch is not stranded after the 7.8s-9.1s dip.",
+        "reason": "CTA rate is 0.36 percent in 7.8s-9.1s but 0.77 and 0.79 percent in 9.1s-10.8s and 10.8s-12s, so the later passage earns the earlier slot."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_107": {
+        "varied": "The opening line only: arm_01 keeps the original first sentence, arm_02 adds a new first sentence ahead of the same body copy and Learn More CTA.",
+        "note": "Because media, offer and CTA are held fixed, this reads as a headline test; the added sentence repeats the question, and no results are supplied, so neither arm is proven better."
+      },
+      "ab-test_216": {
+        "varied": "Both arms share the same Explore what you can do copy, CTA and media path; the only visible difference is which playback windows are reported for each ad.",
+        "note": "Read this as an instrumentation difference rather than a creative one, so do not credit either arm with a copy win until identical windows are compared."
+      },
+      "ab-test_456": {
+        "varied": "Identical copy, CTA and media in both arms; ad_194 reports later windows while ad_195 reports earlier ones, so the arms differ in measurement coverage.",
+        "note": "It supports no creative conclusion by itself; use it only to check that future comparisons log the same windows for both arms."
+      },
+      "ab-test_596": {
+        "varied": "Same headline difference: arm_01 retains the original opening sentence while arm_02 prefixes an extra sentence before the identical body copy and Learn More CTA.",
+        "note": "Treat the duplicate arm_02 entry as one challenger. With offer, destination and dates fixed, the test can only speak to the opening line, and its outcome is not in the payload."
+      }
+    }
+  }
+}

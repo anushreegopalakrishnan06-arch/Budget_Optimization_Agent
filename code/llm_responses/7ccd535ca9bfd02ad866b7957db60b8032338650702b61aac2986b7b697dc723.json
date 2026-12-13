@@ -1,0 +1,160 @@
+{
+  "key": "7ccd535ca9bfd02ad866b7957db60b8032338650702b61aac2986b7b697dc723",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:54:36.910Z",
+  "session_id": "ses_d912d0a35ffeBa4u9BRWYV7dZQ",
+  "payload": {
+    "campaign_id": "campaign_14",
+    "brand": "DraftKings",
+    "brief": {
+      "title": "DraftKings · Get football fans through their first app session",
+      "goals": "",
+      "primary_metric": "Cost per eligible first app open.",
+      "qualifying_outcome": "One attributed first app open after an eligible new install.",
+      "budget": "",
+      "deadline": "Within two days of the reporting cutoff and before the designated game window.",
+      "excerpt": "# DraftKings · Get football fans through their first app session - **Campaign ID** `campaign_14` ## What the campaign is about Get eligible adult football fans in the exercise’s designated US areas to install and open the DraftKings fantasy app for the first time. The exercise ends at the first app open. ## Success criteria - **Primary metric** Cost per eligible first app open. - **Qualifying outcome** One attributed first app open after an eligible new install. ## Budget - **Total budget** USD 600. - **Testing allowance** Up to USD 300 of the total. - **Decision deadline** Within two days of the reporting cutoff and before the designated game window."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "install_eligibility_rejection_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 5,
+    "ads": [
+      {
+        "ad_id": "ad_66",
+        "copy": "Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_65",
+        "copy": "Get in on the action and take your shot to win BIG all season long!🏈 Play DraftKings DFS today!",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_64",
+        "copy": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_63",
+        "copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_165",
+        "copy": "Eligible adults can open the fantasy app to see the Battle Royale format. Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Learn More",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_164",
+        "copy": "Eligible adults can open the fantasy app to see the Battle Royale format. Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "cta": "Install Now",
+        "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_486",
+        "changed_element": "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings cont…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_63",
+            "copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_165",
+            "copy": "Eligible adults can open the fantasy app to see the Battle Royale format. Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_501",
+        "changed_element": "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Draf…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_63",
+            "copy": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+            "cta": "Install Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_164",
+            "copy": "Eligible adults can open the fantasy app to see the Battle Royale format. Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…",
+            "cta": "Install Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_14",
+    "decision_principle": "Protect the install-eligibility rejection rate at or below 5 percent while lowering cost per eligible first app open, so broaden appeal through clearer first-session framing, not through looser eligibility or richer promises.",
+    "creative": {
+      "ad_66": {
+        "element": "headline",
+        "change": "Keep the Battle Royale and Snake Drafts headline but lead with the first session in the format instead of same-day prizes.",
+        "reason": "Prize-led framing pulls installs that may not qualify, and the rejection-rate limit is 5 percent. Format-led wording matches the first app open the campaign pays for."
+      },
+      "ad_65": {
+        "element": "headline",
+        "change": "Rewrite the headline to describe exploring the fantasy app for the season rather than taking a shot to win big.",
+        "reason": "Broad prize language invites installs that fail eligibility, which pushes the rejection rate toward its limit. The brief ends at the first app open, not at a win."
+      },
+      "ad_64": {
+        "element": "headline",
+        "change": "Keep this headline and the Install Now button as the reference wording for the football-season image.",
+        "reason": "It names the eligible adult, the install, and the first session in one line, which mirrors the qualifying outcome and keeps the audience inside the brief."
+      },
+      "ad_63": {
+        "element": "call to action",
+        "change": "Keep this caption and button as the control; it already asks eligible adults to open the app and explore the format.",
+        "reason": "The copy stays inside the approved offer and audience while pointing at the first session, so changes elsewhere should be measured against it."
+      },
+      "ad_165": {
+        "element": "call to action",
+        "change": "Replace Learn More with Install Now so the button asks for the install the campaign needs.",
+        "reason": "This ad carries the same caption as ad_164 on the same Battle Royale image. A learn-more button does not request the install that precedes the first app open."
+      },
+      "ad_164": {
+        "element": "headline",
+        "change": "Cut the repeated first-session sentence so the headline asks the Battle Royale question once and stops.",
+        "reason": "The caption restates the same request twice on the same image, adding length without new information about the format the brief rewards."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_486": {
+        "varied": "Arm one paired the original caption with Install Now; arm two used a longer repeated caption with Learn More.",
+        "note": "The button and caption length moved together, so a gap between arms cannot be credited to the label alone. Hold Install Now until a single-variable read exists."
+      },
+      "ab-test_501": {
+        "varied": "Only caption length moved: arm one kept the single original sentence, arm two repeated and extended it, with the same Install Now button and image.",
+        "note": "With button, asset, and audience held fixed, this is the cleaner read on caption length. Treat the longer version as unproven until the comparison is scored."
+      }
+    }
+  }
+}

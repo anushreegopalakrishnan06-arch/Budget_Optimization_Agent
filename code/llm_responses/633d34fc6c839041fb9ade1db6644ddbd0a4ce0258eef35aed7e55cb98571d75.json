@@ -1,0 +1,199 @@
+{
+  "key": "633d34fc6c839041fb9ade1db6644ddbd0a4ce0258eef35aed7e55cb98571d75",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:53:04.065Z",
+  "session_id": "ses_d912e9db5ffes5GQ5PeSVPT4JP",
+  "payload": {
+    "campaign_id": "campaign_11",
+    "brand": "Barnes & Noble",
+    "brief": {
+      "title": "Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble",
+      "goals": "",
+      "primary_metric": "Net contribution from fulfilled playset orders after returns and ad spend.",
+      "qualifying_outcome": "One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and before the last eligible gift-delivery date.",
+      "excerpt": "# Barnes & Noble · Sell Calico Critters playsets through Barnes & Noble - **Campaign ID** `campaign_11` ## What the campaign is about Sell Calico Critters Cozy Cottage and Country Home playsets through Barnes & Noble during the gift-shopping window. The campaign targets adult gift shoppers in eligible delivery areas in the US Northeast and Midwest. ## Success criteria - **Primary metric** Net contribution from fulfilled playset orders after returns and ad spend. - **Qualifying outcome** One paid, fulfilled Barnes & Noble order containing an eligible playset after the exercise return window. ## Budget - **Total budget** USD 440. - **Testing allowance** Up to USD 220 of the total. - **Decision deadline** Within three days of the reporting cutoff and before the last eligible gift-delivery date."
+    },
+    "objective": "net_value",
+    "secondary_metric": "late_gift_delivery_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8,
+    "ads": [
+      {
+        "ad_id": "ad_52",
+        "copy": "Discover the Calico Critters Red Roof Cozy Cottage—your new home-sweet-home in Calico Village! 🏡✨",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.6s-5.1s",
+            "playbacks_at_start": 771,
+            "cta_clicks": 6,
+            "cta_rate_pct": 0.78
+          },
+          {
+            "window": "0s-1.6s",
+            "playbacks_at_start": 950,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.32
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_53",
+        "copy": "Welcome to imaginative learning! 🏠 The Red Roof Country Home playset inspires creative storytelling, nurturing social skills & emotional intelligence.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3.1s-5.1s",
+            "playbacks_at_start": 477,
+            "cta_clicks": 9,
+            "cta_rate_pct": 1.89
+          },
+          {
+            "window": "0s-3.1s",
+            "playbacks_at_start": 733,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.41
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_50",
+        "copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1.6s-5.1s",
+            "playbacks_at_start": 394,
+            "cta_clicks": 5,
+            "cta_rate_pct": 1.27
+          },
+          {
+            "window": "0s-1.6s",
+            "playbacks_at_start": 508,
+            "cta_clicks": 4,
+            "cta_rate_pct": 0.79
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_51",
+        "copy": "Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.",
+        "cta": "Shop Now",
+        "media_path": "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3.1s-5.1s",
+            "playbacks_at_start": 422,
+            "cta_clicks": 13,
+            "cta_rate_pct": 3.08
+          },
+          {
+            "window": "0s-3.1s",
+            "playbacks_at_start": 720,
+            "cta_clicks": 8,
+            "cta_rate_pct": 1.11
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_159",
+        "copy": "Check when the Cozy Cottage playset can arrive before ordering. Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+        "cta": "Shop now",
+        "media_path": "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+        "is_video": true,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_222",
+        "changed_element": "This is the Barnes & Noble control in Northeast. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery…” The button reads “Shop now”. Arm B contain…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barn…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_50",
+            "copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+            "cta": "Shop now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_159",
+            "copy": "Check when the Cozy Cottage playset can arrive before ordering. Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you or…",
+            "cta": "Shop now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_458",
+        "changed_element": "This is the Barnes & Noble control in Northeast. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Shopping for a Calico Critters fan? Take a closer look at the Cozy Cotta…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Barn…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_50",
+            "copy": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+            "cta": "Shop now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_159",
+            "copy": "Check when the Cozy Cottage playset can arrive before ordering. Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you or…",
+            "cta": "Shop now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_11",
+    "decision_principle": "Protect the 8% late-gift-delivery ceiling while lifting net contribution, so favor creative that sets delivery expectations up front and earns clicks in the later, higher-converting play segments.",
+    "creative": {
+      "ad_52": {
+        "element": "video opening",
+        "change": "Open on the 1.6s-5.1s room-scene footage instead of the 0s-1.6s intro, which drew 950 playbacks but only a 0.32% CTA rate.",
+        "reason": "The 1.6s-5.1s window converted 0.78% of 771 playbacks, well above the opening window, so the cottage reveal earns the click better than the intro does. Keep the 'Shop now' button."
+      },
+      "ad_53": {
+        "element": "video pacing",
+        "change": "Trim the 0s-3.1s lead-in and lead with the 3.1s-5.1s footage so the imaginative-storytelling promise appears sooner.",
+        "reason": "The 3.1s-5.1s window converted 1.89% of 477 playbacks versus 0.41% over 0s-3.1s, so the later footage matches the copy's learning claim and earns clicks."
+      },
+      "ad_50": {
+        "element": "headline",
+        "change": "Keep the 'Shopping for a Calico Critters fan?' opener and the 'check delivery before you order' line, and hold the 'Shop now' button as written.",
+        "reason": "That delivery line guards the client's 8% late-delivery limit, and the 1.6s-5.1s window converted 1.27% against 0.79% in the opening, so the existing pairing is worth preserving."
+      },
+      "ad_51": {
+        "element": "video opening",
+        "change": "Open on the 3.1s-5.1s set-reveal footage so viewers see what comes in the Country Home set before the scene-setting copy plays.",
+        "reason": "That window produced 13 CTA clicks at 3.08% of 422 playbacks, the strongest segment rate in the payload, and it matches the copy's 'see what comes in the set' promise."
+      },
+      "ad_159": {
+        "element": "headline",
+        "change": "Keep the added 'Check when the Cozy Cottage playset can arrive before ordering' line in front of the existing caption and leave the 'Shop now' button unchanged.",
+        "reason": "The added line sets the delivery expectation that protects the 8% late-delivery limit. It is the only element differing from the control copy, and no segment counts are supplied for it."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_222": {
+        "varied": "Arm B prepends a delivery-timing line, 'Check when the Cozy Cottage playset can arrive before ordering,' to the same Cozy Cottage caption, media, and 'Shop now' button as the control.",
+        "note": "Only the opening line differs while audience, placement, dates, media, and spend are held fixed. No arm results appear in the payload, so treat it as an open read and name no winner."
+      },
+      "ab-test_458": {
+        "varied": "The same contrast as ab-test_222: the control caption against the identical caption with the added 'Check when the Cozy Cottage playset can arrive' line, sharing media and CTA.",
+        "note": "This repeats the added-opening-line question rather than testing a new element, so read both comparisons as one open question on delivery framing, with results still unreported."
+      }
+    }
+  }
+}

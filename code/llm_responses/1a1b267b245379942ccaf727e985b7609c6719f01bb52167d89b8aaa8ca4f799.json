@@ -1,0 +1,199 @@
+{
+  "key": "1a1b267b245379942ccaf727e985b7609c6719f01bb52167d89b8aaa8ca4f799",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:55:11.507Z",
+  "session_id": "ses_d912c9b7bffeSicvl3mjTZDefo",
+  "payload": {
+    "campaign_id": "campaign_15",
+    "brand": "Red Bull",
+    "brief": {
+      "title": "Red Bull · Get Red Bull into the festive shop",
+      "goals": "",
+      "primary_metric": "Cost per verified multipack order.",
+      "qualifying_outcome": "Count a paid, fulfilled order for the featured pack once.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and before the holiday fulfillment window closes.",
+      "excerpt": "# Red Bull · Get Red Bull into the festive shop - **Campaign ID** `campaign_15` ## What the campaign is about Sell the featured Red Bull multipack to adults shopping for festive gatherings in eligible retailer delivery areas in Greater London and the West Midlands. ## Success criteria - **Primary metric** Cost per verified multipack order. - **Qualifying outcome** Count a paid, fulfilled order for the featured pack once. ## Budget - **Total budget** USD 720. - **Testing allowance** Up to USD 360 of the total. - **Decision deadline** Within three days of the reporting cutoff and before the holiday fulfillment window closes."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "stock_related_cancellation_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 8,
+    "ads": [
+      {
+        "ad_id": "ad_67",
+        "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.7s-4.3s",
+            "playbacks_at_start": 266,
+            "cta_clicks": 16,
+            "cta_rate_pct": 6.02
+          },
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 420,
+            "cta_clicks": 10,
+            "cta_rate_pct": 2.38
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_70",
+        "copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.7s-4.3s",
+            "playbacks_at_start": 263,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.38
+          },
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 420,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.24
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_68",
+        "copy": "Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.7s-4.3s",
+            "playbacks_at_start": 474,
+            "cta_clicks": 20,
+            "cta_rate_pct": 4.22
+          },
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 626,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.32
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_69",
+        "copy": "A season full of plans? Red Bull gives you wiiings to do it all and make the most of every festive moment. Red Bull",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.7s-4.3s",
+            "playbacks_at_start": 554,
+            "cta_clicks": 16,
+            "cta_rate_pct": 2.89
+          },
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 726,
+            "cta_clicks": 19,
+            "cta_rate_pct": 2.62
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_166",
+        "copy": "Check participating retailers for the featured multipack before the holidays. Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+        "cta": "Learn more",
+        "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+        "is_video": true,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_415",
+        "changed_element": "This is the Red Bull control in Greater London. The caption opens with “Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.” The button reads “Learn more”. Arm B con…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_67",
+            "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_166",
+            "copy": "Check participating retailers for the featured multipack before the holidays. Getting together over the holidays? Look for the featured Red Bull multipack at a participating retai…",
+            "cta": "Learn more"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_561",
+        "changed_element": "This is the Red Bull control in Greater London. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Getting together over the holidays? Look for the featured Red Bull multip…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Red…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_67",
+            "copy": "Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.",
+            "cta": "Learn more"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_166",
+            "copy": "Check participating retailers for the featured multipack before the holidays. Getting together over the holidays? Look for the featured Red Bull multipack at a participating retai…",
+            "cta": "Learn more"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_15",
+    "decision_principle": "Lower cost per verified multipack order without letting stock-related cancellations pass 8%, so lead with retailer availability rather than urgency that outruns holiday stock.",
+    "creative": {
+      "ad_67": {
+        "element": "video opening",
+        "change": "Front-load the beat that holds viewers in the 2.7s-4.3s window into the opening 2.7s, keeping the 'Learn more' button unchanged.",
+        "reason": "The 2.7s-4.3s window drew 16 clicks from 266 playbacks (6.02%) against 10 from 420 (2.38%) at 0s-2.7s, so this festive-plans-1 cut is losing the retailer cue early."
+      },
+      "ad_70": {
+        "element": "headline",
+        "change": "Replace the 'wiiings' opening with a line naming the featured multipack and a participating retailer, as ad_67 does.",
+        "reason": "This festive-plans-2 cut drew 1 click from 263 playbacks (0.38%) at 2.7s-4.3s and 1 from 420 (0.24%) at 0s-2.7s, the weakest of the set, and the copy never names pack or retailer."
+      },
+      "ad_68": {
+        "element": "video opening",
+        "change": "Move the retailer-availability beat from the 2.7s-4.3s window into the first 2.7s, keeping the current copy and CTA.",
+        "reason": "The 2.7s-4.3s window drew 20 clicks from 474 playbacks (4.22%) while 0s-2.7s drew 2 from 626 (0.32%), so early frames are not carrying the availability message."
+      },
+      "ad_69": {
+        "element": "video pacing",
+        "change": "Hold the current festive-plans-1 cut and pacing, and test copy changes before recutting the video.",
+        "reason": "The 0s-2.7s window drew 19 clicks from 726 playbacks (2.62%) and 2.7s-4.3s drew 16 from 554 (2.89%), so pacing is not the constraint on this ad."
+      },
+      "ad_166": {
+        "element": "new creative brief",
+        "change": "Keep the added opening line 'Check participating retailers for the featured multipack before the holidays' and build the next cut around it; no segment counts were supplied.",
+        "reason": "It leads with retailer and pack availability before the holiday line, which suits the 8% stock-cancellation guardrail, and the payload gives no segment performance for it."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_415": {
+        "varied": "Arm B (ad_166) adds the opening line 'Check participating retailers for the featured multipack before the holidays' ahead of the same body copy; media, CTA, offer, audience and spend matched.",
+        "note": "This isolates whether leading with retailer availability moves cost per order; no arm results are supplied, so do not claim a winner."
+      },
+      "ab-test_561": {
+        "varied": "Same design as ab-test_415: ad_166 adds an opening availability line to ad_67's copy, with audience, placement, media, offer, CTA and spend held fixed.",
+        "note": "Because it tests the same pair, read ab-test_415 and ab-test_561 as one creative read; neither payload entry reports arm outcomes."
+      }
+    }
+  }
+}

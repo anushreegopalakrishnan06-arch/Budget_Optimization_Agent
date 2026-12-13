@@ -1,0 +1,309 @@
+{
+  "key": "1ddd13c4be6164fcfba199f6d22c4ae31777b01d52aac5093e2b0e62417ccbad",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T09:56:32.729Z",
+  "session_id": "ses_d912b6607ffeJ8ge4sjy7w1JKd",
+  "payload": {
+    "campaign_id": "campaign_18",
+    "brand": "Amazon",
+    "brief": {
+      "title": "Amazon · Win the first Amazon Grocery basket",
+      "goals": "",
+      "primary_metric": "Cost per fulfilled first grocery order.",
+      "qualifying_outcome": "One paid, fulfilled first grocery order per eligible customer.",
+      "budget": "",
+      "deadline": "Within four days of the reporting cutoff and after orders from the comparison window settle.",
+      "excerpt": "# Amazon · Win the first Amazon Grocery basket - **Campaign ID** `campaign_18` ## What the campaign is about Get shoppers who are new to Amazon Grocery to place and receive their first grocery order in eligible delivery ZIP codes in Atlanta and Chicago. ## Success criteria - **Primary metric** Cost per fulfilled first grocery order. - **Qualifying outcome** One paid, fulfilled first grocery order per eligible customer. ## Budget - **Total budget** USD 640. - **Testing allowance** Up to USD 320 of the total. - **Decision deadline** Within four days of the reporting cutoff and after orders from the comparison window settle."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "substitution_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_81",
+        "copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 544,
+            "cta_clicks": 18,
+            "cta_rate_pct": 3.31
+          },
+          {
+            "window": "2.7s-5.3s",
+            "playbacks_at_start": 356,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.84
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_82",
+        "copy": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 516,
+            "cta_clicks": 5,
+            "cta_rate_pct": 0.97
+          },
+          {
+            "window": "2.7s-4.8s",
+            "playbacks_at_start": 313,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.32
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_84",
+        "copy": "Fibermaxxing leading to walletmaxxing? Spend less on your latest health trends on Amazon Grocery. 🥬🍎🥕 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.7s-4.8s",
+            "playbacks_at_start": 362,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.55
+          },
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 625,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.32
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_83",
+        "copy": "Spend less on the many, many, many mouths you feed on Amazon Grocery. 🥪🥪🥪 Spend Less. Amazon Grocery. Shop 1000+ items under $5",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-2.7s",
+            "playbacks_at_start": 476,
+            "cta_clicks": 23,
+            "cta_rate_pct": 4.83
+          },
+          {
+            "window": "2.7s-5.3s",
+            "playbacks_at_start": 346,
+            "cta_clicks": 9,
+            "cta_rate_pct": 2.6
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_170",
+        "copy": "Check grocery delivery for your ZIP code before building a basket. Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_221",
+        "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "8.9s-10.5s",
+            "playbacks_at_start": 6899,
+            "cta_clicks": 56,
+            "cta_rate_pct": 0.81
+          },
+          {
+            "window": "6.7s-8.9s",
+            "playbacks_at_start": 8791,
+            "cta_clicks": 70,
+            "cta_rate_pct": 0.8
+          },
+          {
+            "window": "4.9s-6.7s",
+            "playbacks_at_start": 11128,
+            "cta_clicks": 42,
+            "cta_rate_pct": 0.38
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_220",
+        "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+        "cta": "Shop Now",
+        "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "8.9s-10.5s",
+            "playbacks_at_start": 6759,
+            "cta_clicks": 66,
+            "cta_rate_pct": 0.98
+          },
+          {
+            "window": "6.7s-8.9s",
+            "playbacks_at_start": 8612,
+            "cta_clicks": 83,
+            "cta_rate_pct": 0.96
+          },
+          {
+            "window": "4.9s-6.7s",
+            "playbacks_at_start": 10902,
+            "cta_clicks": 50,
+            "cta_rate_pct": 0.46
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_196",
+        "changed_element": "This is the Amazon control in Atlanta. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP…” The button reads “Shop Now”. Arm B contains the chan…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Amaz…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_81",
+            "copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_170",
+            "copy": "Check grocery delivery for your ZIP code before building a basket. Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_200",
+        "changed_element": "This is the Amazon control in Atlanta. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Planning dinners for the week? Build your first Amazon Grocery basket and check de…",
+        "held_fixed": "The Amazon control ran on Instagram feed in Atlanta on 2026-06-19. Both arms shared audience eligibility, platform and placement, delivery dates, media asset,…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_81",
+            "copy": "Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_170",
+            "copy": "Check grocery delivery for your ZIP code before building a basket. Planning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_391",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_221",
+            "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_220",
+            "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+            "cta": "Shop Now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_435",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_221",
+            "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+            "cta": "Shop Now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_220",
+            "copy": "Check delivery for your ZIP code before building your first Amazon Grocery basket.",
+            "cta": "Shop Now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_18",
+    "decision_principle": "Protect the 10 pct substitution-rate limit while lowering cost per fulfilled first grocery order, so test spend goes to creative that moves ZIP-check and first-basket intent, not to claims the brief does not support.",
+    "creative": {
+      "ad_81": {
+        "element": "video pacing",
+        "change": "Move the basket-building line into the opening 0s-2.7s window and keep the later window free of a second ask.",
+        "reason": "The supplied segments show a 3.31 pct CTA rate at 0s-2.7s against 0.84 pct at 2.7s-5.3s, so the ZIP and first-basket ask should not wait."
+      },
+      "ad_82": {
+        "element": "video opening",
+        "change": "Rebuild the opening 0s-2.7s around the first-order pantry restock line so the hook matches the caption.",
+        "reason": "The opening window carries a 0.97 pct CTA rate while 2.7s-4.8s falls to 0.32 pct, so the hook is doing the work."
+      },
+      "ad_84": {
+        "element": "headline",
+        "change": "Replace the fibermaxxing and walletmaxxing wordplay with the plain first-order and delivery-check message already approved for this campaign.",
+        "reason": "Both supplied windows are weak, 0.32 pct at 0s-2.7s and 0.55 pct at 2.7s-4.8s, and the joke line competes with the Shop Now ask."
+      },
+      "ad_83": {
+        "element": "video opening",
+        "change": "Keep the household opening 0s-2.7s intact and carry that same framing through 2.7s-5.3s rather than rewriting the copy.",
+        "reason": "It has the strongest supplied segments, 4.83 pct at 0s-2.7s and 2.6 pct at 2.7s-5.3s, with the same Shop Now CTA."
+      },
+      "ad_170": {
+        "element": "headline",
+        "change": "Trim the doubled copy so the ZIP delivery check opens once and the planning-dinners line follows without repeating the same request.",
+        "reason": "Both comparison arms share the same media and Shop Now CTA, so the only lever here is how the added delivery-check opener sits before the planning-dinners line."
+      },
+      "ad_221": {
+        "element": "video pacing",
+        "change": "Bring the ZIP delivery check forward from the late windows so the ask lands ahead of the 4.9s-6.7s stretch.",
+        "reason": "CTA rate is 0.38 pct at 4.9s-6.7s but 0.80 pct at 6.7s-8.9s and 0.81 pct at 8.9s-10.5s, so late attention is not the problem."
+      },
+      "ad_220": {
+        "element": "video pacing",
+        "change": "Compress the 4.9s-6.7s stretch and keep the finish across 6.7s-8.9s and 8.9s-10.5s as it stands.",
+        "reason": "The 0.46 pct rate at 4.9s-6.7s nearly doubles to 0.96 and 0.98 pct in the later windows on this fiber-staples asset."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_196": {
+        "varied": "Arm B added an opening line telling viewers to check grocery delivery for their ZIP code before building a basket; media, offer and Shop Now CTA otherwise matched.",
+        "note": "The added opener is the only difference, so read ad_170 as a copy-order test against ad_81 rather than new creative; no arm result is supplied."
+      },
+      "ab-test_200": {
+        "varied": "Same structure as ab-test_196: arm B inserts the delivery-check opening line ahead of the control planning-dinners copy, with media and CTA held fixed.",
+        "note": "Two comparisons cover the same copy change. Settle that wording once for ad_170 instead of spending test budget twice; no results are given here."
+      },
+      "ab-test_391": {
+        "varied": "Copy and Shop Now CTA are identical on both arms; the arms differ in media asset, ad_221 on grocery-feeding-a-household and ad_220 on grocery-fiber-staples.",
+        "note": "Any gap belongs to the video, not the copy, so read ad_220 and ad_221 by their delivery playback windows before choosing one."
+      },
+      "ab-test_435": {
+        "varied": "Identical to ab-test_391: same copy and CTA, a different media file per arm, ad_221 on the household video and ad_220 on the fiber-staples video.",
+        "note": "Repeating the same media pairing adds no new read; keep one video per copy and judge it on the supplied segment CTA rates."
+      }
+    }
+  }
+}

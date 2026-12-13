@@ -1,0 +1,159 @@
+{
+  "key": "34f98cad0baaabf3fe356dbb8d193da516775c4120a55c92a872f16766ae7915",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T10:03:17.641Z",
+  "session_id": "ses_d91251873ffe36W909Z6DZkkMB",
+  "payload": {
+    "campaign_id": "campaign_28",
+    "brand": "LinkedIn",
+    "brief": {
+      "title": "LinkedIn · Get B2B marketers to launch their first LinkedIn ad",
+      "goals": "",
+      "primary_metric": "Cost per verified first campaign published.",
+      "qualifying_outcome": "One first campaign per eligible organization reaches published status in the sandbox.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and after publishing outcomes settle.",
+      "excerpt": "# LinkedIn · Get B2B marketers to launch their first LinkedIn ad - **Campaign ID** `campaign_28` ## What the campaign is about Get B2B marketers at eligible organizations in Texas and New York to publish their first LinkedIn ad campaign in the exercise’s Campaign Manager sandbox. ## Success criteria - **Primary metric** Cost per verified first campaign published. - **Qualifying outcome** One first campaign per eligible organization reaches published status in the sandbox. ## Budget - **Total budget** USD 510. - **Testing allowance** Up to USD 250 of the total. - **Decision deadline** Within three days of the reporting cutoff and after publishing outcomes settle."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "first_sandbox_publish_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_132",
+        "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Try the campaign exercise",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_133",
+        "copy": "Some things are designed to look good. Others are designed to work. Most marketing budgets confuse the two. Drive revenue with LinkedIn Ads.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_134",
+        "copy": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_131",
+        "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "is_video": false,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_184",
+        "copy": "Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "cta": "Learn More",
+        "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+        "is_video": false,
+        "video_segments": []
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_565",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_131",
+            "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_184",
+            "copy": "Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to publishe…",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_184",
+            "copy": "Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to publishe…",
+            "cta": "Learn More"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_58",
+        "changed_element": "The incumbent retains the original first sentence.",
+        "held_fixed": "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_131",
+            "copy": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_184",
+            "copy": "Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to publishe…",
+            "cta": "Learn More"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_184",
+            "copy": "Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to publishe…",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_28",
+    "decision_principle": "Keep every edit anchored to the draft-to-publish action, and never buy a lower cost per first published campaign by letting the sandbox publish failure rate rise above the 10 percent limit.",
+    "creative": {
+      "ad_132": {
+        "element": "call to action",
+        "change": "Keep the Try the campaign exercise CTA on the bullspend creative and add the sandbox draft-to-publish line beneath it.",
+        "reason": "Of the five ads this is the only one whose CTA names the exercise itself, which matches the publish-outcome metric better than a generic Learn More."
+      },
+      "ad_133": {
+        "element": "new creative brief",
+        "change": "Rewrite the opening so it names the sandbox draft-to-published offer instead of a general argument about budgets looking good versus working.",
+        "reason": "The copy talks about budgets but never mentions Campaign Manager, the sandbox, or publishing, so it leaves a hesitant marketer with no concrete next step."
+      },
+      "ad_134": {
+        "element": "call to action",
+        "change": "Replace Learn More with the Try the campaign exercise CTA already used on the identical bullspend creative ad_132.",
+        "reason": "ad_134 shares copy and media with ad_132 and differs only in CTA, so aligning the action-naming CTA is a clean lever for the primary metric."
+      },
+      "ad_131": {
+        "element": "headline",
+        "change": "Keep the sandbox draft-to-published opening sentence and hold it as the incumbent while comparing it against the draft-then-publish opener.",
+        "reason": "This ad pairs that opener with the designed-to-work image, and the recorded comparisons vary only the first sentence, so the opener is the element under test."
+      },
+      "ad_184": {
+        "element": "headline",
+        "change": "Keep the added first sentence telling the marketer to create a draft and then publish the first test campaign.",
+        "reason": "It is the only copy here that names both the draft and the publish step, the exact action the qualifying outcome and primary metric count."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_565": {
+        "varied": "Only the opening sentence differed: arm_01 kept the original sandbox introduction, while arm_02 prefixed a create-a-draft, then-publish instruction ahead of the same body copy, offer, media and CTA.",
+        "note": "The arms isolate the value of naming the draft-to-publish step, so any readout speaks to the opener rather than media or CTA; no results are supplied here."
+      },
+      "ab-test_58": {
+        "varied": "The same design repeats: arm_01 retains the original first sentence and arm_02 adds the draft-then-publish opener, with offer, CTA, media, market and dates held fixed.",
+        "note": "Treat this as the same contrast rather than new evidence, and note arm_02 is listed twice, so confirm arm counts before reading any outcome."
+      }
+    }
+  }
+}

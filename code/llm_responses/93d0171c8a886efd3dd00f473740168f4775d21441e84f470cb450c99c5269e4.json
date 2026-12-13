@@ -1,0 +1,322 @@
+{
+  "key": "93d0171c8a886efd3dd00f473740168f4775d21441e84f470cb450c99c5269e4",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T10:04:09.412Z",
+  "session_id": "ses_d9124a965ffe7WTNrHzXdDRjxh",
+  "payload": {
+    "campaign_id": "campaign_29",
+    "brand": "Cursor",
+    "brief": {
+      "title": "Cursor · Get developers to review their first Cursor agent change",
+      "goals": "",
+      "primary_metric": "Cost per first verified agent-change review.",
+      "qualifying_outcome": "Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and after the verification window.",
+      "excerpt": "# Cursor · Get developers to review their first Cursor agent change - **Campaign ID** `campaign_29` ## What the campaign is about Get developers in the US Northeast and on the West Coast to review their first tested Cursor agent change in a supplied starter repository. ## Success criteria - **Primary metric** Cost per first verified agent-change review. - **Qualifying outcome** Count one review per eligible developer when the assigned change passes the exercise tests and the review is submitted. ## Budget - **Total budget** USD 660. - **Testing allowance** Up to USD 330 of the total. - **Decision deadline** Within three days of the reporting cutoff and after the verification window."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "first_exercise_test_failure_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 12,
+    "ads": [
+      {
+        "ad_id": "ad_136",
+        "copy": "Try Cursor on the starter repository. Check that the assigned change passes the exercise tests before submitting your first review.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-3.7s",
+            "playbacks_at_start": 1019,
+            "cta_clicks": 5,
+            "cta_rate_pct": 0.49
+          },
+          {
+            "window": "3.7s-10.3s",
+            "playbacks_at_start": 574,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.17
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_138",
+        "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-3.2s",
+            "playbacks_at_start": 712,
+            "cta_clicks": 5,
+            "cta_rate_pct": 0.7
+          },
+          {
+            "window": "3.2s-7.1s",
+            "playbacks_at_start": 481,
+            "cta_clicks": 2,
+            "cta_rate_pct": 0.42
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_137",
+        "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review demos, not diffs.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3.7s-10.3s",
+            "playbacks_at_start": 399,
+            "cta_clicks": 6,
+            "cta_rate_pct": 1.5
+          },
+          {
+            "window": "0s-3.7s",
+            "playbacks_at_start": 796,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.38
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_135",
+        "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Open the starter exercise",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3.2s-7.1s",
+            "playbacks_at_start": 494,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.2
+          },
+          {
+            "window": "0s-3.2s",
+            "playbacks_at_start": 671,
+            "cta_clicks": 0,
+            "cta_rate_pct": 0
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_186",
+        "copy": "Run the starter tests before submitting your first agent-change review. Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Learn More",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_185",
+        "copy": "Run the starter tests before submitting your first agent-change review. Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+        "cta": "Open the starter exercise",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_206",
+        "copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+        "cta": "Open the starter exercise",
+        "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.1s-2.9s",
+            "playbacks_at_start": 4565,
+            "cta_clicks": 28,
+            "cta_rate_pct": 0.61
+          },
+          {
+            "window": "0.9s-2.1s",
+            "playbacks_at_start": 5816,
+            "cta_clicks": 35,
+            "cta_rate_pct": 0.6
+          },
+          {
+            "window": "0s-0.9s",
+            "playbacks_at_start": 7363,
+            "cta_clicks": 21,
+            "cta_rate_pct": 0.29
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_207",
+        "copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+        "cta": "Sign Up",
+        "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "1s-2.1s",
+            "playbacks_at_start": 6616,
+            "cta_clicks": 48,
+            "cta_rate_pct": 0.73
+          },
+          {
+            "window": "2.1s-3s",
+            "playbacks_at_start": 5192,
+            "cta_clicks": 38,
+            "cta_rate_pct": 0.73
+          },
+          {
+            "window": "0s-1s",
+            "playbacks_at_start": 8375,
+            "cta_clicks": 28,
+            "cta_rate_pct": 0.33
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_246",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_207",
+            "copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+            "cta": "Sign Up"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_206",
+            "copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+            "cta": "Open the starter exercise"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_379",
+        "changed_element": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_206",
+            "copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+            "cta": "Open the starter exercise"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_207",
+            "copy": "Open the assigned starter repository, run the tests, then submit your first review.",
+            "cta": "Sign Up"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_427",
+        "changed_element": "This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B con…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Curs…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_135",
+            "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+            "cta": "Open the starter exercise"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_185",
+            "copy": "Run the starter tests before submitting your first agent-change review. Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. R…",
+            "cta": "Open the starter exercise"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_503",
+        "changed_element": "This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B con…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cursor control…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_135",
+            "copy": "Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. Review demos, not diffs.",
+            "cta": "Open the starter exercise"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_186",
+            "copy": "Run the starter tests before submitting your first agent-change review. Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work, faster. R…",
+            "cta": "Learn More"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_29",
+    "decision_principle": "Protect the client's 12% first-exercise test failure limit while lowering cost per first verified agent-change review, so favor creative that shows running the starter tests before submission and spend the 330 testing allowance only on comparisons the payload already isolates.",
+    "creative": {
+      "ad_136": {
+        "element": "video opening",
+        "change": "Front-load the run-the-tests instruction in the 0s-3.7s opening and trim the 3.7s-10.3s tail.",
+        "reason": "The copy already tells developers to check the exercise tests before submitting, and the 0s-3.7s segment holds 1019 playbacks with a 0.49 percent CTA rate against 0.17 percent later."
+      },
+      "ad_138": {
+        "element": "headline",
+        "change": "Lead the headline with running the starter tests before review, then keep the pick-the-best-output demo.",
+        "reason": "The caption sells model comparison but never mentions passing the exercise tests, leaving the 12% failure limit unprotected; the 0s-3.2s window carries the strongest CTA rate at 0.7 percent."
+      },
+      "ad_137": {
+        "element": "video pacing",
+        "change": "Carry the 3.7s-10.3s review-demo pacing into the opening and pair it with the test-check line.",
+        "reason": "This cut pairs the demo-first-review media with the model-comparison caption; the 3.7s-10.3s window drew a 1.5 percent CTA rate while the 0s-3.7s opening drew 0.38 percent."
+      },
+      "ad_135": {
+        "element": "video opening",
+        "change": "Replace the 0s-3.2s opening, which logged 671 playbacks and 0 CTA clicks, with the run-the-tests-before-reviewing line.",
+        "reason": "The caption never mentions the exercise tests and the opening drew no CTA clicks; the 3.2s-7.1s window only reached 0.2 percent, so the failure-rate limit is exposed."
+      },
+      "ad_186": {
+        "element": "call to action",
+        "change": "Swap Learn More for Open the starter exercise, the button used elsewhere in this catalog, and keep the test-first opening line.",
+        "reason": "Learn More does not name the qualifying action, while the campaign counts a review only after the assigned change passes the tests. No playback segments were supplied for this ad."
+      },
+      "ad_185": {
+        "element": "new creative brief",
+        "change": "Keep the test-first line and the Open the starter exercise button, and build a fresh cut that shows submitting the review after the tests pass.",
+        "reason": "No playback segments were supplied, so nothing shows which moment earns clicks; the copy already protects the 12% failure limit by naming the tests first."
+      },
+      "ad_206": {
+        "element": "video pacing",
+        "change": "Compress the opening so the repository and test instruction land by 0.9s-2.1s, and keep the Open the starter exercise button.",
+        "reason": "The copy names the exact qualifying steps; the 0.9s-2.1s and 2.1s-2.9s windows hold 0.6 and 0.61 percent CTA rates while the 0s-0.9s opening trails at 0.29 percent."
+      },
+      "ad_207": {
+        "element": "call to action",
+        "change": "Keep the 1s-2.1s and 2.1s-3s pacing but replace Sign Up with Open the starter exercise so the button names the qualifying action.",
+        "reason": "Against ad_206 this arm differs in button and presentation only, and its two later windows both hold 0.73 percent CTA rates while the 0s-1s opening sits at 0.33 percent."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_246": {
+        "varied": "Identical copy and offer; arm_01 used the Sign Up button and arm_02 used Open the starter exercise.",
+        "note": "The button label is the isolated difference, so read any gap as CTA naming rather than creative; the payload records no outcome for this test."
+      },
+      "ab-test_379": {
+        "varied": "The same copy and offer with the arms reversed: arm_01 Open the starter exercise, arm_02 Sign Up.",
+        "note": "This repeats the CTA-label question from ab-test_246 in mirror order; with no recorded results, treat both as one open question about button wording."
+      },
+      "ab-test_427": {
+        "varied": "Same media, button and spend; arm_02 added the line Run the starter tests before submitting your first agent-change review to the model-comparison caption.",
+        "note": "The test-first line is the only creative variable, so it is the clean place to learn whether naming the tests protects the 12% failure limit; no result is recorded."
+      },
+      "ab-test_503": {
+        "varied": "Arm_02 changed the caption and the button, swapping Open the starter exercise for Learn More while adding the test-first line.",
+        "note": "Because copy and button moved together, this comparison cannot separate them; avoid Learn More alone unless a later test isolates the label."
+      }
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "key": "0a86fe5fd7be5be3f65632d0c39045d7a9f6994534e85c70a0952a9556928433",
+  "model": "opencode/big-pickle",
+  "prompt_version": "campaign-creative-v1",
+  "created_at": "2026-12-13T10:01:30.734Z",
+  "session_id": "ses_d91271b3bffeeyZ9isQ1y0lg4I",
+  "payload": {
+    "campaign_id": "campaign_25",
+    "brand": "JBL",
+    "brief": {
+      "title": "JBL · Sell Soundgear Clips for everyday plans",
+      "goals": "",
+      "primary_metric": "Cost per retained Soundgear Clips order.",
+      "qualifying_outcome": "One paid, fulfilled order for JBL Soundgear Clips after the exercise return window.",
+      "budget": "",
+      "deadline": "Within three days of the reporting cutoff and before the featured stock refresh.",
+      "excerpt": "# JBL · Sell Soundgear Clips for everyday plans - **Campaign ID** `campaign_25` ## What the campaign is about Sell JBL Soundgear Clips to adults shopping for open-ear earbuds in eligible delivery areas in California and Florida. ## Success criteria - **Primary metric** Cost per retained Soundgear Clips order. - **Qualifying outcome** One paid, fulfilled order for JBL Soundgear Clips after the exercise return window. ## Budget - **Total budget** USD 570. - **Testing allowance** Up to USD 280 of the total. - **Decision deadline** Within three days of the reporting cutoff and before the featured stock refresh."
+    },
+    "objective": "cost_per_outcome",
+    "secondary_metric": "eligible_soundgear_clips_return_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": 10,
+    "ads": [
+      {
+        "ad_id": "ad_121",
+        "copy": "Long distance sisters = saying yes to any excuse to be together 🥹 Grateful she’s always down for the adventure!!",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "2.4s-4.4s",
+            "playbacks_at_start": 804,
+            "cta_clicks": 1,
+            "cta_rate_pct": 0.12
+          },
+          {
+            "window": "0s-2.4s",
+            "playbacks_at_start": 1006,
+            "cta_clicks": 0,
+            "cta_rate_pct": 0
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_118",
+        "copy": "Heading out for a walk or a workout? See how JBL Soundgear Clips sit on the ear in an everyday setting.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-4.4s",
+            "playbacks_at_start": 943,
+            "cta_clicks": 14,
+            "cta_rate_pct": 1.48
+          },
+          {
+            "window": "4.4s-10.2s",
+            "playbacks_at_start": 508,
+            "cta_clicks": 0,
+            "cta_rate_pct": 0
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_120",
+        "copy": "Somehow this turned into sister training camp 😭 @jblaudio Soundgear Clips keeping the vibes up #JBLPartner Kyra Megan Green",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-4.4s",
+            "playbacks_at_start": 563,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.53
+          },
+          {
+            "window": "4.4s-10.2s",
+            "playbacks_at_start": 350,
+            "cta_clicks": 0,
+            "cta_rate_pct": 0
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_117",
+        "copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "0s-2.4s",
+            "playbacks_at_start": 680,
+            "cta_clicks": 9,
+            "cta_rate_pct": 1.32
+          },
+          {
+            "window": "2.4s-4.4s",
+            "playbacks_at_start": 544,
+            "cta_clicks": 3,
+            "cta_rate_pct": 0.55
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_181",
+        "copy": "See how the clip sits around your ear before choosing a pair. Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+        "is_video": true,
+        "video_segments": []
+      },
+      {
+        "ad_id": "ad_200",
+        "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "3.2s-4.4s",
+            "playbacks_at_start": 8404,
+            "cta_clicks": 66,
+            "cta_rate_pct": 0.79
+          },
+          {
+            "window": "1.7s-3.2s",
+            "playbacks_at_start": 10708,
+            "cta_clicks": 82,
+            "cta_rate_pct": 0.77
+          },
+          {
+            "window": "0.4s-1.7s",
+            "playbacks_at_start": 13555,
+            "cta_clicks": 49,
+            "cta_rate_pct": 0.36
+          }
+        ]
+      },
+      {
+        "ad_id": "ad_201",
+        "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+        "cta": "Shop now",
+        "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+        "is_video": true,
+        "video_segments": [
+          {
+            "window": "34.6s-35.8s",
+            "playbacks_at_start": 9246,
+            "cta_clicks": 63,
+            "cta_rate_pct": 0.68
+          },
+          {
+            "window": "33s-34.6s",
+            "playbacks_at_start": 11781,
+            "cta_clicks": 78,
+            "cta_rate_pct": 0.66
+          },
+          {
+            "window": "31.7s-33s",
+            "playbacks_at_start": 14913,
+            "cta_clicks": 47,
+            "cta_rate_pct": 0.32
+          }
+        ]
+      }
+    ],
+    "comparisons": [
+      {
+        "comparison_id": "ab-test_192",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_201",
+            "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+            "cta": "Shop now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_200",
+            "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+            "cta": "Shop now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_302",
+        "changed_element": "This is the JBL control in California. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.” The button reads “Shop now”. Arm B contains the change. Add…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_117",
+            "copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+            "cta": "Shop now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_181",
+            "copy": "See how the clip sits around your ear before choosing a pair. Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+            "cta": "Shop now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_479",
+        "changed_element": "This is the JBL control in California. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Curious what open-ear clips look like on? Take a closer look at the fit of JBL Sou…",
+        "held_fixed": "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The JBL…",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_117",
+            "copy": "Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+            "cta": "Shop now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_181",
+            "copy": "See how the clip sits around your ear before choosing a pair. Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+            "cta": "Shop now"
+          }
+        ]
+      },
+      {
+        "comparison_id": "ab-test_71",
+        "changed_element": "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment.",
+        "held_fixed": "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed.",
+        "arms": [
+          {
+            "arm_id": "arm_01",
+            "ad_id": "ad_200",
+            "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+            "cta": "Shop now"
+          },
+          {
+            "arm_id": "arm_02",
+            "ad_id": "ad_201",
+            "copy": "See how JBL Soundgear Clips sit on the ear during an everyday workout.",
+            "cta": "Shop now"
+          }
+        ]
+      }
+    ]
+  },
+  "response": {
+    "campaign_id": "campaign_25",
+    "decision_principle": "Cheaper retained Soundgear Clips orders are worth chasing only while the eligible return rate stays at or below 10%, so favour fit-first creative over lifestyle hooks that may pull in poorly matched buyers.",
+    "creative": {
+      "ad_121": {
+        "element": "video opening",
+        "change": "Open on the on-ear fit and name JBL Soundgear Clips in the first line instead of the sisters-getaway opener.",
+        "reason": "The 0s-2.4s window drew 1006 playbacks and zero CTA clicks, while the 2.4s-4.4s window drew 1 click at 0.12%, and the copy never names the product."
+      },
+      "ad_118": {
+        "element": "video pacing",
+        "change": "Keep the 0s-4.4s on-ear fit demonstration and cut the 4.4s-10.2s stretch that follows it.",
+        "reason": "The first window returned 14 CTA clicks at 1.48% from 943 playbacks; the second returned none from 508, so trim before adding spend."
+      },
+      "ad_120": {
+        "element": "new creative brief",
+        "change": "Rebuild the caption around the on-ear fit and drop the sister training camp framing.",
+        "reason": "On the same video that ad_118 uses, this copy returned only 3 CTA clicks at 0.53% from 563 playbacks, so the caption looks like the weak element."
+      },
+      "ad_117": {
+        "element": "video opening",
+        "change": "Keep the current 0s-2.4s fit-first opening and the caption that asks what open-ear clips look like on.",
+        "reason": "That opening drew 9 CTA clicks at 1.32% from 680 playbacks, against zero clicks for ad_121 on the same video."
+      },
+      "ad_181": {
+        "element": "headline",
+        "change": "Drop the added opening line so the caption starts with the original fit question and asks it once.",
+        "reason": "The caption states the look-closer idea twice and the payload carries no playback windows for it, so simplify to the single ask ad_117 already runs."
+      },
+      "ad_200": {
+        "element": "video opening",
+        "change": "Move the on-ear fit shot into the 0.4s-1.7s stretch, which carries the most playbacks and the weakest click rate.",
+        "reason": "That window returned 0.36% while the following 1.7s-3.2s and 3.2s-4.4s windows returned 0.77% and 0.79%."
+      },
+      "ad_201": {
+        "element": "video opening",
+        "change": "Open on the on-ear fit demonstration instead of holding it until the 31.7s-35.8s window.",
+        "reason": "That window started from 14913 playbacks but returned 47 CTA clicks at 0.32%, the lowest rate of the three segments supplied."
+      }
+    },
+    "comparison_notes": {
+      "ab-test_192": {
+        "varied": "Both arms use the same copy, CTA and training video; they differ in where the fit demonstration plays, with ad_200 measured at 0.4s-4.4s and ad_201 at 31.7s-35.8s.",
+        "note": "Treat segment placement as the element under test and compare like windows before crediting either arm; the payload carries no arm-level results."
+      },
+      "ab-test_302": {
+        "varied": "Arm B, ad_181, adds an opening line about how the clip sits around the ear ahead of the shared ad_117 caption; media, audience, CTA and spend are unchanged.",
+        "note": "The added first line is the only difference, so any gap belongs to it; nothing in the payload reports a winning arm yet."
+      },
+      "ab-test_479": {
+        "varied": "Arm B, ad_181, prepends an opening line to the same ad_117 caption, with audience, placement, media asset, CTA and spend held fixed.",
+        "note": "The added line repeats the fit question the control already asks, so weigh whether the duplication earns its place before scaling it."
+      },
+      "ab-test_71": {
+        "varied": "Same arms as ab-test_192 with the order flipped: arm_01 runs ad_200 at 0.4s-4.4s and arm_02 runs ad_201 at 31.7s-35.8s.",
+        "note": "Read it with ab-test_192 as one ordering question, then choose the opening placement on cost per retained order while watching the return-rate limit."
+      }
+    }
+  }
+}
