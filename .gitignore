@@ -1,0 +1,30 @@
+# Challenge inputs and media
+dataset/
+
+# Submission artifacts
+*.zip
+submission-stage/
+transcript-stage/
+agent-trace/
+
+# Generated local outputs and logs
+refresh.log
+log.txt
+output.csv.bak
+*.tmp
+
+# Node and editor files
+node_modules/
+.npm/
+.cache/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
