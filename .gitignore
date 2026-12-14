@@ -1,19 +1,3 @@
-<<<<<<< HEAD
-.env
-.venv/
-submission-stage/
-*.zip
-output.csv
-log.txt
-agent-trace/
-agent-trace.zip
-chat_transcript.zip
-code.zip
-code/evaluation/run_stats.json
-code/evaluation/traces/
-__pycache__/
-code/evaluation/cache/
-=======
 # Challenge inputs and media
 dataset/
 
@@ -28,11 +12,23 @@ refresh.log
 log.txt
 output.csv.bak
 *.tmp
+code/evaluation/run_stats.json
+code/evaluation/traces/
+code/evaluation/cache/
+__pycache__/
+code/__pycache__/
+code/evaluation/__pycache__/
+code/llm_responses/
 
-# Node and editor files
+# Python and Node environment files
+.venv/
 node_modules/
+frontend/node_modules/
+frontend/dist/
 .npm/
 .cache/
+
+# Editor and operating system files
 .DS_Store
 Thumbs.db
 .vscode/
@@ -44,4 +40,3 @@ Thumbs.db
 !.env.example
 *.pem
 *.key
->>>>>>> origin/main
