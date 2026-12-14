@@ -1008,6 +1008,41 @@ table {
   background: var(--surface);
 }
 
+.page-size {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+}
+
+.page-size select {
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.artifact-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.artifact-links a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+.artifact-links a:hover {
+  color: var(--text);
+}
+
 .tab {
   padding: 7px 14px;
   border-radius: var(--radius-pill);
@@ -1072,6 +1107,17 @@ table {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.plan-list--all .plan-row {
+  align-items: start;
+}
+
+.plan-list--all .plan-row__rationale {
+  overflow: visible;
+  overflow-wrap: anywhere;
+  text-overflow: clip;
+  white-space: normal;
 }
 
 .plan-row__amount {

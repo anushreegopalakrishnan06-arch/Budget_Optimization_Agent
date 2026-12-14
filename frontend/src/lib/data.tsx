@@ -1,8 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { CONFIG } from '../config'
 import { checkBudget, type BudgetCheck } from './budget'
-import { parseOutputCsv, parseRequestsCsv } from './plans'
-import type { Plan, RequestRow } from './types'
+import { parseOutputCsv, parsePlansApiResponse, parseRequestsCsv } from './plans'
+import type { Plan, PlanDataset, RequestRow } from './types'
 
 type Status = 'loading' | 'ready' | 'error'
 
@@ -62,17 +62,30 @@ export function DataProvider({ children }: { children: ReactNode }) {
 
   const load = useCallback(async () => {
     setState((prev) => ({ ...prev, status: 'loading', error: null }))
-    const output = await fetchFirst([CONFIG.data.outputUrl, ...CONFIG.data.outputFallbacks])
-    if (!output) {
-      setState((prev) => ({
-        ...prev,
-        status: 'error',
-        error: `Could not load output.csv. Expected it at ${CONFIG.data.outputUrl} (the dev server serves it from the repository root) or ${CONFIG.data.outputFallbacks.join(', ')}. You can also open a CSV with the file picker.`,
-      }))
+    const api = await fetchFirst([CONFIG.data.apiUrl])
+    let dataset: PlanDataset
+
+    try {
+      if (api) {
+        dataset = parsePlansApiResponse(api.text)
+      } else {
+        const output = await fetchFirst([CONFIG.data.outputUrl, ...CONFIG.data.outputFallbacks])
+        if (!output) {
+          setState((prev) => ({
+            ...prev,
+            status: 'error',
+            error: `Could not load plan data from ${CONFIG.data.apiUrl} or ${CONFIG.data.outputUrl}. You can also open a CSV with the file picker.`,
+          }))
+          return
+        }
+        dataset = parseOutputCsv(output.text, output.url)
+      }
+    } catch (error) {
+      const message = error instanceof Error ? error.message : 'Unknown plan data error.'
+      setState((prev) => ({ ...prev, status: 'error', error: `Could not read plan data: ${message}` }))
       return
     }
 
-    const dataset = parseOutputCsv(output.text, output.url)
     const requestsFile = await fetchFirst([CONFIG.data.requestsUrl, ...CONFIG.data.requestsFallbacks])
     const requests = requestsFile ? parseRequestsCsv(requestsFile.text) : new Map<string, RequestRow>()
     const budget = checkBudget(dataset.plans, requests)
@@ -82,7 +95,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
       plans: dataset.plans,
       requests,
       budget,
-      source: output.url,
+      source: dataset.source,
       warnings: dataset.warnings,
       error: null,
     })

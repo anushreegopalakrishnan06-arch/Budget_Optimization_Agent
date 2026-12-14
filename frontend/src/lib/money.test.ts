@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { formatMetricValue, formatPercent, formatUsd } from './money'
-import { parseOutputCsv } from './plans'
+import { parseOutputCsv, parsePlansApiResponse } from './plans'
 
 describe('money formatting', () => {
   it('formats USD through Intl with two decimals', () => {
@@ -74,5 +74,35 @@ describe('parseOutputCsv', () => {
     expect(plans[0]!.funded).toBe(true)
     expect(plans[0]!.hasTest).toBe(true)
     expect(plans[0]!.allocatedUsd).toBe(125)
+  })
+})
+
+describe('parsePlansApiResponse', () => {
+  it('accepts a consistent plan payload and preserves the source and records', () => {
+    const dataset = parseOutputCsv([HEADER, row('case_x', '[]')].join('\n'), '/data/output.csv')
+    const response = JSON.stringify({
+      source: dataset.source,
+      count: dataset.plans.length,
+      plans: dataset.plans,
+      warnings: dataset.warnings,
+    })
+
+    expect(parsePlansApiResponse(response)).toMatchObject({
+      plans: dataset.plans,
+      source: '/data/output.csv',
+      warnings: dataset.warnings,
+    })
+  })
+
+  it('rejects a count that does not match the returned records', () => {
+    const dataset = parseOutputCsv([HEADER, row('case_x', '[]')].join('\n'), '/data/output.csv')
+    const response = JSON.stringify({
+      source: dataset.source,
+      count: dataset.plans.length + 1,
+      plans: dataset.plans,
+      warnings: dataset.warnings,
+    })
+
+    expect(() => parsePlansApiResponse(response)).toThrow('inconsistent count')
   })
 })

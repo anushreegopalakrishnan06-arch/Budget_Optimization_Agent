@@ -129,3 +129,60 @@ export function parseOutputCsv(text: string, source: string): PlanDataset {
 
   return { plans, requests: new Map(), source, warnings }
 }
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value)
+}
+
+function isPlan(value: unknown): value is Plan {
+  if (!isRecord(value)) return false
+  return (
+    typeof value.caseId === 'string' &&
+    Array.isArray(value.allocations) &&
+    (typeof value.unallocatedUsd === 'number' || value.unallocatedUsd === null) &&
+    Array.isArray(value.metrics) &&
+    Array.isArray(value.creatives) &&
+    Array.isArray(value.comparisons) &&
+    Array.isArray(value.evidence) &&
+    typeof value.rationale === 'string' &&
+    typeof value.allocatedUsd === 'number' &&
+    typeof value.funded === 'boolean' &&
+    typeof value.hasTest === 'boolean' &&
+    Array.isArray(value.warnings) &&
+    value.warnings.every((warning) => typeof warning === 'string')
+  )
+}
+
+export function parsePlansApiResponse(text: string): PlanDataset {
+  let payload: unknown
+  try {
+    payload = JSON.parse(text)
+  } catch {
+    throw new Error('The plans API returned invalid JSON.')
+  }
+
+  if (!isRecord(payload) || typeof payload.source !== 'string' || typeof payload.count !== 'number') {
+    throw new Error('The plans API response is missing its source or count.')
+  }
+
+  const plans = payload.plans
+  if (!Array.isArray(plans) || !plans.every(isPlan)) {
+    throw new Error('The plans API response contains invalid plan records.')
+  }
+
+  const warnings = payload.warnings
+  if (
+    !Array.isArray(warnings) ||
+    !warnings.every((warning) => typeof warning === 'string') ||
+    payload.count !== plans.length
+  ) {
+    throw new Error('The plans API response has inconsistent count or warning data.')
+  }
+
+  return {
+    plans,
+    requests: new Map(),
+    source: payload.source,
+    warnings,
+  }
+}

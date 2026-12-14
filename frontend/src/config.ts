@@ -7,6 +7,7 @@ export const CONFIG = {
     tagline: 'Every dollar has a reason.',
   },
   data: {
+    apiUrl: '/api/plans.json',
     /** Served by the dev/preview plugin straight from the repository root. */
     outputUrl: '/data/output.csv',
     /** Tried in order if the primary path is not served (static hosting). */

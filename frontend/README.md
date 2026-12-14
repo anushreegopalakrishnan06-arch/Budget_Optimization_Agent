@@ -7,7 +7,7 @@ A read-only React + TypeScript view of the scored campaign budget run. It reads
 | Route            | Page                                                                  |
 | ---------------- | --------------------------------------------------------------------- |
 | `/`              | Overview — totals, funded count, tests, creative recs, secondary share |
-| `/plans`         | All 500 rows: search, filters, keyboard navigation, pagination         |
+| `/plans`         | All rows by default: search, filters, keyboard navigation, page-size control |
 | `/plans/:caseId` | Plan detail — rationale, split, metrics, placements, creative, tests, evidence |
 | `/method`        | Pipeline, the "no model-set dollars" rule, and the CSV contract        |
 
@@ -22,10 +22,13 @@ npm install
 npm run dev          # http://localhost:5173
 ```
 
-The dev server serves the repository's `output.csv` at `/data/output.csv`
-through a read-only middleware, so re-running the agent and refreshing shows the
-new data. `npm run build` emits the same file into `dist/data/`, which makes
-`npm run preview` work without the repository around it.
+The dev server serves the repository's `output.csv` at `/data/output.csv` and
+provides a read-only JSON endpoint at `/api/plans.json`. The API is generated
+from the same CSV and includes the plan count, source path, parsed plans, and
+warnings. Re-running the agent and refreshing shows the new data. `npm run
+build` emits the API and CSV into `dist/`, which makes `npm run preview` work
+without the repository around it. The Plans page links directly to the JSON API
+and downloadable CSV.
 
 ```bash
 npm test            # data-layer tests (CSV, money, budget, filters)
@@ -34,10 +37,11 @@ npm run build       # production bundle
 npm run preview     # serve dist/
 ```
 
-If the primary path is unavailable (for example the `dist/` folder is copied
-somewhere on its own), the loader falls back to `../output.csv`, then
-`output.csv`. If none resolve, the app says so and the plan list stays empty
-rather than inventing rows.
+The loader uses the JSON API first, then falls back to `/data/output.csv`,
+`../output.csv`, and `output.csv`. If none resolve, the app reports the error
+and the plan list stays empty rather than inventing rows. The Plans page shows
+all loaded rows by default; its Rows selector can limit the view to 25, 50, or
+100 at a time.
 
 ## Data to screen
 
@@ -113,13 +117,13 @@ arrow keys / Home / End / Enter on the plan list.
 ```
 frontend/
   index.html
-  vite.config.ts          read-only CSV middleware + build-time emit
+  vite.config.ts          read-only API/CSV middleware + build-time emit
   public/favicon.svg
   src/
     config.ts             brand copy, data paths, page size, debounce
     lib/
       csv.ts              RFC 4180 parser
-      plans.ts            output.csv / marketing_requests.csv mapping
+      plans.ts            CSV and API response parsing
       money.ts            Intl USD, percent-in-percent-units, pending vs 0
       budget.ts           allocated + unallocated == budget identity
       filters.ts          tabs, search index, aggregate stats
