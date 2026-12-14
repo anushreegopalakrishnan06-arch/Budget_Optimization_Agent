@@ -306,7 +306,6 @@ table {
 .hero {
   position: relative;
   padding-block: clamp(48px, 7vw, 96px) var(--space-7);
-  overflow: hidden;
 }
 
 .hero__inner {
@@ -363,8 +362,11 @@ table {
    A static texture, not a glow: no blur layers, no compositing edges. */
 .hero__grid {
   position: absolute;
-  inset: 0;
+  inset-block: 0;
+  left: 50%;
   z-index: 0;
+  width: 100vw;
+  transform: translateX(-50%);
   pointer-events: none;
   background-image:
     linear-gradient(90deg, rgba(20, 33, 61, 0.6) 1px, transparent 1px),
