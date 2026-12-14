@@ -1,0 +1,75 @@
+/*
+ * Ledgerline design tokens.
+ * Dark-first, near-black neutral base with one bright lime accent.
+ * The accent is deliberately never used for body copy or large surfaces.
+ */
+:root {
+  /* Surfaces */
+  --bg: #171717;
+  --surface: #1f1f1f;
+  --surface-2: #262626;
+  --surface-3: #2d2d2d;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.18);
+
+  /* Text */
+  --text: #f5f5f5;
+  --muted: #a3a3a3;
+  --muted-strong: #c9c9c9;
+
+  /* Accent (single) — used for primary action, one highlighted word, positive status */
+  --accent: #ddf247;
+  --accent-ink: #14160a;
+  --accent-soft: rgba(221, 242, 71, 0.12);
+  --accent-line: rgba(221, 242, 71, 0.4);
+
+  /* Status */
+  --warn: #f0b429;
+  --warn-soft: rgba(240, 180, 41, 0.12);
+  --danger: #ff6b62;
+  --danger-soft: rgba(255, 107, 98, 0.12);
+
+  /* Type */
+  --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas,
+    monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: clamp(1.25rem, 1.6vw, 1.5rem);
+  --text-2xl: clamp(1.6rem, 2.6vw, 2.25rem);
+  --text-display: clamp(2.6rem, 6.4vw, 5.5rem);
+
+  /* Space and rhythm */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-section: clamp(64px, 9vw, 112px);
+  --page-max: 1280px;
+  --gutter: clamp(16px, 4vw, 40px);
+
+  /* Shape */
+  --radius: 16px;
+  --radius-sm: 12px;
+  --radius-xs: 8px;
+  --radius-pill: 999px;
+  --border: 1px solid var(--line);
+
+  /* Motion */
+  --dur-fast: 180ms;
+  --dur-mid: 300ms;
+  --dur-slow: 600ms;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Elevation */
+  --shadow-lift: 0 18px 40px -28px rgba(0, 0, 0, 0.9);
+}
