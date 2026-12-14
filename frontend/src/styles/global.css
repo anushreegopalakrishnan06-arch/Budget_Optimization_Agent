@@ -397,6 +397,10 @@ table {
   margin-bottom: var(--space-6);
 }
 
+.section__head > div {
+  max-width: 100%;
+}
+
 /* Flex children must be allowed to shrink, or one long identifier widens the page. */
 .section__head > * {
   min-width: 0;
@@ -713,13 +717,17 @@ table {
    ============================================================ */
 .metrics {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-4);
 }
 
 .metric {
   display: grid;
+  align-content: start;
   gap: var(--space-3);
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
   padding: var(--space-4);
   border: var(--border);
   border-radius: var(--radius-sm);
@@ -727,37 +735,77 @@ table {
 }
 
 .metric__head {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
-  justify-content: space-between;
   gap: var(--space-3);
+  min-width: 0;
 }
 
-.metric__name {
+.metric__ids {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.metric__id {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
   font-family: var(--font-mono);
   font-size: var(--text-sm);
   color: var(--text);
+  overflow-wrap: anywhere;
   word-break: break-word;
+  line-height: 1.45;
+}
+
+.metric__id-label {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  line-height: 1.2;
+}
+
+.metric__head > .pill {
+  max-width: 140px;
+  justify-content: flex-start;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .metric__rows {
   display: grid;
+  min-width: 0;
   gap: 6px;
   font-size: var(--text-sm);
 }
 
 .metric__row {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(72px, auto);
+  align-items: baseline;
   gap: var(--space-3);
+  min-width: 0;
 }
 
 .metric__row dt {
   color: var(--muted);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .metric__row dd {
   margin: 0;
+  min-width: 72px;
+  max-width: 100%;
+  text-align: right;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
 }
@@ -1360,6 +1408,10 @@ table {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .stat--hero {
     grid-column: span 2;
     grid-row: auto;
@@ -1395,6 +1447,42 @@ table {
     width: 100%;
     overflow-x: auto;
     margin-left: 0;
+  }
+
+  .section__head {
+    align-items: start;
+  }
+
+  .section__head > div:last-child {
+    width: 100%;
+  }
+
+  .metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .metric__head {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .metric__ids {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric__row {
+    grid-template-columns: minmax(0, 1fr) minmax(92px, auto);
+  }
+
+  .toolbar {
+    align-items: stretch;
+  }
+
+  .tabs {
+    width: 100%;
+  }
+
+  .tab {
+    flex: 1 1 auto;
   }
 
   .bento {
@@ -1436,6 +1524,37 @@ table {
 
   .hero__title {
     font-size: 2.4rem;
+  }
+
+  .metric {
+    padding: var(--space-3);
+  }
+
+  .metric__head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .metric__ids {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metric__head .pill {
+    justify-self: start;
+  }
+
+  .metric__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+
+  .metric__row dd {
+    min-width: 0;
+    text-align: left;
+  }
+
+  .pagination,
+  .site-footer__inner {
+    align-items: flex-start;
   }
 }
 

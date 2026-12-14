@@ -25,10 +25,16 @@ export function MetricTile({ metric }: { metric: DecisionMetric }) {
   return (
     <div className={`metric ${pending ? 'metric--pending' : ''} ${failed ? 'metric--fail' : ''}`.trim()}>
       <div className="metric__head">
-        <span className="metric__name">
-          {metric.ad_variant_id ?? 'unknown ad'}
-          <span className="muted"> · {metric.scope?.scope_id ?? 'unknown scope'}</span>
-        </span>
+        <div className="metric__ids">
+          <span className="metric__id">
+            <span className="metric__id-label">Ad</span>
+            {metric.ad_variant_id ?? 'unknown ad'}
+          </span>
+          <span className="metric__id">
+            <span className="metric__id-label">Scope</span>
+            {metric.scope?.scope_id ?? 'unknown scope'}
+          </span>
+        </div>
         <Pill tone={statusTone(secondary?.status)}>{secondary?.status ?? 'unknown'}</Pill>
       </div>
 
