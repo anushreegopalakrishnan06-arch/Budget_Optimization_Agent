@@ -7,6 +7,20 @@ import { Reveal } from '../components/Reveal'
 import { SplitBar, Stat } from '../components/Stat'
 import { Pill } from '../components/Card'
 
+const reactions = [
+  { image: 'reaction-01.png', alt: 'Reaction image pointing toward the viewer', caption: 'Show me the source ID.' },
+  { image: 'reaction-02.png', alt: 'Reaction image giving a thumbs-up', caption: 'Limit checked. Plan ready.' },
+  { image: 'reaction-03.png', alt: 'Reaction image speaking at a microphone', caption: 'The data has entered the chat.' },
+  { image: 'reaction-04.png', alt: 'Reaction image with a hand over the mouth', caption: 'No unsupported claims.' },
+  { image: 'reaction-05.png', alt: 'Reaction image shrugging', caption: 'When the evidence says: hold back.' },
+  { image: 'reaction-06.png', alt: 'Reaction image raising a glass', caption: 'Cheers to reconciled budgets.' },
+  { image: 'reaction-07.png', alt: 'Reaction image talking on a phone', caption: 'Checking the report before cutoff.' },
+  { image: 'reaction-08.png', alt: 'Reaction image pointing upward', caption: 'One clear signal. One next step.' },
+  { image: 'reaction-09.png', alt: 'Reaction image raising a fist', caption: 'A clean run, backed by receipts.' },
+  { image: 'reaction-10.png', alt: 'Reaction image seated at a desk', caption: 'The budget identity holds.' },
+  { image: 'reaction-11.png', alt: 'Side-profile reaction image at a microphone', caption: 'Explain the recommendation.' },
+]
+
 export function Overview() {
   const { plans, budget, warnings, source } = useData()
   const stats = computeStats(plans)
@@ -256,6 +270,30 @@ export function Overview() {
         </Reveal>
       </section>
 
+      <section className="section--tight" aria-labelledby="reactions-title">
+        <div className="section__head">
+          <div>
+            <p className="eyebrow">A little levity</p>
+            <h2 className="section__title" id="reactions-title">
+              Budget desk reactions
+            </h2>
+            <p className="section__lede">Memes for the moments. The numbers and cited evidence still do the talking.</p>
+          </div>
+        </div>
+        <div className="reaction-grid">
+          {reactions.map((reaction, index) => (
+            <Reveal key={reaction.image} delay={(index % 4) * 50}>
+              <figure className="reaction-card">
+                <div className="reaction-card__image">
+                  <img src={`/memes/${reaction.image}`} alt={reaction.alt} loading="lazy" />
+                </div>
+                <figcaption>{reaction.caption}</figcaption>
+              </figure>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
       <section className="section--tight" aria-labelledby="next-title">
         <h2 className="section__title" id="next-title">
           Where to look next
@@ -282,11 +320,11 @@ export function Overview() {
             },
           ].map((card, index) => (
             <Reveal key={card.title} delay={index * 80}>
-              <article className="card card--hover">
+              <article className="card card--hover next-card">
                 <div className="card__body stack stack--tight">
                   <h3 className="card__title">{card.title}</h3>
                   <p className="card__meta">{card.body}</p>
-                  <Link className="btn btn--ghost" to={card.to} style={{ paddingLeft: 0 }}>
+                  <Link className="btn btn--ghost next-card__link" to={card.to}>
                     {card.cta} →
                   </Link>
                 </div>

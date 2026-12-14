@@ -24,9 +24,7 @@ export function AppShell() {
       <header className={scrolled ? 'site-header is-scrolled' : 'site-header'}>
         <div className="container site-header__inner">
           <Link to="/" className="brand">
-            <span className="brand__mark" aria-hidden="true">
-              L
-            </span>
+            <img className="brand__mark" src="/logo.png" alt="" width="40" height="40" />
             <span>
               {CONFIG.brand.name}
               <span className="brand__sub" style={{ display: 'block', lineHeight: 1.2 }}>

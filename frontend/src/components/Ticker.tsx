@@ -20,6 +20,8 @@ export function Ticker({ items }: { items: readonly string[] }) {
       <div className="ticker__track">
         {group(false)}
         {group(true)}
+        {group(true)}
+        {group(true)}
       </div>
     </div>
   )

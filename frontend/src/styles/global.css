@@ -155,7 +155,7 @@ table {
   top: 0;
   z-index: 50;
   border-bottom: 1px solid transparent;
-  background: rgba(23, 23, 23, 0);
+  background: rgba(244, 247, 251, 0);
   transition:
     background var(--dur-fast) var(--ease),
     border-color var(--dur-fast) var(--ease),
@@ -163,7 +163,7 @@ table {
 }
 
 .site-header.is-scrolled {
-  background: rgba(23, 23, 23, 0.92);
+  background: rgba(255, 255, 255, 0.94);
   border-bottom-color: var(--line);
   backdrop-filter: blur(12px);
 }
@@ -184,16 +184,13 @@ table {
 }
 
 .brand__mark {
-  display: grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 9px;
-  background: var(--accent);
-  color: var(--accent-ink);
-  font-family: var(--font-mono);
-  font-size: 13px;
-  font-weight: 700;
+  display: block;
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--red);
+  object-fit: cover;
 }
 
 .brand__sub {
@@ -299,7 +296,7 @@ table {
     transform: translateX(0);
   }
   to {
-    transform: translateX(-50%);
+    transform: translateX(-25%);
   }
 }
 
@@ -370,8 +367,8 @@ table {
   z-index: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(90deg, rgba(20, 33, 61, 0.6) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(193, 18, 31, 0.6) 1px, transparent 1px);
   background-size: 96px 96px;
   mask-image: radial-gradient(120% 92% at 4% 0%, #000 0%, rgba(0, 0, 0, 0.4) 40%, transparent 66%);
   -webkit-mask-image: radial-gradient(120% 92% at 4% 0%, #000 0%, rgba(0, 0, 0, 0.4) 40%, transparent 66%);
@@ -418,6 +415,56 @@ table {
   overflow-wrap: anywhere;
 }
 
+.reaction-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.reaction-card {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--red);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-lift);
+}
+
+.reaction-card:nth-child(even) {
+  border-top-color: var(--navy);
+}
+
+.reaction-card__image {
+  display: grid;
+  place-items: center;
+  height: 176px;
+  overflow: hidden;
+  padding: 12px;
+  background:
+    linear-gradient(180deg, rgba(20, 33, 61, 0.035) 0 50%, rgba(193, 18, 31, 0.035) 50% 100%),
+    var(--surface-2);
+}
+
+.reaction-card__image img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.reaction-card figcaption {
+  min-height: 60px;
+  padding: 14px 16px;
+  color: var(--navy);
+  font-size: var(--text-sm);
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
 .card {
   border: var(--border);
   border-radius: var(--radius);
@@ -446,6 +493,31 @@ table {
 .card__meta {
   color: var(--muted);
   font-size: var(--text-sm);
+}
+
+.next-card {
+  height: 100%;
+}
+
+.next-card .card__body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.next-card .card__meta {
+  flex: 1;
+}
+
+.next-card__link {
+  align-self: flex-start;
+  padding-inline: 0;
+}
+
+.next-card__link:hover {
+  background: transparent;
+  border-color: transparent;
+  color: var(--accent);
 }
 
 .stack {
@@ -699,8 +771,8 @@ table {
 .split__swatch--hatched {
   background: repeating-linear-gradient(
     -45deg,
-    rgba(255, 255, 255, 0.4),
-    rgba(255, 255, 255, 0.4) 2px,
+    rgba(20, 33, 61, 0.25),
+    rgba(20, 33, 61, 0.25) 2px,
     transparent 2px,
     transparent 5px
   );
@@ -1344,11 +1416,11 @@ table {
   padding: var(--space-4) var(--space-5);
   border-radius: var(--radius-sm);
   border: var(--border);
-  background: #101010;
+  background: var(--navy);
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   line-height: 1.9;
-  color: var(--muted-strong);
+  color: #f4f7fb;
   overflow-x: auto;
 }
 
@@ -1359,7 +1431,7 @@ table {
 }
 
 .terminal__ok {
-  color: var(--accent);
+  color: #ffb4bc;
 }
 
 /* ============================================================
@@ -1404,6 +1476,10 @@ table {
    19. Responsive
    ============================================================ */
 @media (max-width: 1024px) {
+  .reaction-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .bento {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1437,6 +1513,10 @@ table {
 }
 
 @media (max-width: 768px) {
+  .reaction-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .site-header__inner {
     flex-wrap: wrap;
     gap: var(--space-2);
@@ -1518,6 +1598,10 @@ table {
 }
 
 @media (max-width: 390px) {
+  .reaction-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   :root {
     --gutter: 16px;
   }
