@@ -417,6 +417,33 @@ table {
   overflow-wrap: anywhere;
 }
 
+.market-cap-frame {
+  overflow: hidden;
+  border: var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.market-cap-frame iframe {
+  display: block;
+  width: 100%;
+  height: min(78vh, 1000px);
+  min-height: 620px;
+  border: 0;
+  background: var(--surface);
+}
+
+.market-cap-note {
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+.market-cap-note a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
 .reaction-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

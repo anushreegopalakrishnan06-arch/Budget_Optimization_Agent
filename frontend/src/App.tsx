@@ -5,6 +5,7 @@ import { Overview } from './pages/Overview'
 import { Plans } from './pages/Plans'
 import { PlanDetail } from './pages/PlanDetail'
 import { Method } from './pages/Method'
+import { MarketCap } from './pages/MarketCap'
 import { useData } from './lib/data'
 
 function ScrollToTop() {
@@ -73,6 +74,7 @@ export function App() {
             }
           />
           <Route path="method" element={<Method />} />
+          <Route path="market-cap" element={<MarketCap />} />
           <Route
             path="*"
             element={

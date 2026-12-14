@@ -2,7 +2,8 @@
 
 A read-only React + TypeScript view of the scored campaign budget run. It reads
 `output.csv` from the repository root (and the request budgets from
-`dataset/marketing_requests.csv`) and renders three pages:
+`dataset/marketing_requests.csv`) and renders the campaign dashboard plus a live
+market-cap source page:
 
 | Route            | Page                                                                  |
 | ---------------- | --------------------------------------------------------------------- |
@@ -10,6 +11,7 @@ A read-only React + TypeScript view of the scored campaign budget run. It reads
 | `/plans`         | All rows by default: search, filters, keyboard navigation, page-size control |
 | `/plans/:caseId` | Plan detail — rationale, split, metrics, placements, creative, tests, evidence |
 | `/method`        | Pipeline, the "no model-set dollars" rule, and the CSV contract        |
+| `/market-cap`    | CompaniesMarketCap's live company ranking in INR                        |
 
 The dashboard never writes anything. There is no API key, no SQLite handle, and
 no code path that touches `output.csv` for writing.
@@ -28,7 +30,9 @@ from the same CSV and includes the plan count, source path, parsed plans, and
 warnings. Re-running the agent and refreshing shows the new data. `npm run
 build` emits the API and CSV into `dist/`, which makes `npm run preview` work
 without the repository around it. The Plans page links directly to the JSON API
-and downloadable CSV.
+and downloadable CSV. The Market Cap page embeds the source's INR ranking
+directly; its quotes may be delayed by minutes to hours, and the dashboard does
+not store or recalculate those values.
 
 ```bash
 npm test            # data-layer tests (CSV, money, budget, filters)
@@ -133,7 +137,7 @@ frontend/
     components/           AppShell, Ticker, Stat, SplitBar, Card, Pill, MetricTile,
                           PlacementTable, CreativeCard, ComparisonCard, EvidenceList,
                           Stepper, Accordion, Reveal, CountUp
-    pages/                Overview, Plans, PlanDetail, Method
+    pages/                Overview, Plans, PlanDetail, Method, MarketCap
     styles/               tokens.css, global.css
   screenshots/            1440px and 390px captures
 ```

@@ -8,6 +8,7 @@ const NAV = [
   { to: '/', label: 'Overview', end: true },
   { to: '/plans', label: 'Plans', end: false },
   { to: '/method', label: 'Method', end: false },
+  { to: '/market-cap', label: 'Market Cap', end: false },
 ]
 
 export function AppShell() {
